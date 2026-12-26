@@ -1,0 +1,72 @@
+{
+  "title": "İngiliz anahtarı",
+  "description": [
+    {
+      "type": "label",
+      "text": "§6§lThe Engineer's Essential Tool",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#E67E22"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "§6Wrench§r her Create oluşturucunun ihtiyaç duyduğu bir araçtır. İşte yapabilecekleri:",
+    "",
+    "• Blokları kırmadan döndürmek için sağ tıklayın.",
+    "• Herhangi bir Create makinesini doğrudan envanterinize almak için gizlice girin ve sağ tıklayın.",
+    "• Kasadaki menzili ayarlayın, hunileri çevirin ve Dağıtıcıları sağ tıklama ve sol tıklama arasında değiştirin.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "create:wrench",
+        "create:goggles",
+        "create:andesite_casing",
+        "create:brass_casing"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "create:wrench",
+  "x": 12,
+  "y": 14.5,
+  "deps": {
+    "all": [
+      "create/engineer_s_toolkit"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:wrench",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:copper_casing",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "create:andesite_casing",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

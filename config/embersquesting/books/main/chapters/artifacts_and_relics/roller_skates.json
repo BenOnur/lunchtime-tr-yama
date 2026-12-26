@@ -1,0 +1,40 @@
+{
+  "title": "Paten",
+  "description": [
+    "Tekerlekli patenler her bloğu kaygan hale getirir, böylece hızlı süzülürsünüz."
+  ],
+  "icon": "relics:roller_skates",
+  "x": 7,
+  "y": 6,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:roller_skates",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    },
+    {
+      "table": "relic_cache",
+      "type": "table"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

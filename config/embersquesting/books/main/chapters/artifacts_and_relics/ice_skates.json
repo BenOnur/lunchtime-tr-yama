@@ -1,0 +1,42 @@
+{
+  "title": "Ice Skates",
+  "description": [
+    "Buz Patenleri, kaymaya devam ettiğiniz sürece buz üzerinde daha hızlı olmanızı sağlar.",
+    "",
+    "Hızınızı artırın ve çetelere çarpabilirsiniz. Ne kadar uzun süre kayarsanız o kadar fazla hasar verirsiniz."
+  ],
+  "icon": "relics:ice_skates",
+  "x": 7,
+  "y": 5,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:ice_skates",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    },
+    {
+      "table": "relic_cache",
+      "type": "table"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

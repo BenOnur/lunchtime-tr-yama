@@ -1,0 +1,56 @@
+{
+  "title": "Terkedilmiş Oyuklar",
+  "description": [
+    "Forlorn Hollows, ölü Dikenli Ağaç ağaçlarıyla dolu zifiri karanlık bir mağara sistemidir.",
+    "",
+    "Kasvetliler ışık kaynaklarına akın eder ve yırtıcıları da beraberlerinde getirir. Güve Tozu, Guano ve ip, Gloomoth'ları ışıklardan uzak tutan Güve Toplarını oluşturur. Vespers'a dikkat edin. Azzealotlar nadiren Issız Hançer düşürebilirler."
+  ],
+  "icon": "alexscaves:peering_coprolith",
+  "x": 6,
+  "y": 8,
+  "deps": {
+    "all": [
+      "alex_cave/cave_biome_maps"
+    ]
+  },
+  "tasks": [
+    {
+      "advancement": "alexscaves:alexscaves/discover_forlorn_hollows",
+      "type": "advancement",
+      "title": "Discover the Forlorn Hollows",
+      "icon": "alexscaves:peering_coprolith"
+    },
+    {
+      "item": "alexscaves:moth_ball",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "alexscaves:desolate_dagger",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:moth_dust",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:glowstone_dust",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "farmersdelight:rope",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

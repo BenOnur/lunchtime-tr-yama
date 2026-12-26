@@ -1,0 +1,42 @@
+{
+  "title": "Panzehir Gemisi",
+  "description": [
+    "Bir türlü ortadan kaybolmayan kötü etkilerden bıktınız mı? Panzehir Gemisi, olumsuz durum etkilerinin çok daha kısa sürmesini sağlar.",
+    "",
+    "Zehir, Solma, Zayıflık, Yavaşlık, Açlık, Körlük, Bulantı, Madencilik Yorgunluğu ve Havaya Yükselme, hepsi sürüklenmek yerine birkaç saniye sonra etkisini yitirir."
+  ],
+  "icon": "artifacts:antidote_vessel",
+  "x": 17,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:antidote_vessel",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "table",
+      "table": "relic_cache"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "y": 0,
+  "tags": [
+    "optional"
+  ]
+}

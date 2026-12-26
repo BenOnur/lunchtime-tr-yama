@@ -1,0 +1,49 @@
+{
+  "title": "Far",
+  "description": [
+    "Spelunkery'den Flint Hammer ve Keski saat 5'te açılır. §6Miner 10§r'da hiçbir şey tutmanıza gerek kalmadan size ışık veren bir §6Madencilik Kaskı§r üretebilir ve takabilirsiniz."
+  ],
+  "icon": "miningutility:yellow_mining_helmet",
+  "x": 18,
+  "y": 4,
+  "deps": {
+    "all": [
+      "miner"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "items": [
+        "miningutility:mining_helmet",
+        "miningutility:yellow_mining_helmet",
+        "miningutility:red_mining_helmet",
+        "miningutility:blue_mining_helmet"
+      ],
+      "title": "Craft a Mining Helmet",
+      "icon": "miningutility:yellow_mining_helmet"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "spelunkery:glowstick",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "miner"
+  ]
+}

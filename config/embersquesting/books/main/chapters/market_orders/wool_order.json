@@ -1,0 +1,42 @@
+{
+  "title": "Yün Siparişi",
+  "description": [
+    "Winter's coming and the tailor needs wool. Any colour.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "minecraft:white_wool",
+  "x": 6,
+  "y": 1,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "tag": "minecraft:wool",
+      "count": 32,
+      "mode": "consume",
+      "type": "item",
+      "title": "Deliver 32 wool (any colour)"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:sprocket",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

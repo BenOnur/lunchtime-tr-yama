@@ -1,0 +1,53 @@
+{
+  "title": "Hazırlık ve Kavurma",
+  "description": [
+    "Kaleydoskop Aşçılık'ın hazırlık çalışmalarının çoğu yalnızca üç şeye ihtiyaç duyar: bir kesme tahtası, uygun bir mutfak bıçağı ve bir Değirmen Taşı.",
+    "",
+    "Değirmen Taşı buğdayı öğüterek un, tohumları ise yağ veya toz haline getirir; bu nedenle erken kuruluma değer. Hatta bazı hayvanları üstüne koyarsanız sizin için çevirecektir."
+  ],
+  "icon": "kaleidoscope_cookery:millstone",
+  "x": 14,
+  "y": 8,
+  "deps": {
+    "all": [
+      "farming_and_feasts/the_wok"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "kaleidoscope_cookery:chopping_board",
+      "type": "item"
+    },
+    {
+      "tag": "farmersdelight:tools/knives",
+      "type": "item",
+      "title": "Any Kitchen Knife"
+    },
+    {
+      "item": "kaleidoscope_cookery:millstone",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:wheat_flour",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:egg",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:sugar",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 75
+    }
+  ],
+  "shape": "rsquare"
+}

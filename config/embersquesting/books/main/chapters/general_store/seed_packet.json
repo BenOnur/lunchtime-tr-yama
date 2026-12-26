@@ -1,0 +1,117 @@
+{
+  "title": "Tohum Paketi",
+  "description": [
+    "Eksik olan bir mahsulün 4 tohumunu seçin.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "croptopia:rutabaga_seed",
+  "x": 4,
+  "y": 0,
+  "deps": {
+    "all": [
+      "general_store/welcome_to_the_store"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1,
+      "mode": "consume",
+      "title": "Pay 1 Sprocket"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "type": "item",
+          "item": "croptopia:kiwi_seed",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "croptopia:bellpepper_seed",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "croptopia:rhubarb_seed",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "croptopia:rutabaga_seed",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "croptopia:artichoke_seed",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "croptopia:broccoli_seed",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "croptopia:soybean_seed",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "croptopia:greenbean_seed",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "kaleidoscope_cookery:tea_seed",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "farm_and_charm:strawberry_seeds",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "brewery:hops_seeds",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "vinery:red_grape_seeds",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "minecraft:torchflower_seeds",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "minecraft:pitcher_pod",
+          "count": 4
+        },
+        {
+          "type": "item",
+          "item": "minecraft:cocoa_beans",
+          "count": 4
+        }
+      ]
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

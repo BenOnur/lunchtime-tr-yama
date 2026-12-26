@@ -1,0 +1,42 @@
+{
+  "title": "Silah Formları",
+  "description": [
+    "§6Demirci 5§r, Simply Swords'un demir ve altın silahlarının kilidini açar. §6Silahlar ve Zırh§r bölümü bunların hepsini kapsar."
+  ],
+  "icon": "simplyswords:iron_longsword",
+  "x": 18,
+  "y": 6,
+  "deps": {
+    "all": [
+      "blacksmith"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "simplyswords:iron_longsword"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:iron_ingot",
+      "count": 6
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "blacksmith"
+  ]
+}

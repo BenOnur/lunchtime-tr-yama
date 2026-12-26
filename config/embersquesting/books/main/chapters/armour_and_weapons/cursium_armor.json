@@ -1,0 +1,43 @@
+{
+  "title": "Cursium Zırhı",
+  "description": [
+    "Netherite zırhınızı daha da ileri taşımak ister misiniz? Cursium Yükseltme şablonu ve Cursium Külçeleri ile Demircilik Masasında yükseltin. Maledictus külçeleri düşürür.",
+    "",
+    "• §6Helmet, Ghost Vision:§r Duvarların arkasındaki canlıların parlamasını sağlamak için bir tuşa basın.",
+    "• §6Göğüs Plakası, Undead Revive:§r Öldüğünüzde 5 sağlık ve 5 saniyelik yenilmezlik ile geri dönersiniz. Bundan sonra tekrar çalışmaya başlaması için 6 dakikaya ihtiyacı var.",
+    "• §6Leggings, Ghost Dodge:§r Bir saldırıyı görmezden gelmek için küçük bir şansınız olur ve mermilere karşı daha iyi bir şansınız olur.",
+    "• §6Boots, Ghostly Weightless:§r Daha az düşme hasarı alırsınız ve bir tuşa basarak geri adım atabilirsiniz.",
+    "",
+    "§7Zırh yeteneği anahtarları Öğle Yemeğinde sınırsız olarak başlar. Bunları Seçenekler → Kontroller → Tuş Bağlantıları (Cataclysm) bölümünde ayarlayın.§r"
+  ],
+  "icon": "cataclysm:cursium_chestplate",
+  "x": 7,
+  "y": 22,
+  "deps": {
+    "all": [
+      "armour_and_weapons/netherite_armor"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "cataclysm:cursium_chestplate",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "cataclysm:cursium_ingot",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:experience_bottle",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "rsquare"
+}

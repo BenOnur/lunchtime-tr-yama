@@ -1,0 +1,41 @@
+{
+  "title": "Öğle Yemeği Koşusu",
+  "description": [
+    "Builders on a lunch break, all of them hungry.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "farmersdelight:hamburger",
+  "x": 10,
+  "y": 5,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "count": 8,
+      "mode": "consume",
+      "type": "item",
+      "item": "farmersdelight:hamburger"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:sprocket",
+      "type": "item",
+      "count": 3
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

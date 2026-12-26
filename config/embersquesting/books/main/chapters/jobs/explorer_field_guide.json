@@ -1,0 +1,46 @@
+{
+  "title": "Saha Doğa Bilimcisi",
+  "description": [
+    "Kaşifler etrafa bakarak öğrenirler. Bitkileri ve hayvanları bir Spyglass aracılığıyla tarayın; bunlar Saha Rehberinizde görünecektir.",
+    "",
+    "İşler: Explorer 5'te Saha Rehberi öğesini ve yakındaki keşfedilmemiş girişleri tespit eden Lens'i oluşturabilirsiniz."
+  ],
+  "icon": "minecraft:spyglass",
+  "x": 13,
+  "y": 16,
+  "deps": {
+    "all": [
+      "jobs/explorer"
+    ]
+  },
+  "tasks": [
+    {
+      "icon": "minecraft:spyglass",
+      "advancement": "fieldguide:first_discovery",
+      "type": "advancement",
+      "title": "Scan something with a spyglass"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:paper",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "jobs",
+    "explorer"
+  ],
+  "shape": "circle"
+}

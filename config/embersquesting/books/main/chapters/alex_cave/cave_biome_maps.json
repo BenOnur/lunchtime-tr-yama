@@ -1,0 +1,43 @@
+{
+  "title": "Mağara Biyomu Haritaları",
+  "description": [
+    "Mağara Tableti ve bir kağıdı Mağaracılık Masasına koyun ve rünleri tercüme edin. Üç kelimeyi çözdüğünüzde bunlar o biyom için bir Mağara Kodeksi haline gelir. Mağaracılık Masaları Yeraltı Kabinlerinde bulunur.",
+    "",
+    "Bir Mağara Haritası oluşturmak için kağıtla yedek bir Mağara Kodeksi hazırlayın. Bu kodeksteki en yakın mağara biyomuna işaret ediyor. İşler: Mağara Haritaları hazırlamak Explorer 15'e ihtiyaç duyar. Bu olmadan etrafı kazıyor veya bir Kaşif'e güzelce soruyor olacaksınız."
+  ],
+  "icon": "alexscaves:cave_map",
+  "x": 6,
+  "y": 6,
+  "tasks": [
+    {
+      "item": "alexscaves:spelunkery_table",
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:cave_codex",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:paper",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:compass",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:glow_berry_custard",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "size": 1.5,
+  "shape": "rsquare"
+}

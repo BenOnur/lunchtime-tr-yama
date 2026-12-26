@@ -1,0 +1,39 @@
+{
+  "title": "Runik Demirhane",
+  "description": [
+    "Runic Forge, Simply Swords'un benzersiz silahlarını, onları 8. seviyeye kadar Runic Tabletlerle besleyerek uyandırdığınız yerdir. Ayrıca orada soketli mücevherleri de değiştirebilirsiniz.",
+    "",
+    "İşler: Runic Forge'un Demirci 35'e ihtiyacı var. Bu işi yapan biri bunu sizin için de yapabilir."
+  ],
+  "icon": "simplyswords:runic_forge",
+  "x": 8.5,
+  "y": 2,
+  "deps": {
+    "all": [
+      "armour_and_weapons/netherite_upgrades"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "simplyswords:runic_forge",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "simplyswords:runic_tablet",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:lapis_lazuli",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

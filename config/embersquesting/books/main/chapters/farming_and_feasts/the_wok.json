@@ -1,0 +1,67 @@
+{
+  "title": "Wok",
+  "description": [
+    "Ready to stir-fry? Here's how to use a Wok:",
+    "",
+    "• §6Kurulum:§r Wok'u bir ısı kaynağının üzerine yerleştirin, yağ ekleyin ve ardından malzemelerinizi ekleyin.",
+    "• §6Yemek Pişirme:§r Mutfak küreği ile karıştırarak kızartın ve servis yapın.",
+    "• §6Yağ:§r Yedek yağı bir Gres Kabında veya Yağ Kabında saklayın.",
+    "",
+    "Küçük bir ipucu: Domuzları veya domuz yavrularını bıçakla öldürerek veya değirmen taşında tohumları öğüterek Petrol elde edebilirsiniz."
+  ],
+  "icon": "kaleidoscope_cookery:pot",
+  "x": 11,
+  "y": 6,
+  "deps": {
+    "all": [
+      "farming_and_feasts/farming_and_feasts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "kaleidoscope_cookery:pot",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "kaleidoscope_cookery:kitchen_shovel",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_cookery:enamel_basin",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_cookery:oil_pot",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_cookery:oil",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "kaleidoscope_cookery:oil",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "kaleidoscope_cookery:chili_seed",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "kaleidoscope_chinesefood:salt",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 75
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25
+}

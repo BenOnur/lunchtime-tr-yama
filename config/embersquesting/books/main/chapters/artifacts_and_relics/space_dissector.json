@@ -1,0 +1,42 @@
+{
+  "title": "Uzay Disektörü",
+  "description": [
+    "Space Dissector bir çift bağlantılı portal oluşturur.",
+    "",
+    "İlk portalı aradığınız yere yerleştirmek için tuşunu basılı tutun, ardından ikincisini yerleştirmek için bırakın. Bir portala giren her yaratık diğerinden çıkar. Yolda katı bloklar varsa portallar çalışmaz."
+  ],
+  "icon": "relics:space_dissector",
+  "x": 1,
+  "y": 6,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:space_dissector",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    },
+    {
+      "table": "relic_cache",
+      "type": "table"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

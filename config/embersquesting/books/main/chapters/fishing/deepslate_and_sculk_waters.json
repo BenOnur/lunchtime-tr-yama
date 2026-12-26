@@ -1,0 +1,47 @@
+{
+  "title": "Deepslate ve Sculk Suları",
+  "description": [
+    "Derin sularda balık tutmak için 'Y = 0'ın altına inin. Akuamarin Turna balığı oradaki herhangi bir suda ısırır.",
+    "",
+    "Parlayan Karanlık yalnızca Derin Karanlıkta yaşar. Sculk Bait ısırma olasılığını artırır."
+  ],
+  "icon": "starcatcher:aquamarine_pike",
+  "x": 7,
+  "y": 1,
+  "deps": {
+    "all": [
+      "fishing/cave_angling"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:aquamarine_pike",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:glowing_dark",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:glow_ink_sac",
+      "count": 4
+    },
+    {
+      "item": "minecraft:echo_shard",
+      "type": "item"
+    },
+    {
+      "item": "spelunkery:glowstick",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare"
+}

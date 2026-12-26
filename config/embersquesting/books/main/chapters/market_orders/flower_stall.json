@@ -1,0 +1,42 @@
+{
+  "title": "Çiçek Tezgahı",
+  "description": [
+    "Birisi evleniyor. Büyük bir kucak dolusu çiçek getirin.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "minecraft:poppy",
+  "x": 6,
+  "y": 7,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "tag": "minecraft:flowers",
+      "count": 32,
+      "mode": "consume",
+      "type": "item",
+      "title": "Deliver 32 flowers (any kind)"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:sprocket",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

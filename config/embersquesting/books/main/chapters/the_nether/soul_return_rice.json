@@ -1,0 +1,43 @@
+{
+  "title": "Ruh Dönüşü Pilavı",
+  "description": [
+    "Nether'da kaybolmak veya sıkışıp kalmak yalnızca birkaç saniye sürer.",
+    "",
+    "§6Soul Return Rice§r'ı (Kaleydoskop Nether'den) üç Ruh Biberi, üç ruh kumu veya ruh toprağı ve Yıldız Tozu ile bir tencerede pişirin, ardından bir kasede servis edin. Onu yemek sizi en son öldüğünüz yere geri gönderir."
+  ],
+  "icon": "kaleidoscope_nether:soul_return_rice",
+  "x": 2,
+  "y": 3,
+  "deps": {
+    "all": [
+      "the_nether/the_nether"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "kaleidoscope_nether:nether_stove",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_nether:soul_return_rice",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "kaleidoscope_nether:soul_return_rice",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "farmersdelight:rice",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

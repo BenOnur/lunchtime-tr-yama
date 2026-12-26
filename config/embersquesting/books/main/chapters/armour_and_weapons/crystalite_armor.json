@@ -1,0 +1,44 @@
+{
+  "title": "Kristalit Zırh",
+  "description": [
+    "Bunu yapmak için, Terminit Zırhını Aurora Kristal Parçaları ve bir İnfüzyon Kaidesi üzerinde bir Amber Cevheri ile aşılayın.",
+    "",
+    "Her parça size bir bonus verir:",
+    "• §6Boots:§r Size Çabukluk I verirler.",
+    "• §6Göğüs Plakası:§r Haste I'i verir.",
+    "• §6Full set:§r Size Rejenerasyon I'i verir."
+  ],
+  "icon": "betterend:crystalite_chestplate{Damage:0}",
+  "x": 9,
+  "y": 24,
+  "deps": {
+    "all": [
+      "armour_and_weapons/terminite_armor"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "betterend:crystalite_chestplate",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "betterend:crystal_shards",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "betterend:terminite_ingot",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare"
+}

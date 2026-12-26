@@ -1,0 +1,40 @@
+{
+  "title": "Basitçe Kılıçlar",
+  "description": [
+    "Runik Tabletler dünyanın her yerinde ganimet sandıklarında ve fıçılarda bulunur. Onları güvende tutun!",
+    "",
+    "§6Runik silahlar:§r Bir Demircilik Masasında, bir Runik Tableti, bir §6Netherite§r Simply Swords silahını ve bir Elmas'ı birleştirin. Rastgele bir runik güce sahip bir Runik silah alacaksınız ve netheritten daha güçlü. Gücü sevmiyor musun? Tekrar yuvarlamak için bunu başka bir tablet ve Diamond ile tekrar yapın. Runik silahlar uyandırılamaz.",
+    "",
+    "§6Benzersiz silahlar§r sabit özel yeteneklere sahip olanlardır. Onları yaratamazsınız. Bunları yalnızca ganimetlerde bulabilirsiniz. Onları uyandırmak için Runik Ocak'ta Runik Tabletlerle besleyin."
+  ],
+  "icon": "simplyswords:runic_tablet",
+  "x": 10,
+  "y": 3,
+  "deps": {
+    "all": [
+      "overworld/charting_the_overworld"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "simplyswords:runic_tablet",
+      "type": "item",
+      "title": "Find a Runic Tablet"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "simplyswords:runic_tablet",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:diamond",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

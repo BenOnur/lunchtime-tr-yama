@@ -1,0 +1,38 @@
+{
+  "title": "Ahşap Tekne",
+  "description": [
+    "Basit bir ahşap tekne, su üzerinde seyahat etmenin ilk adımıdır.",
+    "",
+    "Sizi nehirlerden ve kıyı koylarından hızla geçirir. Daha büyük §6Küçük Gemiler tekneleri bunun yerine tersanede inşa edilir."
+  ],
+  "x": 1,
+  "y": 4,
+  "tasks": [
+    {
+      "tag": "minecraft:boats",
+      "type": "item",
+      "title": "Any #minecraft:boats"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:canvas",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:lead",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:cod",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ],
+  "shape": "rsquare"
+}

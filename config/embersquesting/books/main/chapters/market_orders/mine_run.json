@@ -1,0 +1,49 @@
+{
+  "title": "Maden Çalışması",
+  "description": [
+    "Demirhaneler için kömür ve borular için bakır.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "minecraft:coal",
+  "x": 6,
+  "y": 3,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "count": 64,
+      "mode": "consume",
+      "item": "minecraft:coal"
+    },
+    {
+      "type": "item",
+      "count": 16,
+      "mode": "consume",
+      "tag": "forge:ingots/copper",
+      "title": "Deliver 16 copper ingots"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ],
+  "repeat": {
+    "reset": "weekly",
+    "day": "monday",
+    "time": "06:00"
+  },
+  "optional": true,
+  "shape": "rsquare"
+}

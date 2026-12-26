@@ -1,0 +1,57 @@
+{
+  "title": "Rustik Üretim İstasyonları",
+  "description": [
+    "Farm & Charm'ın çiftliğinizin çevresine kurabileceğiniz kendi mutfak istasyonları vardır. İşte her birinin yaptığı:",
+    "",
+    "• §6Stove:§r Bu, ekmek ve turtaları pişirir.",
+    "• §6Kıyma:§r Et ve tahılları öğütür.",
+    "• §6Kızartma:§r Bu, doyurucu yemekleri pişirir. Yumurtalı Pastırma, bir kapta servis edilen pastırma, yumurta ve tereyağından oluşan bir kızartma yemeğidir."
+  ],
+  "icon": "farm_and_charm:roaster",
+  "x": 10,
+  "y": 12,
+  "deps": {
+    "all": [
+      "farming_and_feasts/farm_and_charm_countryside"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "farm_and_charm:stove",
+      "type": "item"
+    },
+    {
+      "item": "farm_and_charm:mincer",
+      "type": "item"
+    },
+    {
+      "item": "farm_and_charm:roaster",
+      "type": "item"
+    },
+    {
+      "item": "farm_and_charm:bacon_with_eggs",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farm_and_charm:farmers_breakfast",
+      "type": "item"
+    },
+    {
+      "type": "item",
+      "item": "farm_and_charm:oat_seeds",
+      "count": 8
+    },
+    {
+      "item": "minecraft:hay_block",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "hexagon"
+}

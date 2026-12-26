@@ -1,0 +1,51 @@
+{
+  "title": "Takas Piglin Takası",
+  "description": [
+    "Koleksiyoncu Yedeği: Bastion Hazinesi",
+    "Piglinler asla yeterince altına ulaşamaz! Bu homurdanan Piglin peluşunu eve götürmek için Altın Blokları, Altın Baltayı ve Yaldızlı Kara Taşı verin.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_piglin",
+  "x": 14,
+  "y": 9.5,
+  "deps": {
+    "all": [
+      "plushie_buddies/seeker_of_the_rare",
+      "plushie_buddies/the_grand_plushie_collector"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:gold_block",
+      "count": 2,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:gilded_blackstone",
+      "count": 4,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "minecraft:golden_axe",
+      "components": "{Damage:0}",
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_piglin",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

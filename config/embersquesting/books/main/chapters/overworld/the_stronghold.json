@@ -1,0 +1,47 @@
+{
+  "title": "Kale",
+  "description": [
+    "Kaleyi bulmak için kadim gözlerinizden birini atın. Her atışta gözü kırma şansı %10'dur, bu nedenle yerine koyamayacağınız bir atış yapmayın.",
+    "",
+    "Portal odasını bulana kadar yer altı koridorlarında savaşın. Daha sonra Sona giden yolu açmak için 12 farklı gözü çerçeve bloklarına yerleştirin."
+  ],
+  "icon": "endrem:ancient_portal_frame",
+  "x": 16,
+  "y": 5,
+  "deps": {
+    "all": [
+      "overworld/the_12_ancient_eyes"
+    ]
+  },
+  "tasks": [
+    {
+      "structure": "integrated_stronghold:stronghold",
+      "type": "location",
+      "title": "Enter the Integrated Stronghold",
+      "icon": "endrem:ancient_portal_frame"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:ender_eye",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "numismatics:cog",
+      "type": "item",
+      "count": 1
+    },
+    {
+      "points": 300,
+      "type": "xp"
+    }
+  ],
+  "tags": [
+    "end",
+    "progression",
+    "stronghold"
+  ],
+  "shape": "diamond",
+  "size": 1.5
+}

@@ -1,0 +1,145 @@
+{
+  "profession": "lunchtimejobs:bartender",
+  "tiers": [
+    {
+      "level": 5,
+      "key": "fermentation",
+      "name": "Fermantasyon",
+      "description": "Fıçıda demle.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "keg",
+          "name": "Fıçı",
+          "description": "Bir fıçı üret.",
+          "items": [
+            "brewinandchewin:keg"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "key": "pressing",
+      "name": "Sıkma",
+      "description": "Meyveyi sıkıp meyve suyu yap.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "presses",
+          "name": "Presler",
+          "description": "Elma presi, üzüm kazanı ve sıkma teknesi üret.",
+          "items": [
+            "vinery:apple_press",
+            "vinery:grapevine_pot",
+            "kaleidoscope_tavern:pressing_tub"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "key": "winemaker",
+      "name": "Şarapçı",
+      "description": "Şarap ve kokteyller yap.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "fermentation_barrel",
+          "name": "Fermantasyon Fıçısı",
+          "description": "Bir fermantasyon fıçısı üret.",
+          "items": [
+            "vinery:fermentation_barrel"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "shaker",
+          "name": "Çalkalayıcı",
+          "description": "Bir kokteyl çalkalayıcı üret.",
+          "items": [
+            "kaleidoscope_tavern:shaker"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "key": "tavern_cellar",
+      "name": "Han Mahzeni",
+      "description": "Fıçıdan içecek servis et.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "barrel_and_tap",
+          "name": "Fıçı ve Musluk",
+          "description": "Han fıçısı ve musluğunu üret.",
+          "items": [
+            "kaleidoscope_tavern:barrel",
+            "kaleidoscope_tavern:tap"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 25,
+      "key": "brewhouse",
+      "name": "Birahane",
+      "description": "Bira demle.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "wooden_brewingstation",
+          "name": "Ahşap Demleme İstasyonu",
+          "description": "Ahşap demleme istasyonunu üret.",
+          "items": [
+            "brewery:wooden_brewingstation"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 30,
+      "key": "distillery",
+      "name": "Damıtımevi",
+      "description": "Daha fazla demle ve bir sahil barı aç.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "copper_brewingstation",
+          "name": "Bakır Demleme İstasyonu",
+          "description": "Bakır demleme istasyonunu üret.",
+          "items": [
+            "brewery:copper_brewingstation"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "palm_bar",
+          "name": "Palmiye Barı",
+          "description": "Bir palmiye barı üret.",
+          "items": [
+            "beachparty:palm_bar"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 35,
+      "key": "master_brewer",
+      "name": "Usta Biracı",
+      "description": "En kaliteli demleme istasyonu.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "netherite_brewingstation",
+          "name": "Netherite Demleme İstasyonu",
+          "description": "Netherite demleme istasyonunu üret.",
+          "items": [
+            "brewery:netherite_brewingstation"
+          ]
+        }
+      ]
+    }
+  ]
+}

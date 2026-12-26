@@ -1,0 +1,52 @@
+{
+  "title": "Şef",
+  "description": [
+    "Hemen hemen her yemek pişirme Şef için önemlidir. El işi masaları, fırınlar ve kamp ateşleri hepsi önemlidir ve kesme tahtaları ve tavaları kullanarak ve tencereden servis yaparak daha fazlasını elde edersiniz.",
+    "",
+    "Bir tencere güveç pişirin."
+  ],
+  "icon": "farmersdelight:cooking_pot",
+  "x": 10,
+  "y": 8,
+  "deps": {
+    "all": [
+      "lunchtime_jobs"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "farmersdelight:beef_stew",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "farmersdelight:tomato",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "farmersdelight:onion",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 75
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "chef"
+  ],
+  "lines_in": "hover"
+}

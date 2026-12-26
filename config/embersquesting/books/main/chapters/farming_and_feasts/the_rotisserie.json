@@ -1,0 +1,40 @@
+{
+  "title": "Rotisserie",
+  "description": [
+    "Siz başka şeylerle uğraşırken Shawarma Spit sizin için et kızartır. Redstone ile çalıştırıldığında yemek pişiriyor. Yiyecekleri çıkarmadan önce gücü kapatmayı unutmayın.",
+    "",
+    "İşler: Shawarma Spit'in Şef 30'a ihtiyacı var. Takımda Şef yok mu? Spit'i olan birinden satın alabilirsiniz."
+  ],
+  "icon": "kaleidoscope_cookery:shawarma_spit",
+  "x": 18,
+  "y": 8,
+  "deps": {
+    "all": [
+      "farming_and_feasts/prep_and_roasting"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "kaleidoscope_cookery:shawarma_spit"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:mutton",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "minecraft:chicken",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

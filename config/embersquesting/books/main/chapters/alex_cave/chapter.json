@@ -1,0 +1,19 @@
+{
+  "title": "§2Mağaralar §a& §bMeraklar§r",
+  "icon": "alexscaves:cave_book",
+  "order": 11,
+  "scope": "solo",
+  "tags": [
+    "exploration",
+    "caves",
+    "adventure"
+  ],
+  "world_reveal": false,
+  "world_toggle": true,
+  "group": "lunch_butt",
+  "defaults": {
+    "progression": "linear"
+  },
+  "world": "cave",
+  "style": "world"
+}

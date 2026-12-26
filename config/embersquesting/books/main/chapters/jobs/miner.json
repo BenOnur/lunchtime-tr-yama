@@ -1,0 +1,47 @@
+{
+  "title": "Miner",
+  "description": [
+    "Yalnızca kendi madeninden çıkardığın cevher Miner'a sayılır. Kadim Enkaz en fazla XP'yi verir ve Silk Touch ile çıkarılan cevher hiçbir şey vermez.",
+    "",
+    "İyi miktarda cevher çıkar."
+  ],
+  "icon": "minecraft:iron_pickaxe",
+  "x": 16,
+  "y": 4,
+  "deps": {
+    "all": [
+      "lunchtime_jobs"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "break_block",
+      "block": "#forge:ores",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:torch",
+      "count": 32
+    },
+    {
+      "type": "xp",
+      "points": 75
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "miner"
+  ],
+  "lines_in": "hover"
+}

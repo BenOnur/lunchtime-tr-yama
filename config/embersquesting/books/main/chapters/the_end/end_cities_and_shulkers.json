@@ -1,0 +1,46 @@
+{
+  "title": "Son Şehirler ve Shulkerlar",
+  "description": [
+    "End Şehirleri, sandıklarında büyülü elmas teçhizat ve duvarlarında shulker'larla dış End adalarında duruyor.",
+    "",
+    "Shulker mermilerinden kaçının veya Havaya Yükselmeyi temizlemek için süt taşıyın. Shulker Kutuları oluşturmak için Shulker Kabukları toplayın."
+  ],
+  "icon": "minecraft:shulker_box",
+  "x": 4,
+  "y": 2,
+  "deps": {
+    "all": [
+      "the_end/the_ender_dragon"
+    ]
+  },
+  "tasks": [
+    {
+      "structure": "minecraft:end_city",
+      "type": "location",
+      "title": "Find an End City ",
+      "icon": "minecraft:shulker_box"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:shulker_shell",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:purpur_block",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "diamond",
+  "tags": [
+    "end",
+    "progression",
+    "shulker"
+  ]
+}

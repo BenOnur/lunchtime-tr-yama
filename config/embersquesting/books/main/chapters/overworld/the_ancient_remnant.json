@@ -1,0 +1,68 @@
+{
+  "title": "Lanetli Piramit",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "cataclysm:ancient_remnant",
+      "height": 120,
+      "scale": 20.0,
+      "yaw": 215.0,
+      "pitch": -8.0,
+      "spin": true,
+      "pose": "idle"
+    },
+    "Çölün Gözü Lanetli Piramit'e götürür. Antik Kalıntı onun altında bir yerde uyuyor.",
+    "",
+    "Bol miktarda meşale getirin. Tuzaklar neredeyse boss kadar kötü.",
+    {
+      "type": "item",
+      "items": [
+        "cataclysm:remnant_skull",
+        "cataclysm:sandstorm_in_a_bottle",
+        "cataclysm:ancient_metal_block"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "cataclysm:desert_eye",
+  "x": 7,
+  "y": 7,
+  "deps": {
+    "all": [
+      "overworld/charting_the_overworld"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "cataclysm:desert_eye"
+    },
+    {
+      "type": "location",
+      "structure": "cataclysm:cursed_pyramid",
+      "title": "Find The Cursed Pyramid",
+      "icon": "cataclysm:desert_eye"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:torch",
+      "count": 32
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "optional": true,
+  "shape": "octagon",
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Alev Çubukları",
+  "description": [
+    "Grubunuz Lokantayı açtığında kilidi açılır.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "minecraft:blaze_rod",
+  "x": 6,
+  "y": 9.0,
+  "deps": {
+    "all": [
+      "grand_opening/tier_1_diner"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:cog",
+      "count": 1,
+      "mode": "consume",
+      "title": "Pay 1 Cog"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:blaze_rod",
+      "count": 4
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

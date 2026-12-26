@@ -1,0 +1,43 @@
+{
+  "title": "Dark Arcanist Evoker Exchange",
+  "description": [
+    "Koleksiyoncu Yedeği: Woodland Malikanesi",
+    "Evoker'lar Woodland Malikanelerinde saklanır ve baskınlara katılır. Bu küçük Evoker peluşu için zorluklarla kazanılmış Ölümsüz Totem'i ve biraz Zümrüt takas edin.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_evoker",
+  "x": 11,
+  "y": 13,
+  "deps": {
+    "all": [
+      "plushie_buddies/seeker_of_the_rare",
+      "plushie_buddies/the_grand_plushie_collector"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:totem_of_undying",
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:emerald",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_evoker",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

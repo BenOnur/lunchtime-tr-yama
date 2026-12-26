@@ -1,0 +1,134 @@
+{
+  "title": "Pişirme Tenceresi",
+  "description": [
+    {
+      "align": "center",
+      "color": "#C2185B",
+      "text": "§c§lThe Cooking Pot — Hearty Stews & Soups",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "world_preview": true,
+      "pitch": -22.0,
+      "zoom": 1.15,
+      "height": 155,
+      "yaw": 225.0,
+      "layers": [
+        [
+          "CDC",
+          "DCD",
+          "CDC"
+        ],
+        [
+          "   ",
+          "CS ",
+          "   "
+        ],
+        [
+          "   ",
+          "BP ",
+          "   "
+        ]
+      ],
+      "key": {
+        "P": "farmersdelight:cooking_pot[facing=north,support=none]",
+        "S": "farmersdelight:stove[facing=north,lit=true]",
+        "C": "minecraft:calcite",
+        "D": "minecraft:deepslate_tiles",
+        "B": "farmersdelight:cutting_board[facing=north]"
+      },
+      "type": "scene"
+    },
+    "Pişirme Tenceresi, doyurucu güveçler, köriler, makarnalar ve güveçler için 6'ya kadar malzemeyi karıştırmanıza olanak tanır. İşte nasıl kullanılacağı:",
+    "",
+    "• §6Isı:§r Yanan bir Kamp Ateşi, Soba, Magma Bloğu veya ateş gibi bir ısı kaynağının hemen üzerine yerleştirin.",
+    "• §6Serving:§r Porsiyonları servis etmek için kap yuvasına bir yığın §6Ahşap Kaseler§r koyun.",
+    "• §6Buffs:§r Pek çok tencere yemeği size §6Rahatlık§r veya §6Beslenme§r verir.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "farmersdelight:cooking_pot",
+        "farmersdelight:stove",
+        "minecraft:bowl",
+        "farmersdelight:chicken_soup"
+      ],
+      "size": 24,
+      "type": "item"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "align": "center",
+      "color": "#D35400",
+      "text": "§6§lVerified Crafting Blueprint",
+      "scale": 1.05,
+      "type": "label"
+    },
+    {
+      "recipe": "farmersdelight:cooking_pot",
+      "type": "recipe"
+    },
+    {
+      "style": "reveal",
+      "type": "divider"
+    },
+    {
+      "align": "center",
+      "color": "#2ECC71",
+      "text": "§a§l✔ Mastered: Hearty Stews & Comfort Meals",
+      "scale": 1.05,
+      "type": "label"
+    },
+    "§7§lKüçük bir ipucu:§r§7 Konfor, ne kadar aç olursanız olun doğal bir şekilde iyileşmenizi sağlar. Beslenme, iyileştiğiniz zamanlar dışında yiyecek barınızın düşmesini engeller.§r"
+  ],
+  "icon": "farmersdelight:cooking_pot",
+  "x": 3,
+  "y": 6,
+  "deps": {
+    "all": [
+      "farming_and_feasts/the_stove"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "farmersdelight:cooking_pot",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:beef_stew",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:bowl",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "farmersdelight:onion",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "farmersdelight:rice",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25
+}

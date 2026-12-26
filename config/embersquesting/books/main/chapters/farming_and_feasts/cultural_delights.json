@@ -1,0 +1,54 @@
+{
+  "title": "Kültürel Lezzetler",
+  "description": [
+    "Kültürel Lokumlar mısır, avokado ve salatalık gibi yeni mahsulleri tarlalarınıza getiriyor. İşte onlarla yapabileceğiniz birkaç şey:",
+    "",
+    "• §6Tortilla:§r Mısır hamurunu su kovasıyla mısır hamuruna dönüştürün, ardından Tortilla şeklinde pişirin.",
+    "• §6Taco ve burrito:§r Tortillalarınızı taco ve burritolara sarın.",
+    "• §6Doyurucu Salata:§r Bu, domates, avokado, mısır, salatalık ve bir kase alır."
+  ],
+  "icon": "culturaldelights:chicken_taco",
+  "x": 1,
+  "y": 8,
+  "deps": {
+    "all": [
+      "farming_and_feasts/the_cooking_pot"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "culturaldelights:tortilla",
+      "type": "item"
+    },
+    {
+      "item": "culturaldelights:chicken_taco",
+      "type": "item"
+    },
+    {
+      "item": "culturaldelights:hearty_salad",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "culturaldelights:avocado",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "culturaldelights:eggplant_seeds",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "culturaldelights:corn_kernels",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "circle"
+}

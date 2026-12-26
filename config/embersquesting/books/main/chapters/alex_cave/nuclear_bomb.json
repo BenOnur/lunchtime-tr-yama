@@ -1,0 +1,88 @@
+{
+  "title": "Atom bombası",
+  "description": [
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "RRRRR",
+          "RRRRR",
+          "RRRRR",
+          "RRRRR"
+        ],
+        [
+          " M M ",
+          "  B  ",
+          "     ",
+          "     "
+        ]
+      ],
+      "key": {
+        "R": "alexscaves:radrock",
+        "M": "alexscaves:metal_barrel",
+        "B": "alexscaves:nuclear_bomb"
+      },
+      "height": 160,
+      "yaw": 225,
+      "pitch": -22,
+      "zoom": 1.0,
+      "interactive": true,
+      "materials": true,
+      "world_preview": true
+    },
+    {
+      "type": "item",
+      "items": [
+        "alexscaves:nuclear_bomb",
+        "alexscaves:remote_detonator",
+        "alexscaves:uranium",
+        "alexscaves:tremorzilla_egg"
+      ],
+      "size": 24,
+      "align": "center"
+    },
+    "Nükleer Bomba arkasında büyük bir krater ve radyasyon bırakır. Uzaktaki bir Uzaktan Patlatıcı ile patlatın.",
+    "",
+    "Bir sunucuda, önce etrafa sorun ve asla kimsenin yapısının yakınına ateş etmeyin."
+  ],
+  "icon": "alexscaves:nuclear_bomb",
+  "x": 8,
+  "y": 4,
+  "deps": {
+    "all": [
+      "alex_cave/the_toxic_caves"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "alexscaves:nuclear_bomb",
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:remote_detonator",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:waste_drum",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "alexscaves:polymer_plate",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:tnt",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 350
+    }
+  ],
+  "shape": "hexagon"
+}

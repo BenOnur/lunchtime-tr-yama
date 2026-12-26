@@ -1,0 +1,48 @@
+{
+  "title": "Alev Kolye",
+  "description": [
+    "The Flame Pendant can set attackers on fire when you take damage.",
+    "",
+    "Saldırganı ateşe verme ihtimali %40'tır ve ateşlendiğinde siz de Ateş Direnci kazanırsınız."
+  ],
+  "icon": "artifacts:flame_pendant",
+  "x": 13.5,
+  "y": 5,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:flame_pendant",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:magma_cream",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:fire_charge",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

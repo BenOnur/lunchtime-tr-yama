@@ -1,0 +1,58 @@
+{
+  "title": "Passive Income: The Selling Bin",
+  "description": [
+    {
+      "align": "center",
+      "color": "#4CAF50",
+      "text": "§a§lPassive Income: The Selling Bin §e✦",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    "§6Selling Bin§r, çiftliğinizden fazla çaba harcamadan para kazanmanın kolay bir yoludur.",
+    "",
+    "Fazladan mahsulünüzü, yumurtalarınızı, yününüzü, etinizi ve balığınızı çöp kutusuna koyun, ardından Sat veya Tümünü Sat tuşuna basın veya Otomatik Satış'ı açın. Paralarınızı hemen alırsınız.",
+    "",
+    "Bu, hasattan arta kalanlarınızın sandıklarda çürüyerek durmamasını sağlamanın kullanışlı bir yoludur.",
+    "",
+    "§7§lKüçük bir ipucu:§r§7 Neye satıldığını görmek için bir ürünün üzerinde Shift tuşunu basılı tutun.§r",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "selling_bin:selling_bin",
+        "numismatics:spur",
+        "numismatics:bevel",
+        "numismatics:sprocket"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "selling_bin:selling_bin",
+  "x": 8,
+  "y": 6,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_the_market"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "selling_bin:selling_bin",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:spur",
+      "count": 16,
+      "type": "item"
+    }
+  ],
+  "shape": "rsquare"
+}

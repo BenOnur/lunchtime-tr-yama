@@ -1,0 +1,52 @@
+{
+  "title": "Çiftlik ve Cazibe Kırsalı",
+  "description": [
+    "Farm & Charm, arpa, yulaf ve birçok kırsal çekicilik katıyor. Toprağa yeni mahsuller alın ve bir Tahta Silo inşa edin. Yabani arpa ve yabani yulaf gibi yabani bitkileri kurutup kemik unu haline getiriyor.",
+    "",
+    "Pulluk ve gübre gibi daha büyük araçlarının kilidi Çiftçi tarafından açılır. Bunları İşler bölümünde bulacaksınız."
+  ],
+  "icon": "farm_and_charm:plow",
+  "x": 9,
+  "y": 10,
+  "deps": {
+    "all": [
+      "farming_and_feasts/farming_and_feasts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "farm_and_charm:silo_wood",
+      "type": "item"
+    },
+    {
+      "item": "farm_and_charm:barley_seeds",
+      "type": "item"
+    },
+    {
+      "type": "item",
+      "item": "farm_and_charm:oat_seeds"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farm_and_charm:barley_seeds",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "farm_and_charm:oat_seeds",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 75
+    },
+    {
+      "type": "item",
+      "item": "minecraft:bone_meal",
+      "count": 8
+    }
+  ],
+  "shape": "rsquare"
+}

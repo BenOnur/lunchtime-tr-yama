@@ -1,0 +1,44 @@
+{
+  "title": "Overworld'ün haritasını çıkarmak",
+  "description": [
+    "Overworld, yeniden işlenmiş zindanlar, tavernalar, tapınaklar ve boss arenalarıyla doludur. Yola çıkmak için bir pusula ve harita yeterlidir.",
+    "",
+    "İşler: Explorer 10'da doğrudan biyomlara ve yapılara işaret eden Doğanın Pusulasını ve Kaşifin Pusulasını üretebilirsiniz."
+  ],
+  "icon": "minecraft:filled_map",
+  "x": 8,
+  "y": 5,
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:compass"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:map"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:map",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "farmersdelight:sweet_berry_cookie",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "minecraft:bread",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "size": 1.5,
+  "shape": "rsquare"
+}

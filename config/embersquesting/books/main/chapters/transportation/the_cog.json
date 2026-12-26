@@ -1,0 +1,62 @@
+{
+  "title": "Dişli",
+  "description": [
+    "§6Cog§r, Küçük Gemilerden gelen ilk gerçek yelkenli geminizdir.",
+    "",
+    "It has a sail that catches the wind and a 108-slot cargo hold for carrying supplies. Ships are built at a Dockyard, and that's also where you fix hull damage. Sneak-right-click the ship to open its storage.",
+    "",
+    "İşler: Tersanenin Explorer 30'a ihtiyacı var. Bu işi yapan biri bunu sizin için de yapabilir.",
+    "",
+    "§7§lKüçük bir ipucu:§r§7 Bir Tersane inşa etmek için bir Tersanenin yanı sıra 192 Kalas, 24 Beyaz Yün, 12 İp ve 48 Demir Külçesine ihtiyacınız olacak. Sadece onlara sahip olmanız yeterli, böylece burada sizden hiçbir şey alınamaz.§r"
+  ],
+  "x": 5,
+  "y": 1,
+  "tasks": [
+    {
+      "item": "smallships:dockyard",
+      "type": "item"
+    },
+    {
+      "tag": "minecraft:planks",
+      "count": 192,
+      "type": "item",
+      "title": "192 Planks (any wood)"
+    },
+    {
+      "item": "minecraft:white_wool",
+      "count": 24,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:string",
+      "count": 12,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:iron_nugget",
+      "count": 48,
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:canvas",
+      "type": "item",
+      "count": 6
+    },
+    {
+      "item": "minecraft:compass",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:lantern",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "hexagon"
+}

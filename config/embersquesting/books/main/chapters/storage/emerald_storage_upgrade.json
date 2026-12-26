@@ -1,0 +1,40 @@
+{
+  "title": "Yığın Yükseltme IV",
+  "description": [
+    "§aStack Yükseltme Tier 4§r, her yuvanın 16 kat daha fazla yığın tutmasını sağlar.",
+    "",
+    "Sondaj makinelerinden gelen parke taşları, yıkama iplerinden gelen demir külçeleri veya su çiftliklerinden gelen yosunlar gibi gerçekten büyük malzeme yığınları için yapılmıştır."
+  ],
+  "icon": "sophisticatedstorage:stack_upgrade_tier_4",
+  "x": 9,
+  "y": 1,
+  "deps": {
+    "all": [
+      "storage/storage_drawers"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "sophisticatedstorage:stack_upgrade_tier_4",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "sophisticatedstorage:upgrade_base",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:emerald",
+      "type": "item",
+      "count": 6
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

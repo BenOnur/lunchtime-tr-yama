@@ -1,0 +1,39 @@
+{
+  "title": "Netherfused Gems",
+  "description": [
+    "Netherfused Gems go into the sockets of Simply Swords' unique weapons and give them a Nether Power.",
+    "",
+    "İşler: Netherfused Gem'in Demirci 35'e ihtiyacı var. Bu işi yapan biri bunu sizin için de yapabilir."
+  ],
+  "icon": "simplyswords:netherfused_gem",
+  "x": 8.5,
+  "deps": {
+    "all": [
+      "armour_and_weapons/the_runic_forge"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "simplyswords:netherfused_gem",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "simplyswords:runic_tablet",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:magma_cream",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare",
+  "y": 0,
+  "optional": true
+}

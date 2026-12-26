@@ -1,0 +1,71 @@
+{
+  "title": "Muhafazalı Fanlar",
+  "description": [
+    "Muhafazalı Fanlar, herhangi bir yakıt kullanmadan, çeteleri itebilecek veya tüm öğe yığınlarını aynı anda işleyebilecek güçlü bir rüzgar üfler. İşte yapabilecekleri:",
+    "",
+    "• §bToplu Yıkama:§r Çakıltaşı ve demir külçelerini yıkamak veya kumu kil toplarına dönüştürmek için suya hava üfleyin.",
+    "• §cToplu Eritme:§r Kömür kullanmadan ham cevherleri eritmek için lavlara hava üfleyin.",
+    "• §5Bulk Haunting:§r Kaldırım taşını kara taşa veya kumu ruh kumuna dönüştürmek için ruh ateşine hava üfleyin.",
+    "• §6Toplu Sigara İçme:§r Bol miktarda çiğ eti hızlı bir şekilde pişirmek için ateşe veya kamp ateşine hava üfleyin.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "create:encased_fan",
+        "minecraft:water_bucket",
+        "minecraft:lava_bucket",
+        "minecraft:soul_campfire"
+      ],
+      "size": 24,
+      "type": "item"
+    },
+    {
+      "style": "reveal",
+      "type": "divider"
+    },
+    {
+      "align": "center",
+      "color": "#2ECC71",
+      "text": "§a§l✔ Mastered: Zero-Fuel Batch Smelting",
+      "scale": 1.05,
+      "type": "label"
+    },
+    "§7§lKüçük bir ipucu:§r§7 Kamp ateşini lav kaynağı bloğuyla değiştirin; fanınız tek bir parça kömür bile kullanmadan 64 ham cevherden oluşan yığının tamamını tek seferde eritebilir.§r"
+  ],
+  "icon": "create:encased_fan",
+  "x": 1.5,
+  "y": 19.5,
+  "deps": {
+    "all": [
+      "create/andesite_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:encased_fan",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:andesite_casing",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "create:andesite_alloy",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

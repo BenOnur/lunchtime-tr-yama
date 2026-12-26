@@ -1,0 +1,48 @@
+{
+  "title": "Ateş Eldiveni",
+  "description": [
+    "Fire Gauntlet, yakın dövüş saldırılarınızın yangın hasarı vermesini sağlar.",
+    "",
+    "Her vuruş hedefi ateşe verir."
+  ],
+  "icon": "artifacts:fire_gauntlet",
+  "x": 17,
+  "y": 4,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:fire_gauntlet",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:magma_cream",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:fire_charge",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Paletler",
+  "description": [
+    "Paletler suda iki kat daha hızlı yüzmenizi sağlar.",
+    "",
+    "Dalıştan önce bunları taktığınızda Muhafızlardan, Boğulmuşlardan ve su altı akıntılarından kolayca daha hızlı yüzersiniz."
+  ],
+  "icon": "artifacts:flippers",
+  "x": 17.5,
+  "y": 10.5,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:flippers",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:prismarine_crystals",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:sea_pickle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

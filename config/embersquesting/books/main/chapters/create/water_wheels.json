@@ -1,0 +1,100 @@
+{
+  "title": "Su Çarkları",
+  "description": [
+    {
+      "type": "label",
+      "text": "§6§lWater Wheels — Primary Kinetic Power",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#E67E22"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "CCCCC",
+          "CCCCC",
+          "CCCCC"
+        ],
+        [
+          "C W C",
+          "C RHC",
+          "CCCCC"
+        ]
+      ],
+      "key": {
+        "C": "minecraft:stone_bricks",
+        "W": "minecraft:water[level=0]",
+        "R": "create:water_wheel[facing=north]",
+        "H": "create:shaft[axis=x]"
+      },
+      "height": 150,
+      "yaw": 220,
+      "pitch": -25,
+      "zoom": 1.05,
+      "interactive": true,
+      "materials": true,
+      "world_preview": true
+    },
+    "Su Çarkları erkenden güç kazanmanın en kolay yoludur. Birini nasıl kuracağınız aşağıda açıklanmıştır:",
+    "",
+    "• Bir Su Çarkını, akan suyun çarkların arasından akacağı şekilde yerleştirin.",
+    "• Daha fazla tarafa su koymak size daha fazla güç sağlamayacaktır.",
+    "• Makinelerinize güç göndermek için Milleri tekerleğin her iki tarafına bağlayın.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "create:water_wheel",
+        "create:large_water_wheel",
+        "create:shaft",
+        "minecraft:water_bucket"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "create:water_wheel",
+  "x": 16,
+  "y": 13.5,
+  "deps": {
+    "all": [
+      "create/andesite_alloy"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:water_wheel",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:shaft",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "create:large_cogwheel",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:water_bucket",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

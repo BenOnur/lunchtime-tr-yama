@@ -1,0 +1,145 @@
+{
+  "profession": "lunchtimejobs:butcher",
+  "tiers": [
+    {
+      "level": 5,
+      "key": "hide_processor",
+      "name": "Deri İşleyici",
+      "description": "Derileri askıda kurut.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "skin_rack",
+          "name": "Deri Askısı",
+          "description": "Bir deri kurutma askısı üret.",
+          "items": [
+            "butchery:skin_rack"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "key": "meat_grinder",
+      "name": "Kıyma Makinesi",
+      "description": "Et çek ve kan topla.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "grinder",
+          "name": "Kıyma Makinesi",
+          "description": "Bir kıyma makinesi üret.",
+          "items": [
+            "butchery:meat_grinder"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "blood_grate",
+          "name": "Kan Izgarası",
+          "description": "Bir kan ızgarası üret.",
+          "items": [
+            "butchery:blood_grate"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "key": "bone_grinding",
+      "name": "Kemik Öğütme",
+      "description": "Kemikleri ve otları öğüt.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "pestle",
+          "name": "Havan ve Tokmak",
+          "description": "Bir havan ve tokmak üret.",
+          "items": [
+            "butchery:pestle_and_mortar"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "key": "preservation",
+      "name": "Saklama",
+      "description": "Eti bozulmaması için kurut.",
+      "rewards": [
+        {
+          "type": "machine",
+          "key": "keg_curing",
+          "name": "Kurutulmuş Et ve Tütsülenmiş Balık",
+          "description": "Fıçıda kurutulmuş et ve tütsülenmiş balık hazırla.",
+          "recipes": [
+            "brewinandchewin:fermenting/jerky",
+            "brewinandchewin:fermenting/kippers"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 25,
+      "key": "taxidermist",
+      "name": "Tahnitçi",
+      "description": "En iyi avlarını sergile.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "taxidermy",
+          "name": "Tahnit Masası",
+          "description": "Bir tahnit masası üret.",
+          "items": [
+            "butchery:taxidermy_table"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 30,
+      "key": "master_butcher",
+      "name": "Usta Kasap",
+      "description": "Netherite kasap aletleri.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "netherite_butchery",
+          "name": "Netherite Demir Testeresi ve Çekiç",
+          "description": "Demir testeresini ve çekici netherite'a yükselt.",
+          "items": [
+            "butchery:netherite_hacksaw",
+            "butchery:netherite_hammer"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "netherite_loot_tools",
+          "name": "Netherite Satır ve Deri Yüzme Bıçağı",
+          "description": "Satırı ve deri yüzme bıçağını netherite'a yükselt. Bulunanlar herkesçe kullanılabilir kalır.",
+          "items": [
+            "butchery:netherite_cleaver",
+            "butchery:netherite_skinning_knife"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    }
+  ],
+  "legacy": [
+    {
+      "key": "blood_grate",
+      "level": 5,
+      "reward": "blood_grate",
+      "name": "Blood Grate",
+      "description": "Earned at level 5 before it moved up: yours to keep."
+    }
+  ]
+}

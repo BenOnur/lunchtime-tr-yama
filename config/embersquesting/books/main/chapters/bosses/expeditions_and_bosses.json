@@ -1,0 +1,44 @@
+{
+  "title": "Keşifler ve Patronlar",
+  "description": [
+    {
+      "items": [
+        "cataclysm:the_incinerator",
+        "cataclysm:monstrous_helm",
+        "alexscaves:tectonic_shard"
+      ],
+      "size": 24,
+      "type": "item"
+    },
+    "Burası her büyük dövüşü bulacağınız yerdir ve hepsi isteğe bağlıdır. Her görev size patronu nerede bulacağınızı ve ne getireceğinizi söyler.",
+    "",
+    "Alex'in Mağaraları patronları Mağaralar ve Meraklılar bölümündedir. Ender Dragon ve Wither, The End ve The Nether'a aittir."
+  ],
+  "icon": "cataclysm:the_incinerator",
+  "x": 5,
+  "y": 5,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Prepare for Battle",
+      "icon": "cataclysm:the_incinerator"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:bread",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "size": 1.5,
+  "shape": "hexagon"
+}

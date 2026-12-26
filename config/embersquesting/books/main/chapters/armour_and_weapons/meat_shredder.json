@@ -1,0 +1,34 @@
+{
+  "title": "Et Parçalayıcı",
+  "description": [
+    "Witherite Külçeleri, Demir Blok ve kızıltaştan oluşan bir üretim masasında yapın.",
+    "",
+    "Önünüzdeki düşmanlara zarar vermek için sağ tıklayın. Bu darbeler, darbeler arasındaki olağan hasar bekleme süresini beklemez."
+  ],
+  "icon": "cataclysm:meat_shredder",
+  "x": 1,
+  "y": 14,
+  "tasks": [
+    {
+      "item": "cataclysm:meat_shredder",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:golden_apple",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "butchery:animal_fat",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Mağara Olta Balıkçılığı",
+  "description": [
+    "Mağaraların yakalayacak kendi balıkları vardır. İşte nereye bakacağınız:",
+    "",
+    "• §6Altın Yelpazeler:§r Mağara suyunda `Y = 0` ile `Y = 50` arasındaki ısırmalardır.",
+    "• §6Canlı Yosun:§r Yemyeşil Mağaralarda yaşar.",
+    "• §6Dripfins:§r Bunlar Damla Taş Mağaralarında yaşar.",
+    "",
+    "Yemyeşil Yem ve Damla Taş Yemi, Canlı Yosun ve Damla Yüzgeçlerin ısırma olasılığını artırır."
+  ],
+  "icon": "starcatcher:gold_fan",
+  "x": 7,
+  "y": 3,
+  "deps": {
+    "all": [
+      "fishing/starcatcher_rod"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:gold_fan",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:vivid_moss",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:dripfin",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher:dripstone_bobber",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:pointed_dripstone",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "spelunkery:glowstick",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare"
+}

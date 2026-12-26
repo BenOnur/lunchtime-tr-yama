@@ -1,0 +1,45 @@
+{
+  "title": "Andezit Makinaları",
+  "description": [
+    "Andezit alaşımına ve kaplamalara sahip olduğunuzda sıra gerçek makineler üretmeye gelir: Değirmen Taşları, Mekanik Karıştırıcılar, Kırma Çarkları ve Dağıtıcılar. Değirmen taşı en kolay olanıdır.",
+    "",
+    "Hangisi gerçekten sahip olduğunuz sorunu çözüyorsa onunla başlayın. Bu genellikle Create'e girmenin en iyi yoludur."
+  ],
+  "icon": "create:millstone",
+  "x": 12.5,
+  "y": 5.5,
+  "deps": {
+    "all": [
+      "create/andesite_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:millstone",
+      "type": "item",
+      "title": "Own a Millstone"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "create:andesite_alloy",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "create:shaft",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "optional": true,
+  "size": 1.5,
+  "shape": "circle",
+  "tags": [
+    "optional"
+  ]
+}

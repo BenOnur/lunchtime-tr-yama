@@ -1,0 +1,40 @@
+{
+  "title": "Starcatcher'ın Kılavuzu",
+  "description": [
+    "§6Starcatcher's Guide§r balık tutma el kitabınızdır.",
+    "",
+    "Bir balığın nerede yaşadığını, hangi havayı sevdiğini, hangi yemi en çok sevdiğini veya ne kadar derin olmayı sevdiğini öğrenmek istediğinizde kontrol edin."
+  ],
+  "icon": "starcatcher:starcatcher_guide",
+  "x": 7,
+  "y": 7,
+  "tasks": [
+    {
+      "item": "starcatcher:starcatcher_guide",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher:worm",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:string",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:iron_nugget",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ],
+  "size": 1.75,
+  "shape": "hexagon"
+}

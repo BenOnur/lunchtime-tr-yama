@@ -1,0 +1,73 @@
+{
+  "title": "Müdür",
+  "description": [
+    {
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "pose": "idle",
+      "entity": "minecraft:warden",
+      "height": 120,
+      "type": "entity",
+      "scale": 28.0,
+      "spin": true
+    },
+    "Bekçi kördür ama sizi sesiyle takip eder ve sizi duvarların içinden vurabilir. Çoğu oyuncu gizlice kaçar ve bu sorun değil.",
+    "",
+    "Eğer onunla savaşmak istiyorsanız, en iyi ekipmanınızı getirin ve açık alanda savaşın.",
+    {
+      "items": [
+        "minecraft:sculk_catalyst",
+        "minecraft:echo_shard"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "minecraft:sculk_shrieker",
+  "x": 3,
+  "y": 7,
+  "deps": {
+    "all": [
+      "bosses/expeditions_and_bosses"
+    ]
+  },
+  "tasks": [
+    {
+      "entity": "minecraft:warden",
+      "type": "kill",
+      "title": "Slay The Warden",
+      "icon": "minecraft:sculk_shrieker"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:echo_shard",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:sculk_catalyst",
+      "type": "item",
+      "count": 1
+    },
+    {
+      "item": "minecraft:golden_apple",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "numismatics:cog",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "levels": 5,
+      "type": "xp"
+    }
+  ],
+  "shape": "star",
+  "tags": [
+    "boss",
+    "challenge"
+  ]
+}

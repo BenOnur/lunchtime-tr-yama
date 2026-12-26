@@ -1,0 +1,43 @@
+{
+  "title": "Tren Gövdesi",
+  "description": [
+    "Tren Kasası yapmak için §6Sağlam Levha§r ile Pirinç Muhafaza'ya sağ tıklayın. Demir sac işe ​​yaramaz.",
+    "",
+    "Tren İstasyonları, sinyaller, ray gözlemcileri, Tren Kontrolleri, Tren Kapıları ve Tren Trapdoor'ları için Tren Muhafazasına ihtiyacınız olacak. Düz izlerin buna ihtiyacı yok."
+  ],
+  "icon": "create:railway_casing",
+  "x": 12.5,
+  "y": 25,
+  "deps": {
+    "all": [
+      "create/locomotives_and_trains"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:railway_casing",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:sturdy_sheet",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "create:track",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

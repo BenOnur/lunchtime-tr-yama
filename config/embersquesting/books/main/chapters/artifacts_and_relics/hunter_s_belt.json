@@ -1,0 +1,46 @@
+{
+  "title": "Avcı Kemeri",
+  "description": [
+    "Avcı Kemeri evcil hayvanlarınızın daha sert vurmasını sağlar."
+  ],
+  "icon": "relics:hunter_belt",
+  "x": 5,
+  "y": 3,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:hunter_belt",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "spelunkery:glowstick",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:coal",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

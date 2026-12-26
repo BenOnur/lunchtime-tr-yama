@@ -1,0 +1,57 @@
+{
+  "title": "Galena Eldiveni ve Maglev Rayları",
+  "description": [
+    "Manyetik Mağaralardaki Teletorlar bir Telecore düşürebilir. §6Galena Eldiveni§r'yi yapmak için Paketlenmiş Galena, Demirli Kireç Topları ve Kırmızı Neodimyum Külçe ile işleyin.",
+    "",
+    "Eldiveni hazırlıksız olarak ve bir demir veya netherit aletini ana elinizde tutun. Çeteleri vurmak veya blokları kazmak için aracı yaklaşık 20 blok başlatır.",
+    "",
+    "Azure Neodimyum Külçelerden yapılan Maglev Rayları, maden arabalarını havaya kaldırır ve normal raylardan daha hızlı hareket ettirir."
+  ],
+  "icon": "alexscaves:galena_gauntlet{Damage:0}",
+  "x": 2,
+  "y": 8,
+  "deps": {
+    "all": [
+      "alex_cave/the_magnetic_caves"
+    ]
+  },
+  "tasks": [
+    {
+      "entity": "alexscaves:teletor",
+      "type": "kill",
+      "title": "Slay a Teletor",
+      "icon": "alexscaves:telecore"
+    },
+    {
+      "item": "alexscaves:telecore",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "alexscaves:galena_gauntlet",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:magnetic_levitation_rail",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:seeking_arrow",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "create:track",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "circle"
+}

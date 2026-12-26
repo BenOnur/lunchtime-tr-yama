@@ -1,0 +1,50 @@
+{
+  "title": "Trust and Fellowship",
+  "description": [
+    "A horse learns to trust you through everyday care.",
+    "",
+    "Bond 0'dan 100'e çıkar. Şu şekilde çalışır:",
+    "",
+    "• §6Birlikte geçireceğiniz zamanlar:§r Atınızın yanında kaldığınızda yavaş yavaş büyür.",
+    "• §6Bakım:§r Fırça (+1), Altın Elma (+2) veya ilk İsim Etiketi (+10) daha fazlasını verir.",
+    "• §6Ödüller:§r Her 20 puan hız ve sıçrama katar.",
+    "• §6Düdük:§r Atınızın düdüğünüze cevap vermeden önce biraz bağa ihtiyacı vardır.",
+    "",
+    "§6P§r ile atınız için ıslık çalın. Sürüş sırasında istatistiklerini görmek için bilgi ekranını açın (anahtarlar Kontroller'de Icy'nin Daha İyi Atları altındadır)."
+  ],
+  "icon": "minecraft:golden_carrot",
+  "x": 1.5,
+  "y": 8.5,
+  "tasks": [
+    {
+      "item": "minecraft:golden_carrot",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:hay_block",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "type": "checkmark",
+      "title": "Inspect the Horse Info Screen"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:sugar",
+      "count": 16,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:lead",
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

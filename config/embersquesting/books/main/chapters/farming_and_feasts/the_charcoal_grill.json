@@ -1,0 +1,56 @@
+{
+  "title": "The Charcoal Grill",
+  "description": [
+    "Kömür Izgarası arka bahçenize gerçek bir barbekü hissi verir.",
+    "",
+    "Hiçbir zaman kömürü bitmiyor. Çakmaktaşı ve çelikle yakıp üzerine şişlerinizi koyun.",
+    "",
+    "Özel Baharat hazırlamak için Boş Baharat Şişesini doldurun ve dört saniye boyunca çalkalayın. Daha sonra şişleriniz piştikten sonra baharatlayın.",
+    "",
+    "Jobs: the Grill and Empty Seasoning Bottle need Chef 25. Someone with that job can make them for you, too."
+  ],
+  "icon": "kaleidoscope_grilling:grill",
+  "x": 16,
+  "y": 10,
+  "deps": {
+    "all": [
+      "farming_and_feasts/canola_oil_pressing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "kaleidoscope_grilling:grill",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_grilling:special_seasoning",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_grilling:grilled_lamb_skewer",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "kaleidoscope_grilling:skewer_plate",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:charcoal",
+      "type": "item",
+      "count": 12
+    },
+    {
+      "item": "kaleidoscope_grilling:grilled_lamb_skewer",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 125
+    }
+  ],
+  "shape": "hexagon",
+  "optional": true
+}

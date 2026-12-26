@@ -1,0 +1,56 @@
+{
+  "title": "Toplayıcının Araçları",
+  "description": [
+    "Yabani bitkileri toplamak doğru ekipmanla çok daha hızlıdır. İşte yardımcı olan şey:",
+    "",
+    "• §6Sickle:§r Mahsulleri hasat etmek ve yabani otları temizlemek için sağ tıklayın.",
+    "• §6Hasır Şapka:§r Giyin ve çimleri kırdığınızda Kaleydoskop tohumları düşer.",
+    "• §6Meyve Sepeti:§r Sekiz adet yığın tutar ve tıpkı bir nakliye kutusu gibi, aldığınızda içindeki eşyaları saklar."
+  ],
+  "icon": "kaleidoscope_cookery:straw_hat{Damage:0}",
+  "x": 10,
+  "y": 5,
+  "deps": {
+    "all": [
+      "farming_and_feasts/farming_and_feasts"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "kaleidoscope_cookery:straw_hat",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "kaleidoscope_cookery:sickle",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_cookery:fruit_basket",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "kaleidoscope_cookery:red_chili",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "farmersdelight:flint_knife",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:wooden_basket",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ],
+  "shape": "circle"
+}

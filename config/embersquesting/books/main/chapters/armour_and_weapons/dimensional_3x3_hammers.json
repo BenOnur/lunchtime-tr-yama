@@ -1,0 +1,34 @@
+{
+  "title": "Terminit Çekici",
+  "description": [
+    "Bu BetterEnd'in Terminite Smith Hammer'ı. Rezonans büyüsünü üzerine koyun ve kazdığınız her blok, etrafındaki blokları da kırar. Sadece bir bloğu kırmak için gizlice girin."
+  ],
+  "icon": "betterend:terminite_hammer{Damage:0}",
+  "x": 1,
+  "y": 16,
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "betterend:terminite_hammer",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "betterend:terminite_ingot",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "minecraft:iron_ingot",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "§aBuradan Başlayın",
+  "icon": "minecraft:crafting_table",
+  "scope": "solo",
+  "tags": [
+    "starter",
+    "tutorial",
+    "main"
+  ],
+  "world_reveal": false,
+  "world_toggle": true,
+  "defaults": {
+    "progression": "linear"
+  },
+  "world": "plains",
+  "style": "world"
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Sepet Montajcısı",
+  "description": [
+    "§6Cart Assembler§r, bloklardan oluşan bir yapıyı hareketli bir minecart mekanizmasına dönüştürür.",
+    "",
+    "Rayların üzerine yerleştirin, matkaplarınızı, biçerdöverlerinizi veya sandıklarınızı üstüne yerleştirin ve bunları birbirine yapıştırın. Montajcıya redstone ile güç verin ve geçen bir sonraki maden arabası tüm yapıyı alır.",
+    "",
+    "Redstone sinyali olmadığında tam tersini yapar: Üzerinden geçen araba mekanizmaları tekrar bloklara dönüştürülür."
+  ],
+  "icon": "create:cart_assembler",
+  "x": 21,
+  "y": 15,
+  "deps": {
+    "all": [
+      "create/andesite_alloy"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:cart_assembler",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:rail",
+      "count": 16,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:powered_rail",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

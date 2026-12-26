@@ -1,0 +1,42 @@
+{
+  "title": "Emerald Exchange",
+  "description": [
+    "Köylülerle ticaret için zümrütler. Satış Kutusu bunları daha ucuza geri satın alır, yani bu tasarruf için değil, harcama içindir.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "minecraft:emerald",
+  "x": 10,
+  "y": 5.5,
+  "deps": {
+    "all": [
+      "general_store/welcome_to_the_store"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 3,
+      "mode": "consume",
+      "title": "Pay 3 Sprockets"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:emerald",
+      "count": 4
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

@@ -1,0 +1,29 @@
+{
+  "title": "§aYerüstüdünya",
+  "icon": "minecraft:grass_block",
+  "order": 1,
+  "scope": "solo",
+  "tags": [
+    "progression",
+    "overworld",
+    "main"
+  ],
+  "world_reveal": false,
+  "world_toggle": true,
+  "group": "dimensions",
+  "defaults": {
+    "progression": "linear"
+  },
+  "world": "embersquesting:plains",
+  "decorations": [
+    {
+      "content": {
+        "id": "eqpack:structures/end_portal.nbt",
+        "type": "structure"
+      },
+      "x": 17.75,
+      "y": 5.0
+    }
+  ],
+  "style": "world"
+}

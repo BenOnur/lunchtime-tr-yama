@@ -1,0 +1,125 @@
+{
+  "title": "Mekanik Pres",
+  "description": [
+    {
+      "type": "label",
+      "text": "§7§lMechanical Press — Metal Forming",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#78909C"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "PPP",
+          "PPP",
+          "PPP"
+        ],
+        [
+          " C ",
+          " D ",
+          "   "
+        ],
+        [
+          " C ",
+          "   ",
+          "   "
+        ],
+        [
+          " C ",
+          " M ",
+          "   "
+        ],
+        [
+          "   ",
+          " S ",
+          "   "
+        ]
+      ],
+      "key": {
+        "P": "minecraft:polished_andesite",
+        "C": "create:andesite_casing",
+        "D": "create:depot",
+        "M": "create:mechanical_press[facing=north]",
+        "S": "create:shaft[axis=y]"
+      },
+      "height": 165,
+      "yaw": 225,
+      "pitch": -22,
+      "zoom": 0.95,
+      "interactive": true,
+      "materials": true,
+      "world_preview": true
+    },
+    "Mekanik Pres, malzemeleri bir araya sıkıştırır ve külçeleri tabakalar halinde düzleştirir. İşte nasıl kullanılacağı:",
+    "",
+    "• Külçeleri levhalar halinde düzleştirmek için onu bir Deponun veya hareketli bir bandın üzerine yerleştirin.",
+    "• Külçeler gibi öğeleri külçe haline getirmek için bir Havzanın üzerine yerleştirin. 2x2 veya 3x3'lük bir ızgarayı dolduran herhangi bir üretim tarifini yapabilir ve bunlardan bazılarının ısıtmalı bir Havzaya ihtiyacı vardır.",
+    "• Altından doğru eşyalar geçtiğinde kendi kendine çalışmaya başlar.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "create:mechanical_press",
+        "create:depot",
+        "create:iron_sheet"
+      ],
+      "size": 24,
+      "align": "center"
+    },
+    "§8[ Ingot on Depot ] ➔ [ Press Cycles Down ] ➔ [ Finished Sheet ]§r",
+    {
+      "type": "divider",
+      "style": "reveal"
+    },
+    {
+      "type": "label",
+      "text": "§a§l✔ Mastered: Continuous Belt Stamping",
+      "scale": 1.05,
+      "align": "center",
+      "shadow": true,
+      "color": "#2ECC71"
+    },
+    "§7§lKüçük bir ipucu:§r§7 Depoyu çalışan bir Mekanik Kayışla değiştirin. Öğeler baskı altında kendiliğinden duracak, tabakalar halinde bastırılacak ve ardından çizgide ilerlemeye devam edecektir.§r"
+  ],
+  "icon": "create:mechanical_press",
+  "x": 10.5,
+  "y": 11,
+  "deps": {
+    "all": [
+      "create/getting_started_with_create"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:mechanical_press",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:depot",
+      "type": "item"
+    },
+    {
+      "item": "create:iron_sheet",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "size": 2.0,
+  "shape": "rsquare"
+}

@@ -1,0 +1,35 @@
+{
+  "title": "Ufuk Bekliyor",
+  "description": [
+    "Her yere yürüyerek gitmek bir süre sonra eskiyor. Daha uzağa seyahat etmek istediğinizde Küçük Gemiler, Sürükleyici Uçaklar ve Create trenleri vardır ve Seyahat ve Taşıma bölümü bunların hepsini kapsar.",
+    "",
+    "İşler: İlk uçak ve Küçük Gemi tersanesi Explorer 30'a ihtiyaç duyar (hava gemileri Explorer 40, savaş gemisi Explorer 45) ve tren kontrolleri Engineer 40'a ihtiyaç duyar. Atların ve teknelerin hiçbir şeye ihtiyacı yoktur."
+  ],
+  "icon": "endrem:magical_eye{Damage:0}",
+  "x": 18,
+  "y": 3,
+  "deps": {
+    "all": [
+      "start_here/arcane_enhancements"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Ready for the Adventure!"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:map",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "size": 1.5,
+  "shape": "octagon"
+}

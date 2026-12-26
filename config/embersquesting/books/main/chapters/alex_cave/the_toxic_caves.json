@@ -1,0 +1,68 @@
+{
+  "title": "Zehirli Mağaralar",
+  "description": [
+    "Zehirli Mağaralar, Asit ve Uranyum Cevheri çukurları içeren Radrock'tan yapılmıştır.",
+    "",
+    "Hazmat Armor, made from Polymer Plates, cuts the damage from Irradiated and Acid. Radgill swim in the Acid pools. Feed a few to a §6Raycat§r to tame it. It keeps Nucleepers away and sometimes takes away your Irradiated effect."
+  ],
+  "icon": "alexscaves:hazmat_mask{Damage:0}",
+  "x": 8,
+  "y": 5,
+  "deps": {
+    "all": [
+      "alex_cave/cave_biome_maps"
+    ]
+  },
+  "tasks": [
+    {
+      "advancement": "alexscaves:alexscaves/discover_toxic_caves",
+      "type": "advancement",
+      "title": "Discover the Toxic Caves",
+      "icon": "alexscaves:waste_drum"
+    },
+    {
+      "item": "alexscaves:uranium",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:polymer_plate",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "alexscaves:hazmat_mask",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "advancement": "alexscaves:alexscaves/tame_raycat",
+      "type": "advancement",
+      "title": "Tame a Raycat with Radgill",
+      "icon": "alexscaves:cooked_radgill"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:toxic_paste",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "spelunkery:glowstick",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "farmersdelight:milk_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

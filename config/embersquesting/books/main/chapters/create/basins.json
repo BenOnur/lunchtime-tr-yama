@@ -1,0 +1,71 @@
+{
+  "title": "Havzalar",
+  "description": [
+    {
+      "type": "label",
+      "text": "§6§lProcessing Basins & Recipe Containment",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#D35400"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "Bir §6Basin§r, makine tarifleri için malzemelerinizi barındıran kaptır.",
+    "",
+    "Mekanik Presin veya Mekanik Mikserin hemen altına yerleştirin. Yeni alaşımlara ve gıdalara preslenirken veya karıştırılırken öğeleri ve sıvıları bir arada tutar.",
+    "",
+    "Bitmiş parçaları dışarı çıkarmak için Havzanın yan tarafına bir huni veya boru takın.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "create:basin",
+        "create:mechanical_press",
+        "create:mechanical_mixer",
+        "create:spout"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "create:basin",
+  "x": 21,
+  "y": 18,
+  "deps": {
+    "all": [
+      "create/andesite_alloy"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:basin",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:fluid_pipe",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "create:mechanical_pump",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

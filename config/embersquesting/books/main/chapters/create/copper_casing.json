@@ -1,0 +1,45 @@
+{
+  "title": "Bakır Muhafaza",
+  "description": [
+    "Bakır Muhafaza yapmak için soyulmuş bir kütüğe veya soyulmuş bir tahtaya §6Bakır Külçesi ile sağ tıklayın.",
+    "",
+    "Borular, Parça Tahliyeleri, Hortum Makaraları ve Taşınabilir Sıvı Arayüzleri gibi akışkan makineleri için Bakır Muhafazaya ihtiyacınız olacaktır.",
+    "",
+    "§7İşler: Mühendise ihtiyaç var 5.§r"
+  ],
+  "icon": "create:copper_casing",
+  "x": 14.5,
+  "y": 11,
+  "deps": {
+    "all": [
+      "create/mechanical_press"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:copper_casing",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:fluid_pipe",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "create:copper_sheet",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "title": "Son",
+  "description": [
+    {
+      "materials": false,
+      "pitch": 35.0,
+      "ortho": true,
+      "height": 175,
+      "yaw": -125.0,
+      "layers": [
+        [
+          "SSSSSSS",
+          "SMMMMMS",
+          "SMMMMMS",
+          "SMMMMMS",
+          "SMMMMMS",
+          "SMMMMMS",
+          "SSSSSSS"
+        ],
+        [
+          "       ",
+          " C123C ",
+          " DEEE4 ",
+          " BEEE5 ",
+          " AEEE6 ",
+          " C987C ",
+          "       "
+        ]
+      ],
+      "key": {
+        "S": "minecraft:stone_bricks",
+        "M": "minecraft:mossy_stone_bricks",
+        "9": "endrem:ancient_portal_frame[facing=north,eye=cold_eye]",
+        "A": "endrem:ancient_portal_frame[facing=east,eye=evil_eye]",
+        "E": "minecraft:end_portal",
+        "C": "minecraft:chiseled_stone_bricks",
+        "4": "endrem:ancient_portal_frame[facing=west,eye=guardian_eye]",
+        "5": "endrem:ancient_portal_frame[facing=west,eye=witch_eye]",
+        "7": "endrem:ancient_portal_frame[facing=north,eye=corrupted_eye]",
+        "6": "endrem:ancient_portal_frame[facing=west,eye=cursed_eye]",
+        "3": "endrem:ancient_portal_frame[facing=south,eye=old_eye]",
+        "1": "endrem:ancient_portal_frame[facing=south,eye=nether_eye]",
+        "D": "endrem:ancient_portal_frame[facing=east,eye=magical_eye]",
+        "2": "endrem:ancient_portal_frame[facing=south,eye=black_eye]",
+        "8": "endrem:ancient_portal_frame[facing=north,eye=lost_eye]",
+        "B": "endrem:ancient_portal_frame[facing=east,eye=rogue_eye]"
+      },
+      "type": "scene"
+    },
+    {
+      "align": "center",
+      "color": "#9370DB",
+      "text": "The End Remastered Ancient Portal",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    "Portaldan geçin ve boşlukta yüzen obsidyen bir platforma ineceksiniz.",
+    "",
+    "§e§lPortalın açılması:§r",
+    "Ender'in Gözleri burada işe yaramaz. Kaledeki Kadim Portal Çerçevelerini doldurmak için 12 farklı Son Yeniden Düzenlenmiş göze ihtiyacınız var. Bunları Overworld ve Nether'da bulup üreteceksiniz.",
+    "",
+    "§e§lGitmeden önce:§r",
+    "• Yüzen adalar arasında köprü kurabilmeniz için çok sayıda yapı taşı (arnavut kaldırımı veya uç taşı) getirin.",
+    "• Uzun düşüşler için su kovalarını veya Yavaş Düşen iksirleri yakınınızda tutun.",
+    "• Obsidyen sütunların tepesindeki Uç Kristalleri vurmak için güçlü bir yay veya tatar yayı getirin.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "endrem:ancient_portal_frame",
+        "endrem:magical_eye",
+        "endrem:guardian_eye",
+        "endrem:cursed_eye",
+        "endrem:corrupted_eye"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "endrem:ancient_portal_frame",
+  "y": 2,
+  "deps": {
+    "all": [
+      "overworld/the_stronghold"
+    ]
+  },
+  "tasks": [
+    {
+      "dimension": "minecraft:the_end",
+      "type": "location",
+      "title": "Enter The End Dimension",
+      "icon": "endrem:ancient_portal_frame"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:ender_pearl",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:chorus_fruit",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:torch",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "size": 1.5,
+  "shape": "gear",
+  "tags": [
+    "end",
+    "main_progression",
+    "progression"
+  ]
+}

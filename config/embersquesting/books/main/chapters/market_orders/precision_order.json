@@ -1,0 +1,43 @@
+{
+  "title": "Hassas Parçalar",
+  "description": [
+    "Saatçinin hassas mekanizmalara ihtiyacı var. Yapımı zahmetli olduğundan maaşı iyi.",
+    "",
+    "İşler: Hassas mekanizmaların montajı için Mühendis 35 gerekir.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "create:precision_mechanism",
+  "x": 8,
+  "y": -1,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:precision_mechanism",
+      "count": 4,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:cog",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

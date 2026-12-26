@@ -1,0 +1,103 @@
+{
+  "title": "Yel Değirmeni Rulmanları",
+  "description": [
+    {
+      "type": "label",
+      "text": "§f§lWindmills — High-Capacity Rotation",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#ECEFF1"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          " S ",
+          "CCC",
+          "CCC"
+        ],
+        [
+          "SSS",
+          " B ",
+          "   "
+        ],
+        [
+          " S ",
+          "   ",
+          "   "
+        ]
+      ],
+      "key": {
+        "C": "minecraft:stone_bricks",
+        "B": "create:windmill_bearing[facing=north]",
+        "S": "create:white_sail[facing=north]"
+      },
+      "height": 165,
+      "yaw": 215,
+      "pitch": -22,
+      "zoom": 0.95,
+      "interactive": true,
+      "materials": true,
+      "world_preview": true
+    },
+    "Yel değirmenleri rüzgarı yakalamak ve güçlü bir güç elde etmek için yelkenleri kullanır. İhtiyacınız olan şey:",
+    "",
+    "• Rüzgar Değirmeni Yatağı'nı yanlara veya yukarı ve aşağı bakacak şekilde yerleştirin.",
+    "• Yatağın ön kısmına en az 8 Yelken bloğu takın. Tutkal çalışmasıyla tutulan yün bloklar da.",
+    "• Dönmeye başlamak için rulmana sağ tıklayın. Daha fazla yelken, her 8 yelken için yaklaşık 1 RPM olmak üzere daha hızlı dönmesini sağlar.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "create:windmill_bearing",
+        "create:white_sail",
+        "create:super_glue"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "create:windmill_bearing",
+  "x": 17,
+  "y": 13.5,
+  "deps": {
+    "all": [
+      "create/andesite_alloy"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:windmill_bearing",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:white_sail",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "create:radial_chassis",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

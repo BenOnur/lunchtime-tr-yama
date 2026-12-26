@@ -1,0 +1,46 @@
+{
+  "title": "Roadside Taverns",
+  "description": [
+    "Bearclaw Inn, Treetop Tavern ve Tudor Pub gibi IDAS'taki hanlara ve tavernalara göz atın.",
+    "",
+    "Çoğunda köylüler yaşıyor, bu yüzden ticaret için birkaç zümrüt getirin."
+  ],
+  "icon": "minecraft:smoker",
+  "x": 6,
+  "y": 3,
+  "deps": {
+    "all": [
+      "overworld/charting_the_overworld"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:emerald",
+      "count": 4,
+      "type": "item",
+      "title": "Gather Emeralds for Trading"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:apple_cider",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "numismatics:sprocket",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:bread",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

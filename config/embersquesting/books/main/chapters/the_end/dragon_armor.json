@@ -1,0 +1,48 @@
+{
+  "title": "Ejderha Zırhı",
+  "description": [
+    "Ender Ejderhası öldüğünde Ejderha Pullarını düşürür.",
+    "",
+    "Bir Demircilik Masasında, bir Netherite Yükseltme şablonunu, bir netherite zırh parçasını ve bir Dragon Scale'i birleştirerek Dragon Armor yapın. Netherite'den daha fazla koruma ve çok daha fazla geri tepme direnci sağlar.",
+    "",
+    "İşler: netherite ekipmanı ve şablonu kopyalamak için Blacksmith 25'e ihtiyacınız var."
+  ],
+  "icon": "dragonloot:dragon_scale",
+  "x": 2,
+  "y": 4,
+  "deps": {
+    "all": [
+      "the_end/the_ender_dragon"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "dragonloot:dragon_scale",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "dragonloot:dragon_chestplate",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "dragonloot:dragon_scale",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:firework_rocket",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare"
+}

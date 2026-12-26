@@ -1,0 +1,43 @@
+{
+  "title": "Taze Yakalama",
+  "description": [
+    "Meyhane hafta sonu için balık istiyor. Çiğ veya pişmiş her türlü balık sayılır.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "minecraft:cod",
+  "x": 2,
+  "y": 3,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "count": 16,
+      "mode": "consume",
+      "tag": "minecraft:fishes",
+      "title": "Deliver 16 fish"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ],
+  "repeat": {
+    "reset": "weekly",
+    "day": "monday",
+    "time": "06:00"
+  },
+  "optional": true,
+  "shape": "rsquare"
+}

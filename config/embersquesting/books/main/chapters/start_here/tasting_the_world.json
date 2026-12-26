@@ -1,0 +1,33 @@
+{
+  "title": "Dünyanın Tadını Çıkarmak",
+  "description": [
+    "Öğle yemeğinde birçok farklı yemek pişirmenin gerçekten iyi bir nedeni var: Yeni yiyecekler yemek size §6kalıcı bonus kalp§r kazandırır!",
+    "",
+    "Ne yediğinizi takip etmek için bir §6Yiyecek Kitabı§r oluşturun. Şu ana kadar yediğiniz her farklı yemeği listeler, henüz denemediğiniz yiyecekleri gösterir ve bir sonraki sağlığınızı artırmak için daha kaç yemek yemeniz gerektiğini size söyler."
+  ],
+  "icon": "solcarrot:food_book",
+  "x": 5,
+  "y": 9,
+  "deps": {
+    "all": [
+      "start_here/sowing_the_first_seeds"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "solcarrot:food_book",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "delightful:nut_butter_and_jam_sandwich",
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

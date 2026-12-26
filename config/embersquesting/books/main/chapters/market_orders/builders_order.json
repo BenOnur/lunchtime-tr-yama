@@ -1,0 +1,47 @@
+{
+  "title": "İnşaatçının Siparişi",
+  "description": [
+    "Şehirde yeni bir ev inşa ediliyor. Taş tuğla ve cam lütfen.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "minecraft:stone_bricks",
+  "x": 4,
+  "y": 7,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:stone_bricks",
+      "count": 64,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:glass",
+      "count": 32,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:sprocket",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

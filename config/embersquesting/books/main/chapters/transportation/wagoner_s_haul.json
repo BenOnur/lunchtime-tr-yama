@@ -1,0 +1,50 @@
+{
+  "title": "Vagoncunun Taşıması",
+  "description": [
+    "Shires, Belgians ve Clydesdales gibi taslak atlar ağır yükleri çekmek için yaratılmıştır. Sepeti nasıl ayarlayacağınız aşağıda açıklanmıştır:",
+    "",
+    "• §6İnşa edin:§r İki Tekerlek yapın ve bir §6At Arabası§r inşa edin.",
+    "• §6Bağla:§r Arabayla Yükseltilmiş Eyer takan bir ata sağ tıklayın.",
+    "• §6Depolama alanı ekle:§r Yatağa bir sandık koymak için sandıklı arabaya sağ tıklayın. Küçük arabada tam bir çift sandık bulunur ve büyük çekme vagonunda 90 yuva bulunur.",
+    "• §6Hız:§r Taslak atlar yüklü bir arabayı tam hızda çeker. Diğer atlar %30 daha yavaştır.",
+    "",
+    "İşler: At Arabası'nın Rancher 25'e ihtiyacı var."
+  ],
+  "icon": "icys-better-horses:horse_cart_gear",
+  "x": 0.5,
+  "y": 10,
+  "tasks": [
+    {
+      "item": "icys-better-horses:wheel",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "icys-better-horses:horse_cart_gear",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:chest",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:lead",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:hay_block",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

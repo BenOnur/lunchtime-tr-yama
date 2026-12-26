@@ -1,0 +1,45 @@
+{
+  "title": "Antik Enkaz",
+  "description": [
+    "Kadim Enkaz Nether'deki en nadir cevherdir. Bunu çoğunlukla derinlerde, 'Y = 15' civarında bulacaksınız.",
+    "",
+    "Onu bulmak için TNT veya yataklarla ağ rafını patlatın. Enkazları Netherite Hurdalarına eritin, ardından 4 hurdayı 4 altın külçeyle birleştirerek bir Netherite Külçesi yapın.",
+    "",
+    "İşler: Netherite Ingot'un Miner 30'a, netherite ekipmanının ise Blacksmith 25'e ihtiyacı var."
+  ],
+  "icon": "minecraft:ancient_debris",
+  "x": 2,
+  "y": 5,
+  "deps": {
+    "all": [
+      "the_nether/the_nether"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:ancient_debris",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:netherite_scrap",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "diamond",
+  "tags": [
+    "nether",
+    "netherite",
+    "progression"
+  ]
+}

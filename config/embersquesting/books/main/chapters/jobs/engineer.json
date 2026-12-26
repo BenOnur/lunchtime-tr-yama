@@ -1,0 +1,47 @@
+{
+  "title": "Mühendis",
+  "description": [
+    "Mühendisin seviyesini §6Create§r ile çalışarak yükseltirsiniz: makine parçaları üreterek, bloklara muhafaza koyarak, zımpara kağıdıyla cilalayarak, İngiliz anahtarı veya el krankı kullanarak ve Create'in kendi ilerlemelerini kazanarak.",
+    "",
+    "Bir avuç dişli çark yapın."
+  ],
+  "icon": "create:cogwheel",
+  "x": 16,
+  "y": 2,
+  "deps": {
+    "all": [
+      "lunchtime_jobs"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:cogwheel",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "create:andesite_alloy",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 75
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "engineer"
+  ],
+  "lines_in": "hover"
+}

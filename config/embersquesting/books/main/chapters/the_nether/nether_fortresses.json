@@ -1,0 +1,52 @@
+{
+  "title": "Cehennem Kaleleri",
+  "description": [
+    "Buradaki Cehennem Kaleleri, YUNG'un alevler ve solmuş iskeletlerle dolu, yeniden inşa edilmiş büyük kaleleridir.",
+    "",
+    "End Remastered, §6Nether Eye§r'ı kale sandığı ganimetine koyuyor. Koridorları temizlerken alev çubuklarını ve solmuş iskelet kafataslarını alın."
+  ],
+  "icon": "minecraft:nether_wart",
+  "x": 6,
+  "y": 3,
+  "deps": {
+    "all": [
+      "the_nether/the_nether"
+    ]
+  },
+  "tasks": [
+    {
+      "structure": "betterfortresses:fortress",
+      "type": "location",
+      "title": "Find a Fortress",
+      "icon": "minecraft:nether_wart"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:nether_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:blaze_rod",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:nether_wart",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "diamond",
+  "tags": [
+    "fortress",
+    "nether",
+    "progression"
+  ]
+}

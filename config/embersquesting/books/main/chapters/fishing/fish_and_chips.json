@@ -1,0 +1,44 @@
+{
+  "title": "Balık ve Cips",
+  "description": [
+    "Taze avlarınızı rahat pub yemeklerine dönüştürün. İşte nasıl:",
+    "",
+    "• §6Starcatcher Fileto:§r Sıradan bir Starcatcher balığını bir kesme tahtası üzerinde bıçakla kesin.",
+    "• §6Balık ve Cips:§r Filetoyu iki patatesle birlikte bir Tencerede pişirin."
+  ],
+  "icon": "starcatcher_delight:starcaught_fillet_common",
+  "x": 9,
+  "y": 7,
+  "deps": {
+    "all": [
+      "fishing/starcatcher_s_guide"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher_delight:starcaught_fillet_common",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher_delight:fish_and_chips_common",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher_delight:healthy_fish_omelette_uncommon",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:potato",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

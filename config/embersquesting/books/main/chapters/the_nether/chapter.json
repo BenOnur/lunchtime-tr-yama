@@ -1,0 +1,31 @@
+{
+  "title": "§c Nether",
+  "icon": "minecraft:obsidian",
+  "order": 2,
+  "scope": "solo",
+  "tags": [
+    "dimension",
+    "nether",
+    "progression"
+  ],
+  "world_reveal": false,
+  "world_toggle": true,
+  "group": "dimensions",
+  "defaults": {
+    "progression": "linear",
+    "lines_in": "always"
+  },
+  "world": "nether",
+  "decorations": [
+    {
+      "rotation": 90.0,
+      "content": {
+        "id": "eqpack:structures/nether_portal_v2.nbt",
+        "type": "structure"
+      },
+      "x": 8.0,
+      "y": 0.75
+    }
+  ],
+  "style": "world"
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Taşınabilir Sıvı Arayüzü",
+  "description": [
+    "§6Taşınabilir Akışkan Arayüzü§r, sıvıları hareketli mekanizmalar ve yerinde kalan borular arasında hareket ettirir.",
+    "",
+    "Birini hareket eden treninize veya arabanıza, diğerini ise hareket etmeyen bir tankın üzerine, aralarında 1 veya 2 blok boşluk kalacak şekilde yerleştirin. Birbirlerini geçtiklerinde bağlanırlar. Yerinde kalan, mekanizma üzerindeki tüm tanklar gibi hareket eder, böylece borularınız onları doldurabilir veya boşaltabilir.",
+    "",
+    "§7İşler: Mühendise ihtiyaç var 5.§r"
+  ],
+  "icon": "create:portable_fluid_interface",
+  "x": 14.5,
+  "y": 9.5,
+  "deps": {
+    "all": [
+      "create/copper_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:portable_fluid_interface",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:fluid_tank",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "create:fluid_pipe",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

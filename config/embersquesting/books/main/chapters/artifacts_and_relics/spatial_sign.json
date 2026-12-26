@@ -1,0 +1,39 @@
+{
+  "title": "Mekansal İşaret",
+  "description": [
+    "Uzamsal İşaret, az önce yürüdüğünüz yol boyunca sizi geriye götürebilir."
+  ],
+  "icon": "relics:spatial_sign",
+  "y": 7,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:spatial_sign",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    },
+    {
+      "table": "relic_cache",
+      "type": "table"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

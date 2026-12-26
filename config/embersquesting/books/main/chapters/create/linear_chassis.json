@@ -1,0 +1,42 @@
+{
+  "title": "Lineer Şasi",
+  "description": [
+    "Doğrusal Şasi yanlarındaki eşleşen şasiye yapışır, böylece hepsi birlikte hareket eder. Yapışkan hale getirmek için slime içeren bir yüze sağ tıkladığınızda önündeki bloklardan oluşan bir çizgiyi de çekecektir.",
+    "",
+    "Her yapışkan yüzün kaç blok çekeceğini ayarlamak için bir İngiliz anahtarı kullanın. Bağlı tüm kasaları aynı anda değiştirmek için CTRL tuşunu basılı tutun."
+  ],
+  "icon": "create:linear_chassis",
+  "x": 20,
+  "y": 19,
+  "deps": {
+    "all": [
+      "create/andesite_alloy"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:linear_chassis",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:super_glue",
+      "type": "item"
+    },
+    {
+      "item": "create:radial_chassis",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

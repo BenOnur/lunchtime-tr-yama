@@ -1,0 +1,49 @@
+{
+  "title": "Create'e Başlarken",
+  "description": [
+    "Create is all about building machines that spin, move and do the work for you.",
+    "",
+    "İşte nasıl başlayacağınız:",
+    "",
+    "• §6Alaşım:§r Andezit ve demir veya çinko külçeleri toplayarak §6Andezit Alaşımı§r yapın.",
+    "• §6Parts:§r Şaftları yapmak için alaşım kullanın. Şaft artı kalaslar bir Dişli Çarkı oluşturur.",
+    "• §6Güç:§r Gücünüzü Su Çarklarından veya yel değirmenlerinden alın."
+  ],
+  "icon": "create:wrench",
+  "x": 10.5,
+  "y": 16.5,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Getting Started",
+      "icon": "create:wrench"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:wrench",
+      "type": "item"
+    },
+    {
+      "item": "create:andesite_alloy",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "create:shaft",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "farmersdelight:sweet_berry_cookie",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "size": 3.0,
+  "shape": "circle"
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Elmas Zırh",
+  "description": [
+    "Elmas Zırh, oyunun orta kısmı için en önemli zırhtır.",
+    "",
+    "Nether'a gitmeden önce tam bir set yapın, derin mağara zindanlarına girin veya Cataclysm patronlarının peşine düşün."
+  ],
+  "icon": "minecraft:diamond_chestplate{Damage:0}",
+  "x": 3,
+  "y": 22,
+  "deps": {
+    "all": [
+      "armour_and_weapons/iron_armor"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "minecraft:diamond_chestplate",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:lapis_lazuli",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "minecraft:experience_bottle",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:obsidian",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

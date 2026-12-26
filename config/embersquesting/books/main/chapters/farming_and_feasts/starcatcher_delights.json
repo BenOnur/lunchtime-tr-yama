@@ -1,0 +1,44 @@
+{
+  "title": "Yıldız Avcısı Lokumları",
+  "description": [
+    "Nadir Starcatcher balığınızı mutfağa getirin! İşte yapabilecekleriniz:",
+    "",
+    "• §6Starcatcher Fileto:§r Sıradan bir Starcatcher balığını bir kesme tahtası üzerinde bıçakla kesin.",
+    "• §6Sweet Berry Taiyaki:§r Tatlı meyveleri, buğday hamurunu ve herhangi bir Starcatcher balığını bir Tencerede pişirin."
+  ],
+  "icon": "starcatcher_delight:sweet_berry_taiyaki",
+  "x": 1,
+  "y": 4,
+  "deps": {
+    "all": [
+      "farming_and_feasts/the_cooking_pot"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher_delight:starcaught_fillet_common",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher_delight:sweet_berry_taiyaki",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher_delight:chocolate_taiyaki",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "starcatcher:pearl",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "circle"
+}

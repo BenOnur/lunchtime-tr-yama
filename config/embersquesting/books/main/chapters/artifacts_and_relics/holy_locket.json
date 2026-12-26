@@ -1,0 +1,39 @@
+{
+  "title": "Kutsal Madalyon",
+  "description": [
+    "Kutsal Madalyon, iyileşmenizi yakındaki düşmanlara çevirir ve sizi kısa süreliğine yenilmez yapabilir."
+  ],
+  "icon": "relics:holy_locket",
+  "y": 4,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:holy_locket",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    },
+    {
+      "table": "relic_cache",
+      "type": "table"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Yol Ekipmanları",
+  "description": [
+    "Doğru arazi donanımıyla engebeli zemin daha kolaydır. Tack envanteri aracılığıyla onu atınıza takın:",
+    "",
+    "• §eAt Nalı:§r Bakır ve deriden yapılmıştır. Düşme hasarını yumuşatır ve atınızın batmadan toz kar üzerinde yürümesine olanak tanır.",
+    "• §cHorse Medkit:§r Sağlığı yarının altına düştüğünde atınızı otomatik olarak iyileştiren bir acil durum çantası.",
+    "",
+    "İşler: Horseshoe'nun Rancher 25'e ihtiyacı var; Horse Medkit'in Rancher 30'a ihtiyacı var. Bu sizin işiniz değilse, bir arkadaşınız veya bir mağaza size bir tane satabilir."
+  ],
+  "icon": "icys-better-horses:horse_hooves_gear",
+  "x": 4.5,
+  "y": 8.5,
+  "tasks": [
+    {
+      "item": "icys-better-horses:horse_hooves_gear",
+      "type": "item"
+    },
+    {
+      "item": "icys-better-horses:horse_medkit_gear",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:glistering_melon_slice",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

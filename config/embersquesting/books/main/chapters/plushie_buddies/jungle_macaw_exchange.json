@@ -1,0 +1,48 @@
+{
+  "title": "Orman Amerika Papağanı Takası",
+  "description": [
+    "Seçilmiş Tropikal Koleksiyonluk Parça",
+    "Papağanlar ormandaki ağaçların yükseklerinde gevezelik ediyor. Kakao Çekirdeklerini ve parlak Tüyleri takas ederek bu renkli Amerika Papağanı peluşunu rafınıza ekleyin.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_parrot",
+  "x": 1,
+  "y": 15,
+  "deps": {
+    "all": [
+      "plushie_buddies/welcome_to_plushie_buddies"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:cocoa_beans",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:feather",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_parrot",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "routes": {
+    "plushie_buddies/welcome_to_plushie_buddies": {
+      "style": "hidden"
+    }
+  }
+}

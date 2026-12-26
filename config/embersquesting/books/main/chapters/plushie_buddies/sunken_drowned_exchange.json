@@ -1,0 +1,42 @@
+{
+  "title": "Batık Boğulmuş Takas",
+  "description": [
+    "Rare Aquatic Collectible",
+    "Boğulanlar, Nautilus Kabuklarını tutarak okyanusun derinliklerinde gizleniyor. Bu ıslak denizciyi akvaryumunuza getirmek için Nautilus Kabuğu ve Bakır Külçeleri takas edin.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_drowned",
+  "x": 26,
+  "y": 12,
+  "deps": {
+    "all": [
+      "plushie_buddies/curator_of_the_wild"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:nautilus_shell",
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:copper_ingot",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_drowned",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

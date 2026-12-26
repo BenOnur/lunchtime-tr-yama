@@ -1,0 +1,61 @@
+{
+  "title": "Portre: Öğle vakti",
+  "description": [
+    {
+      "align": "center",
+      "color": "#F39C12",
+      "text": "§6§lOwner: Lunchtime§r",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "type": "divider"
+    },
+    "Lunchtime, Ev Sahibi Lam ile birlikte Lunchtime'ın sahiplerinden biridir. Paketi oynadığınız için çok teşekkür ederiz!",
+    "",
+    "§61 Cog§r karşılığında küçük bir 1×1 çerçeve veya büyük bir 4×4 tuval satın alın. Dilediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "gentleseasons:painting_lunchtime_small",
+  "x": 17,
+  "y": -2,
+  "deps": {
+    "all": [
+      "plushie_buddies/welcome_to_plushie_buddies"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "numismatics:cog",
+      "count": 1,
+      "mode": "consume",
+      "type": "item",
+      "title": "Pay 1 Cog"
+    }
+  ],
+  "rewards": [
+    {
+      "options": [
+        {
+          "item": "gentleseasons:painting_lunchtime_small",
+          "type": "item"
+        },
+        {
+          "item": "gentleseasons:painting_lunchtime_large",
+          "type": "item"
+        }
+      ],
+      "type": "choice"
+    }
+  ],
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "optional": true
+}

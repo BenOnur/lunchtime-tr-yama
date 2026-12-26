@@ -1,0 +1,69 @@
+{
+  "title": "Yanan Arena",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "cataclysm:ignis",
+      "height": 125,
+      "scale": 26.0,
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "idle"
+    },
+    "Ender'in Gözü, alev tozu, netherit hurdası ve ruh kumundan bir Alev Gözü oluşturun. Cehennem Çorakları'ndaki Burning Arena'yı işaret ediyor. Ignited Revenants onu korur ve Burning Ashes'ı düşürür. Ignis'i çağırmak için Ateş Altarı'ndaki külleri kullanın.",
+    "",
+    "İlk olarak Yangına Dayanıklılık, ikinci olarak gezi. Dövüşün kendisi Patronlar bölümünde.",
+    {
+      "type": "item",
+      "items": [
+        "cataclysm:ignitium_ingot",
+        "cataclysm:the_incinerator"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "cataclysm:flame_eye",
+  "x": 4,
+  "y": -1,
+  "deps": {
+    "all": [
+      "the_nether/the_nether"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "cataclysm:flame_eye"
+    },
+    {
+      "type": "location",
+      "structure": "cataclysm:burning_arena",
+      "title": "Find The Burning Arena",
+      "icon": "cataclysm:flame_eye"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:magma_cream",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "size": 1.3,
+  "shape": "star",
+  "tags": [
+    "boss",
+    "challenge"
+  ],
+  "optional": true
+}

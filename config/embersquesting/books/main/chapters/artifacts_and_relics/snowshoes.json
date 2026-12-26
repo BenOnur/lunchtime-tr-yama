@@ -1,0 +1,48 @@
+{
+  "title": "Kar ayakkabıları",
+  "description": [
+    "Kar ayakkabısı, Toz Kar'ın üzerinde yürümenizi sağlar.",
+    "",
+    "Ayrıca buzun üzerinde yürümeyi daha az kaygan hale getirirler."
+  ],
+  "icon": "artifacts:snowshoes",
+  "x": 16.5,
+  "y": 11.5,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:snowshoes",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:feather",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:leather",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

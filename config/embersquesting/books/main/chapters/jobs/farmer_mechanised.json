@@ -1,0 +1,44 @@
+{
+  "title": "Mekanize Tarım",
+  "description": [
+    "§6Farmer 35§r'da Create'ten §6Mekanik Biçerdöver§r ve §6Mekanik Pulluk§r'ı oluşturabilirsiniz. Hareketli bir mekanizmaya bir biçerdöver koyun; o, ilerledikçe mahsulleri hasat edecek ve yeniden ekecektir.",
+    "",
+    "§6Furrow§r 15'te geliyor: 3x3'lük bir yamayı aynı anda sürmek için çapa kullanarak gizlice girin. Çiftçi, 5x5'lik bir yama olan §6Wide Furrow§r ile 40'ta zirveye çıkıyor."
+  ],
+  "icon": "create:mechanical_harvester",
+  "x": 4,
+  "y": 2,
+  "deps": {
+    "all": [
+      "farmer_plow"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:mechanical_harvester"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:cog"
+    },
+    {
+      "type": "item",
+      "item": "farmersdelight:rich_soil",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "diamond",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "farmer"
+  ]
+}

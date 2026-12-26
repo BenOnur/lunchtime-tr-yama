@@ -1,0 +1,35 @@
+{
+  "title": "§6Hatıra: Mantar Sığırları§r",
+  "description": [
+    "Bunu Çiftlik ve Ziyafetlerde İmparatorluk Ziyafetleri pişirerek alırsınız.",
+    "Tavada ustalaştınız, tencereleri karıştırdınız ve paketteki en büyük ziyafetleri servis ettiniz. Bu Mooshroom arkadaşı biraz zengin, süslü güveç gibi kokuyor.",
+    "",
+    "§dKeepsake Ödülü§r: Tek seferlik bölüm koleksiyonu."
+  ],
+  "icon": "plushie_buddies:plushie_mooshroom",
+  "x": 10,
+  "y": 3,
+  "deps": {
+    "all": [
+      "farming_and_feasts/imperial_banquets"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Claim Keepsake"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_mooshroom",
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}

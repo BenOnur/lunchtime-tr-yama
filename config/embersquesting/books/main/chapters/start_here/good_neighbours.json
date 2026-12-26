@@ -1,0 +1,37 @@
+{
+  "title": "Good Neighbours",
+  "description": [
+    "Arkadaşlarınızla mı oynuyorsunuz? Üssünüzü Ember's Claims ile talep edin, böylece kimse kazara kazmasın: iddia haritası için §6'§r (kesme işareti), partiniz için §6Shift + '§r ve iddia sınırlarını göstermek için §6Ctrl + '§r tuşlarına basın. İddialar aynı zamanda Ember'in Atlas haritasında (M) da gösterilmektedir.",
+    "",
+    "Leave village waystones where they are, replant anything you harvest from shared farms, and ask before building right next to someone.",
+    "",
+    "Dungeon chests use Lootr, so everyone gets their own loot."
+  ],
+  "icon": "minecraft:oak_sign",
+  "x": 5,
+  "y": 7,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:oak_sign",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:sweet_berry_cookie",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare"
+}

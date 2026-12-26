@@ -1,0 +1,35 @@
+{
+  "title": "§6Hatıra: Kadim Koklayıcı§r",
+  "description": [
+    "Bunu Mağaralar ve Meraklılıklar'da Luxtructosaurus'u yenerek alırsınız.",
+    "İlkel Mağaraların tarih öncesi sıcağını atlattınız ve Luxtructosaurus'u alt ettiniz. İşte oturma odanız için kabarık bir Sniffer peluşu. Dışarıdaki tarih öncesi devlerden çok daha nazik!",
+    "",
+    "§dKeepsake Ödülü§r: Tek seferlik bölüm koleksiyonu."
+  ],
+  "icon": "plushie_buddies:plushie_sniffer",
+  "x": 11,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "alex_cave/the_luxtructosaurus"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Claim Keepsake"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_sniffer",
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}

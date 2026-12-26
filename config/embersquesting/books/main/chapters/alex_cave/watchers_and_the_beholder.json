@@ -1,0 +1,74 @@
+{
+  "title": "Gözlemciler ve Seyirci",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "alexscaves:watcher",
+      "height": 115,
+      "scale": 30.0,
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "fly"
+    },
+    "Forlorn Hollows'taki fanatikler, sizi ele geçirmeye çalışan bir Gözcüyü çağırmak için bir Gloomoth'u feda edebilirler. Avı bitirmek için birini yen.",
+    "",
+    "Gözlemciler Gizli Mücevherleri düşürebilir. Bir Okült Mücevher ve Dikenli Ağaç Dalları Seyirciyi oluşturur. Sahip Olma Totemi yerine Güve Tozu ekleyin.",
+    {
+      "type": "item",
+      "items": [
+        "alexscaves:beholder",
+        "alexscaves:burrowing_arrow"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "alexscaves:totem_of_possession{Damage:0}",
+  "x": 5,
+  "y": 9,
+  "deps": {
+    "all": [
+      "alex_cave/the_forlorn_hollows"
+    ]
+  },
+  "tasks": [
+    {
+      "advancement": "alexscaves:alexscaves/defeat_watcher",
+      "type": "advancement",
+      "title": "Defeat a Watcher",
+      "icon": "alexscaves:occult_gem"
+    },
+    {
+      "item": "alexscaves:occult_gem",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "alexscaves:totem_of_possession",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:beholder",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:burrowing_arrow",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "spelunkery:glowstick",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "circle"
+}

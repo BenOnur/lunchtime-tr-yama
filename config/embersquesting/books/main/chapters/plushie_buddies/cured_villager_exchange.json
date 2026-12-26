@@ -1,0 +1,44 @@
+{
+  "title": "İyileştirilmiş Köylü Değişimi",
+  "description": [
+    "Koleksiyoncu Yedeği: Zombi Tedavisi",
+    "Bir Zombi Köylüyü iyileştirmek her dünyada büyük bir andır. Bu Zombi Köylü peluşu için Altın Elmaları ve Fermente Örümcek Gözlerini verin. Hala tedavi edilmeyi bekliyor!",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_zombie_villager",
+  "x": 17,
+  "y": 13,
+  "deps": {
+    "all": [
+      "plushie_buddies/seeker_of_the_rare",
+      "plushie_buddies/the_grand_plushie_collector"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:golden_apple",
+      "count": 2,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:fermented_spider_eye",
+      "count": 2,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_zombie_villager",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

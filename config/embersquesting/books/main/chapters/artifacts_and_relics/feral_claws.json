@@ -1,0 +1,42 @@
+{
+  "title": "Vahşi Pençeler",
+  "description": [
+    "Feral Claws, yakın dövüşte çok daha hızlı saldırmanızı sağlar.",
+    "",
+    "Bunları taktığınızda silahlarınızı daha hızlı sallarsınız, böylece kil ve teber gibi ağır silahlar savaşta çok daha hızlı hissettirir."
+  ],
+  "icon": "artifacts:feral_claws",
+  "x": 16,
+  "y": 2,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:feral_claws",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "table",
+      "table": "relic_cache"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Bataklık Şarlatanı Takası",
+  "description": [
+    "Küratörlüğünde Bayou Koleksiyonu",
+    "Kurbağalar çamurlu Mangrov Bataklıklarındaki nilüfer yapraklarının üzerinden atlıyor. Bu neşeli Kurbağa peluşunu benimsemek için Zambak Yastıkları, Kil Topları ve Balçık Toplarını toplayın.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_frog",
+  "y": 12,
+  "deps": {
+    "all": [
+      "plushie_buddies/welcome_to_plushie_buddies"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:lily_pad",
+      "count": 8,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:clay_ball",
+      "count": 8,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:slime_ball",
+      "count": 4,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_frog",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare",
+  "x": 0
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Aynanın İçinden",
+  "description": [
+    "Birkaç bakır külçe ve bir ametist parçasıyla bir §6 Spyglass§r yapın.",
+    "",
+    "Henüz kaydetmediğiniz bir mafya veya yabani bitki gördüğünüzde, ona Spyglass'tan bakmak için sağ tıklayın. Tarama bitene kadar artı işaretini üzerinde tutun.",
+    "",
+    "§7§lKüçük bir ipucu:§r§7 Pozlama Kamerasıyla fotoğraf çektiyseniz, gerçek fotoğraf baskılarını doğrudan rehber sayfalarınıza bile sabitleyebilirsiniz!§r"
+  ],
+  "icon": "minecraft:spyglass",
+  "x": 3,
+  "y": 5,
+  "deps": {
+    "all": [
+      "start_here/the_field_guide"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:spyglass",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:sweet_berries",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 75,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

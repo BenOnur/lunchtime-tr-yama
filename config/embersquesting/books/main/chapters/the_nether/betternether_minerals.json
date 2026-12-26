@@ -1,0 +1,52 @@
+{
+  "title": "BetterNether Mineralleri",
+  "description": [
+    "BetterNether yeni cevherler ve uzun süredir terk edilmiş Nether Şehirleri ekliyor.",
+    "",
+    "Aletler, zırhlar ve yapı taşları olarak kullanabileceğiniz Cincinnasite'i elde etmek için Cincinnasite Cevheri çıkartın. Nether Yakut Cevheri, Siğil Ormanları ve Baş Aşağı Ormanlar gibi bazı BetterNether biyomlarında ortaya çıkıyor.",
+    "",
+    "İşler: Cincinnasite Forge'un Demirci 10'a ihtiyacı var."
+  ],
+  "icon": "betternether:cincinnasite_forge",
+  "x": 2,
+  "y": 1,
+  "deps": {
+    "all": [
+      "the_nether/the_nether"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "betternether:cincinnasite_forge",
+      "type": "item"
+    },
+    {
+      "item": "betternether:nether_ruby",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "advancement": "betternether:city",
+      "type": "advancement",
+      "title": "Discover a BetterNether City",
+      "icon": "betternether:cincinnasite_pot"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "betternether:nether_ruby",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "betternether:cincinnasite_ingot",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

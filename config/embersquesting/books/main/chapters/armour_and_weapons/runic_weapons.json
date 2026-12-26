@@ -1,0 +1,51 @@
+{
+  "title": "Runik Silahlar",
+  "description": [
+    "Runik silahlar, rastgele runik güce sahip Simply Swords bıçaklarıdır. Her biri kendi gücünü kullandığından iki runik uzun kılıcın kullanımı çok farklı hissedilebilir.",
+    "",
+    "İşler: Runik Uzun Kılıç'ın Demirci 30'a ihtiyacı var.",
+    {
+      "type": "item",
+      "items": [
+        "simplyswords:runic_tablet",
+        "simplyswords:runic_claymore"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "simplyswords:runic_longsword{Damage:0}",
+  "x": 10.5,
+  "y": 4,
+  "deps": {
+    "all": [
+      "armour_and_weapons/netherite_upgrades"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "simplyswords:runic_longsword",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "simplyswords:runic_tablet",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:lapis_lazuli",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

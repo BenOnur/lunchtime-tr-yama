@@ -1,0 +1,45 @@
+{
+  "title": "Soba",
+  "description": [
+    "Soba, çiftlik evi mutfağınız için harika bir yükseltmedir.",
+    "",
+    "Altı adede kadar ürünü ocağın üzerine yerleştirerek yakıt yakmadan kızartabilirsiniz. Ayrıca üstüne yerleştirilen Tencereler ve Tavalar için ısı kaynağı olarak da çalışır."
+  ],
+  "icon": "farmersdelight:stove",
+  "x": 5,
+  "y": 6,
+  "deps": {
+    "all": [
+      "farming_and_feasts/knives_and_cutting_boards"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "farmersdelight:stove",
+      "type": "item",
+      "title": "Craft a §dStove§r"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:cooking_pot",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:bricks",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "minecraft:charcoal",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 75
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25
+}

@@ -1,0 +1,73 @@
+{
+  "title": "Çift Kanatlı",
+  "description": [
+    {
+      "type": "label",
+      "text": "§3§lThe Biplane — Swift Aerial Exploration",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#00838F"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "§6Biplane§r tek kişi için çevik bir uçaktır. Uzaktaki biyomları keşfetmek ve dağ karakolları arasında uçmak için mükemmeldir. İşte onu nasıl uçuracağınız:",
+    "",
+    "• §6Yakıt:§r Motor envanterine kömür, odun kömürü veya odun koyun.",
+    "• §6Take off:§r Hold §6Space§r to speed up along a flat stretch of ground, then pull back (S by default) to lift off.",
+    "• §6Pist:§r Pistinizin yeterince uzun olduğundan emin olun.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "immersive_aircraft:biplane",
+        "immersive_aircraft:boiler",
+        "immersive_aircraft:propeller"
+      ],
+      "size": 24,
+      "align": "center"
+    },
+    "",
+    "İşler: Çift kanatlı uçağı hazırlamak için Explorer 30 gereklidir. Bu işe sahip biri bunu sizin için yapabilir."
+  ],
+  "icon": "immersive_aircraft:biplane",
+  "x": 1,
+  "y": 2,
+  "deps": {
+    "all": [
+      "transportation/the_gyrodyne"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "immersive_aircraft:biplane",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:copper_ingot",
+      "type": "item",
+      "count": 6
+    },
+    {
+      "item": "minecraft:coal",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

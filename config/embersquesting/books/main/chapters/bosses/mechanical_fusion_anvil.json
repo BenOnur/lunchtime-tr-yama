@@ -1,0 +1,61 @@
+{
+  "title": "Mekanik Füzyon Örsü",
+  "description": [
+    {
+      "align": "center",
+      "color": "#B8860B",
+      "text": "The Mechanical Fusion Anvil",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    "Mekanik Füzyon Örsü iki parça Cataclysm ekipmanını yeni bir parçada birleştirir. Witherite Külçelerinden (Harbinger'dan), Redstone Bloklarından ve bir örsden yapın.",
+    "",
+    "Örneğin, bir Infernal Forge ve bir Void Core, bir Void Forge'a dönüşür ve bir Ignitium Chestplate ve bir Elytra, Ignitium Elytra Chestplate'e dönüşür.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "cataclysm:mechanical_fusion_anvil",
+        "cataclysm:ignitium_ingot",
+        "cataclysm:witherite_ingot"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "cataclysm:mechanical_fusion_anvil",
+  "x": -1,
+  "y": 3,
+  "deps": {
+    "all": [
+      "bosses/the_harbinger"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "cataclysm:mechanical_fusion_anvil",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:brass_casing",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "create:precision_mechanism",
+      "type": "item"
+    },
+    {
+      "levels": 3,
+      "type": "xp"
+    }
+  ],
+  "shape": "hexagon"
+}

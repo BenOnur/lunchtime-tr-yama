@@ -1,0 +1,43 @@
+{
+  "title": "Yapışkan Mekanik Pistonlar",
+  "description": [
+    "Yapışkan Mekanik Pistonlar, takılı blokları arkalarında bırakmak yerine, içeri çekerken kendileriyle birlikte geri çeker.",
+    "",
+    "Açılıp kapanan kapılar, gizli merdivenler ve kayan duvar panelleri için bunlara ihtiyacınız olacak."
+  ],
+  "icon": "create:sticky_mechanical_piston",
+  "y": 16,
+  "deps": {
+    "all": [
+      "create/andesite_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:sticky_mechanical_piston",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:super_glue",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "item": "create:piston_extension_pole",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "x": 0,
+  "tags": [
+    "optional"
+  ]
+}

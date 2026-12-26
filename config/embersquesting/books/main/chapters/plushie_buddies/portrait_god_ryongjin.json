@@ -1,0 +1,60 @@
+{
+  "title": "Portre: Tanrı 룡진",
+  "description": [
+    {
+      "align": "center",
+      "color": "#2980B9",
+      "text": "§b§lSupporter: God 룡진§r",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "type": "divider"
+    },
+    "Öğle yemeğini desteklediğiniz için çok teşekkür ederim, Tanrım!",
+    "",
+    "§61 Cog§r karşılığında küçük bir 1×1 çerçeve veya büyük bir 4×4 tuval satın alın. Dilediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "gentleseasons:painting_god_ryongjin_small",
+  "x": 17,
+  "y": -4,
+  "deps": {
+    "all": [
+      "plushie_buddies/welcome_to_plushie_buddies"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "numismatics:cog",
+      "mode": "consume",
+      "type": "item",
+      "title": "Pay 1 Cog"
+    }
+  ],
+  "rewards": [
+    {
+      "options": [
+        {
+          "item": "gentleseasons:painting_god_ryongjin_small",
+          "type": "item"
+        },
+        {
+          "item": "gentleseasons:painting_god_ryongjin_large",
+          "type": "item"
+        }
+      ],
+      "type": "choice"
+    }
+  ],
+  "repeat": {
+    "cooldown": 5
+  },
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "size": 1.25,
+  "optional": true
+}

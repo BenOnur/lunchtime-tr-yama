@@ -1,0 +1,42 @@
+{
+  "title": "Ayarlanabilir Zincirli Vites Değiştirme",
+  "description": [
+    "Tüm zincir tahrik hattını hızlandırmak veya yavaşlatmak mı istiyorsunuz? §6Ayarlanabilir Zincirli Vites Değiştirme§r bunu redstone ile yapmanızı sağlar.",
+    "",
+    "Bunu zincir tahrik kurulumunuza ekleyin. Verdiğiniz redstone sinyali ne kadar güçlüyse, bağlı sürücülerin dönme hızını da o kadar değiştirir."
+  ],
+  "icon": "create:adjustable_chain_gearshift",
+  "x": 4.5,
+  "y": 20.5,
+  "deps": {
+    "all": [
+      "create/andesite_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:adjustable_chain_gearshift",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:encased_chain_drive",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "create:speedometer",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

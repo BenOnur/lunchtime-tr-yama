@@ -1,0 +1,40 @@
+{
+  "title": "Soğan Halkası",
+  "description": [
+    "Soğan Halkasını takarken bir şeyler yiyin ve bir süreliğine daha hızlı madencilik yapacaksınız."
+  ],
+  "icon": "artifacts:onion_ring",
+  "x": 16,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:onion_ring",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "table",
+      "table": "relic_cache"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "y": 0,
+  "tags": [
+    "optional"
+  ]
+}

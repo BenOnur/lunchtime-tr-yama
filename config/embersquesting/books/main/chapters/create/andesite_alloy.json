@@ -1,0 +1,40 @@
+{
+  "title": "Andezit Alaşımı",
+  "description": [
+    "Create'teki hemen hemen her şey §6Andesite Alloy§r ile başlar, bu yüzden bol miktarda isteyeceksiniz.",
+    "",
+    "Andezit ve demir veya çinko külçelerinden elle üretebilirsiniz. Daha sonra aynı malzemelerden daha fazla alaşım elde etmek yerine bunu Mekanik Mikserde yapabilirsiniz. Şaftlar, Dişli Çarklar ve muhafazalar için buna ihtiyacınız olacak."
+  ],
+  "icon": "create:andesite_alloy",
+  "x": 16,
+  "y": 16.5,
+  "deps": {
+    "all": [
+      "create/getting_started_with_create"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:andesite_alloy",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:shaft",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:andesite",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "size": 2.0,
+  "shape": "rsquare"
+}

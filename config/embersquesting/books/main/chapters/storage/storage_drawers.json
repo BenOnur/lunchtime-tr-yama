@@ -1,0 +1,59 @@
+{
+  "title": "Sınırlı Varil",
+  "description": [
+    {
+      "align": "center",
+      "color": "#A0522D",
+      "text": "§6§lLimited Barrels: Bulk Item Storage",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    "Gelişmiş Depolamadan Sınırlı Variller, parke taşı, kir, ahşap ve cevher gibi birçok malzemeyi depolamanın düzenli yoludur. İşte bilmeniz gerekenler:",
+    "",
+    "• §6Bir beden seçin:§r Sınırlı Namlu I'de bir öğe türü bulunur. II ve IV iki ve dört tutar. Her yuvanın normal sandık yuvasından daha büyük yığın boyutu vardır.",
+    "• §6Artırın:§r Yığın Yükseltmeleri, her yuvanın tutabileceği miktarı katlar.",
+    "• §6Kilitle:§r Yuvaları kilitlemek için §6Depolama Aracı§r'yı kullanın, böylece öğeleri boşken bile saklayabilirler. Aracın modunu değiştirmek için gizlice girin ve kaydırın.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "sophisticatedstorage:limited_barrel_1",
+        "sophisticatedstorage:limited_barrel_2",
+        "sophisticatedstorage:limited_barrel_4"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "sophisticatedstorage:limited_barrel_1",
+  "x": 7,
+  "y": 1,
+  "tasks": [
+    {
+      "item": "sophisticatedstorage:limited_barrel_1",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "sophisticatedstorage:storage_tool",
+      "type": "item"
+    },
+    {
+      "item": "sophisticatedstorage:upgrade_base",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}

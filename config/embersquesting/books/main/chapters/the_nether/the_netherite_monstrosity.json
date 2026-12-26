@@ -1,0 +1,68 @@
+{
+  "title": "Ruh Demircisi",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "cataclysm:netherite_monstrosity",
+      "height": 125,
+      "scale": 22.0,
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "idle"
+    },
+    "Ender'in Gözü, lav kovaları, netherit hurdası ve kara taştan bir Canavarın Gözü yaratın. Netherite Canavarlığının beklediği Ruh Demircisini işaret ediyor.",
+    {
+      "type": "item",
+      "items": [
+        "cataclysm:monstrous_horn",
+        "cataclysm:infernal_forge",
+        "cataclysm:lava_power_cell"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "cataclysm:monstrous_eye",
+  "x": 4,
+  "y": 5,
+  "deps": {
+    "all": [
+      "the_nether/the_nether"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "cataclysm:monstrous_eye"
+    },
+    {
+      "type": "location",
+      "structure": "cataclysm:soul_black_smith",
+      "title": "Find The Soul Blacksmith",
+      "icon": "cataclysm:monstrous_eye"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:obsidian",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "size": 1.2,
+  "shape": "star",
+  "tags": [
+    "boss",
+    "challenge"
+  ],
+  "optional": true
+}

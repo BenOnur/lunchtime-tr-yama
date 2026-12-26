@@ -1,0 +1,43 @@
+{
+  "title": "Tren Kontrolleri",
+  "description": [
+    "§6Tren Kontrolleri§r bloğu trenlerinizi kendiniz sürmenize olanak sağlar.",
+    "",
+    "Her trenin gemide Tren Kontrollerine ihtiyacı vardır. Tren monte edildikten sonra sürüşe başlamak için kontrollere sağ tıklayın. Kavşaklarda hızlanmak, fren yapmak ve yönlendirmek için hareket tuşlarınızı kullanın. Yakındaki bir istasyonda durmak için yer tutun.",
+    "",
+    "§7İşler: Mühendis 40.§r'ye ihtiyaç var"
+  ],
+  "icon": "create:controls",
+  "x": 7.5,
+  "y": 24,
+  "deps": {
+    "all": [
+      "create/locomotives_and_trains"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:controls",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:speedometer",
+      "type": "item"
+    },
+    {
+      "item": "create:steam_whistle",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

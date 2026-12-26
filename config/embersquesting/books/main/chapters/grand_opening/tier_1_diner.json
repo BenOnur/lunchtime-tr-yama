@@ -1,0 +1,54 @@
+{
+  "title": "1. Aşama: Lokanta",
+  "description": [
+    "Gerçek bir mutfağa sahip küçük bir lokanta. 8 öğün pişirin (kasede veya tabakta servis edilen her şey önemlidir) ve hazırlıklara yardımcı olması için Mekanik Mikser ve Pres'i kurun.",
+    "",
+    "Helpful side quests: Arms & Armor (weapons and armour for the bosses), Bosses & Bounties, Farm & Feasts."
+  ],
+  "icon": "farmersdelight:beef_stew",
+  "x": 3,
+  "y": 0,
+  "deps": {
+    "all": [
+      "grand_opening/your_own_restaurant"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:cog",
+      "count": 2,
+      "mode": "consume",
+      "title": "Pay 2 Cogs"
+    },
+    {
+      "type": "item",
+      "count": 8,
+      "mode": "consume",
+      "title": "Serve 8 meals",
+      "tag": "lunchtime:meals"
+    },
+    {
+      "type": "item",
+      "item": "create:mechanical_mixer",
+      "title": "Own a Mechanical Mixer"
+    },
+    {
+      "type": "item",
+      "item": "create:mechanical_press",
+      "title": "Own a Mechanical Press"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:iron_backpack"
+    },
+    {
+      "type": "xp",
+      "levels": 10
+    }
+  ],
+  "shape": "gear",
+  "size": 1.75
+}

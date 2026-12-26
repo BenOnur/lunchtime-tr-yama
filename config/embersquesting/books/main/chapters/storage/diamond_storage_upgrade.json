@@ -1,0 +1,47 @@
+{
+  "title": "Yığın Yükseltme III",
+  "description": [
+    "§bStack Yükseltme Tier 3§r, her yuvanın 8 kat daha fazla yığın tutmasını sağlar.",
+    "",
+    "Binlerce mahsul, tohum veya mafya düşüşü üreten otomatik çiftlikler için harikadır."
+  ],
+  "icon": "sophisticatedstorage:stack_upgrade_tier_3",
+  "x": 7,
+  "y": 3,
+  "deps": {
+    "all": [
+      "storage/storage_drawers"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "sophisticatedstorage:stack_upgrade_tier_3",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "sophisticatedstorage:upgrade_base",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "sophisticatedstorage:stack_upgrade_tier_1_plus",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:diamond",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

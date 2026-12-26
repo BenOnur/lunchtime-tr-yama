@@ -1,0 +1,42 @@
+{
+  "title": "Demir Araçları",
+  "description": [
+    "Altın, kızıl taş ve elmas çıkarmak için en azından bir demir kazmaya ihtiyacınız olacak.",
+    "",
+    "Demir kazma ve balta yapın, böylece bloklara vurmaya daha az, yerin derinliklerini kazmaya daha fazla zaman harcarsınız."
+  ],
+  "icon": "minecraft:iron_pickaxe{Damage:0}",
+  "x": 12,
+  "y": 5,
+  "deps": {
+    "all": [
+      "start_here/acquire_hardware"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "minecraft:iron_pickaxe",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "minecraft:iron_axe",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:torch",
+      "count": 16,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

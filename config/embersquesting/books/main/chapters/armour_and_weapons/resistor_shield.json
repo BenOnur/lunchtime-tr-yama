@@ -1,0 +1,41 @@
+{
+  "title": "Direnç Kalkanı",
+  "description": [
+    "Bunu Scarlet ve Azure Neodimyum Külçelerden ve Magnetron'un Demir Kalbinden yapın.",
+    "",
+    "Normal bir kalkan gibi bloke eder. Siz onu tuttuğunuzda yakındaki düşmanlara zarar veren manyetik bir darbe gönderir. Polariteyi değiştirmek için kullanırken gizlice girin:",
+    "• §9Azure:§r It pushes enemies away.",
+    "• §cScarlet:§r Düşmanları kendine çeker."
+  ],
+  "icon": "alexscaves:resistor_shield{Damage:0}",
+  "x": 3,
+  "y": 12,
+  "deps": {
+    "all": [
+      "armour_and_weapons/the_sturdy_shield"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "alexscaves:resistor_shield",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:scarlet_neodymium_ingot",
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:azure_neodymium_ingot",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare"
+}

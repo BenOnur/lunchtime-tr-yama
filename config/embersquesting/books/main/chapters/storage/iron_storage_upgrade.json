@@ -1,0 +1,39 @@
+{
+  "title": "Yığın Yükseltme I",
+  "description": [
+    "Her yuvaya sığacak yığın sayısını ikiye katlamak için namlunun yükseltme yuvasına bir §6Stack Yükseltme Tier 1§r yerleştirin.",
+    "",
+    "İlk varilleriniz dolmaya başladığında yapabileceğiniz ucuz bir erken yükseltmedir."
+  ],
+  "icon": "sophisticatedstorage:stack_upgrade_tier_1",
+  "x": 7,
+  "y": -1,
+  "deps": {
+    "all": [
+      "storage/storage_drawers"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "sophisticatedstorage:stack_upgrade_tier_1",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "sophisticatedstorage:upgrade_base",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

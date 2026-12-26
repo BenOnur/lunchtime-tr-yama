@@ -1,0 +1,55 @@
+{
+  "title": "Pastoral Kümes Hayvanları: Kümesler ve Yuvalar",
+  "description": [
+    "Tavuklarınızı çamurlu ve toprak bir delikte tutmak yerine uygun bir yuva verin.",
+    "",
+    "Tavuk Kümesi tavuklarınıza bir yuva verir ve yumurtladıkları yumurtaları saklar. Daha hızlı yumurtlamalarını ve daha hızlı tüy bırakmalarını sağlayan Cluck'ı vermek için onları Tavuk Yemi ile besleyin.",
+    "",
+    "İşler: Chicken Coop ve Chicken Nest'in Rancher 5'e ihtiyacı var; Tavuk Yeminin Rancher 15'e ihtiyacı var."
+  ],
+  "icon": "farm_and_charm:chicken_coop",
+  "x": 9,
+  "y": 13,
+  "deps": {
+    "all": [
+      "farming_and_feasts/farm_and_charm_countryside"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "farm_and_charm:chicken_coop",
+      "type": "item"
+    },
+    {
+      "item": "farm_and_charm:chicken_nest",
+      "type": "item"
+    },
+    {
+      "item": "farm_and_charm:chicken_feed",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farm_and_charm:chicken_feed",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "farm_and_charm:chicken_nest",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:egg",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

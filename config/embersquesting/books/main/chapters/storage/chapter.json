@@ -1,0 +1,37 @@
+{
+  "title": "§9Depolama §b& §3Sıralama§r",
+  "icon": "supplementaries:safe",
+  "order": 8,
+  "scope": "solo",
+  "tags": [
+    "logistics",
+    "storage",
+    "organization"
+  ],
+  "world_reveal": false,
+  "world_toggle": true,
+  "group": "lunch_butt",
+  "defaults": {
+    "progression": "linear"
+  },
+  "world": "embersquesting:workshop",
+  "decorations": [
+    {
+      "content": {
+        "id": "eqpack:structures/terminal_vault.nbt",
+        "type": "structure"
+      },
+      "x": 3.0,
+      "y": -1.5
+    },
+    {
+      "front": true,
+      "content": {
+        "id": "eqpack:structures/tom_storage.nbt",
+        "type": "structure"
+      },
+      "x": 11.0,
+      "y": 7.0
+    }
+  ]
+}

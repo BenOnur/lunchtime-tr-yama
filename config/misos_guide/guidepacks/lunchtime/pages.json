@@ -1,0 +1,210 @@
+[
+  {
+    "id": "hello",
+    "title": "Lunchtime'a Hoş Geldin!",
+    "expression": "welcome",
+    "animation": "wave",
+    "text": [
+      "Selam, ben Miso! Lunchtime çiftçilik, yemek pişirme, inşa ve keşif üzerine keyifli bir paket; arkadaşlarla çok daha güzel.",
+      "Başlarken en çok işine yarayacak birkaç şeyi göstereyim!"
+    ]
+  },
+  {
+    "id": "quests",
+    "title": "Görev Kitabın",
+    "subtitle": "Start Here ile başla",
+    "icon": {
+      "type": "item",
+      "id": "embersquesting:quest_book"
+    },
+    "expression": "excited",
+    "condition": {
+      "type": "mod_loaded",
+      "modid": "embersquesting"
+    },
+    "cardTitle": "Görev Kitabını Aç",
+    "actionKey": "key.embersquesting.open",
+    "targetMenu": "quests",
+    "text": "{key:key.embersquesting.open} tuşuna bas ve Start Here bölümüyle başla. Her görev ne yapacağını söyler; bitir ve ödülünü alarak bir sonrakini aç. Paketin neler sunduğunu öğrenmenin en kolay yolu görevlerdir!"
+  },
+  {
+    "id": "jobs",
+    "title": "Meslekler",
+    "icon": {
+      "type": "item",
+      "id": "minecraft:iron_pickaxe"
+    },
+    "expression": "excited",
+    "condition": {
+      "type": "mod_loaded",
+      "modid": "lunchtimejobs"
+    },
+    "cardTitle": "Meslekler Menüsünü Aç",
+    "actionKey": "key.lunchtimejobs.open_jobs",
+    "targetMenu": "key:key.lunchtimejobs.open_jobs",
+    "text": "Çiftçi, Şef, Madenci, Kaşif ve daha niceleri. Her meslek sen oynadıkça otomatik XP kazanır, ayrıca seçmene gerek yok! Seviyelerini görmek için {key:key.lunchtimejobs.open_jobs} tuşuna bas."
+  },
+  {
+    "id": "jobs_xp",
+    "title": "Meslek XP ve Seviyeler",
+    "icon": {
+      "type": "item",
+      "id": "minecraft:experience_bottle"
+    },
+    "expression": "talking",
+    "condition": {
+      "type": "mod_loaded",
+      "modid": "lunchtimejobs"
+    },
+    "text": "Bir mesleğin işini yapmak ona XP kazandırır. Seviyeler yeni tarifler ve yetenekler açar; örneğin Madenciler için damar kazma. Her mesleğin \"Nasıl seviye atlanır\" listesi neyin XP verdiğini gösterir."
+  },
+  {
+    "id": "field_guide",
+    "title": "Saha Rehberin",
+    "icon": {
+      "type": "item",
+      "id": "minecraft:spyglass"
+    },
+    "expression": "thinking",
+    "condition": {
+      "type": "mod_loaded",
+      "modid": "fieldguide"
+    },
+    "cardTitle": "Saha Rehberini Aç",
+    "actionKey": "key.fieldguide.open",
+    "targetMenu": "fieldguide",
+    "text": "Saha Rehberi bitkiler, hayvanlar ve yaratıklar için doğa günlüğündür. Envanterindeki düğmeyle aç, ardından dürbünle bakarak canlıları kaydet."
+  },
+  {
+    "id": "map",
+    "title": "Haritan",
+    "icon": {
+      "type": "item",
+      "id": "minecraft:filled_map"
+    },
+    "expression": "thinking",
+    "condition": {
+      "type": "mod_loaded",
+      "modid": "embersatlas"
+    },
+    "cardTitle": "Dünya Haritasını Aç",
+    "actionKey": "key.embersatlas.open_world_map",
+    "targetMenu": "key:key.embersatlas.open_world_map",
+    "text": "Mini harita sol üstte durur. Büyük harita için {key:key.embersatlas.open_world_map}, bulunduğun yere işaret bırakmak için {key:key.embersatlas.new_marker} tuşuna bas."
+  },
+  {
+    "id": "claims",
+    "title": "Arazini Sahiplen",
+    "icon": {
+      "type": "item",
+      "id": "minecraft:oak_sign"
+    },
+    "expression": "cozy",
+    "condition": {
+      "type": "mod_loaded",
+      "modid": "embersteamsandclaims"
+    },
+    "cardTitle": "Sahiplenme Haritasını Aç",
+    "actionKey": "embersteamsandclaims.key.map",
+    "targetMenu": "key:embersteamsandclaims.key.map",
+    "text": "{key:embersteamsandclaims.key.map} tuşuna basıp chunk'lara tıklayarak sahiplen; böylece kimse eşyalarına dokunamaz. Shift + aynı tuş arkadaşlarınla arazi paylaşmak için ekibini açar."
+  },
+  {
+    "id": "cookbook",
+    "title": "Yemek Kitabı",
+    "icon": {
+      "type": "item",
+      "id": "lunchtimecookbook:cookbook"
+    },
+    "expression": "happy",
+    "condition": {
+      "type": "mod_loaded",
+      "modid": "lunchtimecookbook"
+    },
+    "cardTitle": "Yemek Kitabını Aç",
+    "targetMenu": "cookbook",
+    "text": "Yemek Kitabı paketteki tüm yemekleri ve nasıl yapıldıklarını gösterir. Eline al ve açmak için {key:key.use} tuşuna bas. Bir tane daha lazım olursa buğday + elma/tatlı meyve/havuç ile bir kitap birleştir."
+  },
+  {
+    "id": "selling",
+    "title": "Satış Kutusu",
+    "icon": {
+      "type": "item",
+      "id": "selling_bin:selling_bin"
+    },
+    "expression": "excited",
+    "condition": {
+      "type": "mod_loaded",
+      "modid": "selling_bin"
+    },
+    "text": "Fazla ekinleri, yemekleri, içecekleri, külçeleri veya Create parçalarını Satış Kutusuna koy ve para kazanmak için Sat'a bas. Fiyatı görmek için eşyanın üzerinde Shift'e basılı tut. Yıllanmış şarap çok daha iyi para eder!"
+  },
+  {
+    "id": "economy",
+    "title": "Madeni Paralar ve Dükkânlar",
+    "icon": {
+      "type": "item",
+      "id": "numismatics:spur"
+    },
+    "expression": "thinking",
+    "condition": {
+      "type": "mod_loaded",
+      "modid": "numismatics"
+    },
+    "text": "Paralar Spur'dan Sun'a kadar gider; üretim masasında büyük/küçük bozdurabilirsin. Görevlerden, Satış Kutusundan ve diğer oyunculardan kazan. Çevrimdışıyken bile çalışan bir dükkân için Satıcı (Vendor) koy!"
+  },
+  {
+    "id": "mob_farms",
+    "title": "Yaratık Çiftlikleri",
+    "icon": {
+      "type": "item",
+      "id": "easy_mob_farm:animal_plains_farm"
+    },
+    "expression": "happy",
+    "condition": {
+      "type": "mod_loaded",
+      "modid": "easy_mob_farm"
+    },
+    "text": "Büyük yapı kurmadan yün, yumurta veya kemik mi lazım? Bir Yaratık Çiftliği Şablonu yap, çiftliğe dönüştür, Yakalama Ağıyla bir yaratık yakala ve kartını içine koy. Start Here görevleri adım adım gösterir!"
+  },
+  {
+    "id": "first_steps",
+    "title": "İlk Adımların",
+    "expression": "welcome",
+    "animation": "wave",
+    "buttons": [
+      {
+        "text": "Meslekleri Aç",
+        "action": "open_menu",
+        "target": "key:key.lunchtimejobs.open_jobs",
+        "style": "secondary",
+        "condition": {
+          "type": "mod_loaded",
+          "modid": "lunchtimejobs"
+        }
+      },
+      {
+        "text": "Görevleri Aç",
+        "action": "open_menu",
+        "target": "quests",
+        "style": "secondary",
+        "condition": {
+          "type": "mod_loaded",
+          "modid": "embersquesting"
+        }
+      },
+      {
+        "text": "Wiki'yi Aç",
+        "action": "open_url",
+        "target": "https://www.misostudio.dev/wiki/",
+        "style": "secondary"
+      },
+      {
+        "text": "Hadi Oynayalım!",
+        "action": "finish",
+        "style": "primary"
+      }
+    ],
+    "text": "Mesleklerini kontrol et, Start Here görevlerini takip et, arazini sahiplen ve fazlalıklarını sat. Takılırsan misostudio.dev wikisinde gerisi var. Beni tekrar görmek istersen sohbete /miso yaz!"
+  }
+]

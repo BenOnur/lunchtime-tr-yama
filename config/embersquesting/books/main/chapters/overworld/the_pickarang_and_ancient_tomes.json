@@ -1,0 +1,54 @@
+{
+  "title": "Stonelings ve Antik Ciltler",
+  "description": [
+    "Stoneling'ler, 'Y = 0'ın altında koşuşturan, genellikle bir eşya taşıyan, utangaç küçük taş yaratıklardır.",
+    "",
+    "§6Heart of Diamond§r almak için Stoneling'in kabuğunu kırın. Koşmaması için gizlice yaklaşın veya bir Parıltılı Mantarla onu daha da yakınlaştırın, ardından güçlü bir kazmayla vurun. Endişelenmeyin, sorun değil: vücut sadece kalbin etrafındaki bir kabuktur.",
+    "",
+    "Kalbi ham taş üzerinde kullandığınızda Stoneling kendine yeni bir vücut inşa eder ve sizinle daha dost canlısı olur.",
+    "",
+    "§6Antik Tomes§r zindanlarda, kale kütüphanelerinde, burçlarda, ormanlık konaklarda ve antik kentlerde sandıklarda bulunur. Bu büyüyü normal maksimumunun bir seviye üstüne çıkarmak için birini maksimum seviyeli büyülü bir öğeyle veya bir örs içindeki kitapla birleştirin."
+  ],
+  "icon": "quark:ancient_tome",
+  "x": 5,
+  "y": 3,
+  "deps": {
+    "all": [
+      "overworld/subterranean_biomes"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "quark:diamond_heart",
+      "type": "item"
+    },
+    {
+      "advancement": "quark:overlevel_enchant",
+      "type": "advancement",
+      "title": "Overlevel an Enchantment with an Ancient Tome",
+      "icon": "quark:ancient_tome"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:lapis_lazuli",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "minecraft:experience_bottle",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:book",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare"
+}

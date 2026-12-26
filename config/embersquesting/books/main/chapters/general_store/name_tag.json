@@ -1,0 +1,41 @@
+{
+  "title": "İsim Etiketi",
+  "description": [
+    "Name your pets so they never despawn.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "minecraft:name_tag",
+  "x": 4,
+  "y": 3.5,
+  "deps": {
+    "all": [
+      "general_store/welcome_to_the_store"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:cog",
+      "count": 1,
+      "mode": "consume",
+      "title": "Pay 1 Cog"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:name_tag"
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

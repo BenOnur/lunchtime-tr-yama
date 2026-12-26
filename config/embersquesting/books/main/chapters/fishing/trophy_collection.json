@@ -1,0 +1,47 @@
+{
+  "title": "Kupa Koleksiyonu",
+  "description": [
+    "Kupalar tıpkı balık gibi yakalanır. Bir kupanın hedefine ulaştığınızda kancanızı ısırır. İşte her birinin ihtiyacı olan şey:",
+    "",
+    "• §6Bakır Trophy:§r Bunun için toplam 25 yakalama gerekiyor.",
+    "• §6Iron Trophy:§r Bunun için toplam 35 yakalama gerekiyor.",
+    "• §6Altın Kupa:§r Bunun için 100 avlanma, iki farklı efsanevi balık ve iki farklı altın balık gerekir.",
+    "",
+    "Balıkçılıktaki kilometre taşlarınızı göstermek için onları eve geri koyun."
+  ],
+  "icon": "starcatcher:trophy_copper",
+  "x": 6,
+  "y": 9,
+  "deps": {
+    "all": [
+      "fishing/freshwater_angling"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:trophy_copper",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:trophy_iron",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:item_frame",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "octagon"
+}

@@ -1,0 +1,7 @@
+{
+  "title": "§eMarket Siparişleri§r",
+  "icon": "numismatics:cog",
+  "order": 15,
+  "group": "market",
+  "scope": "solo"
+}

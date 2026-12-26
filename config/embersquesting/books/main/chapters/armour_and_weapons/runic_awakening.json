@@ -1,0 +1,41 @@
+{
+  "title": "Runik Uyanış",
+  "description": [
+    "Runik Tabletler, Benzersiz silahları nasıl uyandıracağınızdır. İşte nasıl çalışıyor:",
+    "• §6Forge:§r Silahı Runic Forge'a koyun ve tabletleri ekleyin.",
+    "• §6Seviyeler:§r Her tablet, uyanma seviyesini 8. seviyeye kadar yükseltir.",
+    "• §6İstatistikler:§r Hasar ve saldırı hızı her seviyede artar.",
+    "• §6Yetenek:§r Benzersiz yeteneğin kilidi 4. seviyede açılır."
+  ],
+  "icon": "simplyswords:runic_tablet",
+  "x": 12.5,
+  "deps": {
+    "all": [
+      "armour_and_weapons/dormant_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "simplyswords:runic_tablet",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "simplyswords:runic_tablet",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:experience_bottle",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare",
+  "y": 0
+}

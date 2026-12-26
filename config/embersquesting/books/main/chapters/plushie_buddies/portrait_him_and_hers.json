@@ -1,0 +1,52 @@
+{
+  "title": "Portre: O ve Onunki",
+  "description": [
+    {
+      "align": "center",
+      "color": "#E91E63",
+      "text": "§d§lCouple Portrait: Him & Hers§r",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "type": "divider"
+    },
+    "Duvarlarınız için tatlı küçük bir çift portresi!",
+    "",
+    "Bu tabloyu §61 Cog§r karşılığında satın alın. Dilediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "gentleseasons:painting_him_and_hers_large",
+  "x": 13,
+  "y": -14,
+  "deps": {
+    "all": [
+      "plushie_buddies/welcome_to_plushie_buddies"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "numismatics:cog",
+      "count": 1,
+      "mode": "consume",
+      "type": "item",
+      "title": "Pay 1 Cog"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "gentleseasons:painting_him_and_hers_large",
+      "type": "item"
+    }
+  ],
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "optional": true
+}

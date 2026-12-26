@@ -1,0 +1,64 @@
+{
+  "title": "Antik Kent",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "minecraft:warden",
+      "height": 120,
+      "scale": 28.0,
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "idle"
+    },
+    "Antik Kentler Derin Karanlıkta derinlerde duruyor. Etrafta gizlice dolaşın, sandıkları yağmalayın ve birkaç Echo Shard'ı geri getirin.",
+    "",
+    "Yün ayak seslerinizi boğuyor. Çok fazla Sculk Çığlık atarsanız Müdür sizi aramaya gelir ve muhtemelen bunu istemezsiniz.",
+    {
+      "type": "item",
+      "items": [
+        "minecraft:sculk_catalyst",
+        "minecraft:echo_shard"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "minecraft:echo_shard",
+  "x": 5,
+  "y": 7,
+  "deps": {
+    "all": [
+      "overworld/subterranean_biomes"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "location",
+      "structure": "minecraft:ancient_city",
+      "title": "Find an Ancient City",
+      "icon": "minecraft:sculk_shrieker"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:echo_shard",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:white_wool",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 350
+    }
+  ],
+  "shape": "octagon"
+}

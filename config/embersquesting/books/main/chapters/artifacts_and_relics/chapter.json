@@ -1,0 +1,19 @@
+{
+  "title": "§5Yapılar §d& §5Kalıntılar§r",
+  "icon": "artifacts:fire_gauntlet",
+  "order": 5,
+  "scope": "solo",
+  "tags": [
+    "magic",
+    "artifacts",
+    "relics"
+  ],
+  "world_reveal": false,
+  "world_toggle": true,
+  "group": "lunch_butt",
+  "defaults": {
+    "progression": "linear"
+  },
+  "world": "stars",
+  "style": "world"
+}

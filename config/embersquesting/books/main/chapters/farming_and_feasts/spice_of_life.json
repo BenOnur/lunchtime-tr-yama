@@ -1,0 +1,46 @@
+{
+  "title": "Hayatın Baharatı",
+  "description": [
+    "Neden bu kadar çok farklı yemek pişirmeye zahmet edesiniz ki? §dSpice of Life: Carrot Edition§r yüzünden!",
+    "",
+    "Yediğiniz her farklı yiyecek, sağlık kilometre taşlarına sayılır ve bunlara kalıcı olarak ulaşmak, sağlık çubuğunuza bonus kalpler ekler.",
+    "",
+    "Kaç yemek denediğinizi ve bir sonraki ekstra kalbinize ne kadar yakın olduğunuzu görmek için Yemek Kitabınızı kontrol edin."
+  ],
+  "icon": "solcarrot:food_book",
+  "x": 9,
+  "y": 4,
+  "deps": {
+    "all": [
+      "farming_and_feasts/farming_and_feasts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "solcarrot:food_book",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:fruit_salad",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "farmersdelight:honey_cookie",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:golden_apple",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25
+}

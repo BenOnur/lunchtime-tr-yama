@@ -1,0 +1,51 @@
+{
+  "title": "İmparatorluk Ziyafetleri",
+  "description": [
+    "Kimsenin unutamayacağı bir ziyafete ev sahipliği yapmak ister misiniz? Bu büyük geleneksel spreadleri deneyin:",
+    "",
+    "• §6Çömlek yemekleri:§r Siçuan Balık Saksısı ve Duvarın Üzerinden Buda Atlayan Buda'nın her ikisi de bir Tencerede pişirilir.",
+    "• §6Mooncakes:§r Doldurulmuş Hamuru ana elinizde ve Mooncake Kalıbını diğer elinizde tutun, ardından Ham Mooncake yapmak için sağ tıklayın."
+  ],
+  "icon": "kaleidoscope_cookery:buddha_jumps_over_the_wall",
+  "x": 19,
+  "y": 6,
+  "deps": {
+    "all": [
+      "farming_and_feasts/kitchen_storage_and_pickling"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "kaleidoscope_chinesefood:mooncake_mold",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_chinesefood:sichuan_boiled_fish",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_cookery:buddha_jumps_over_the_wall",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "kaleidoscope_grilling:advanced_rack",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:shepherds_pie_block",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:onion",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "hexagon"
+}

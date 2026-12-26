@@ -1,0 +1,48 @@
+{
+  "title": "Değirmen taşları",
+  "description": [
+    "§6Millstone§r üreteceğiniz ilk taşlama makinelerinden biridir.",
+    "",
+    "Aşağıdan bir Şaftla veya yandan Dişli Çarklarla güç verin. Un yapmak için buğdayı veya kemik unu yapmak için kemikleri koyun. Temelini çıkarmak için sağ tıklayın veya otomasyonu kullanın. Ham cevherler için bunun yerine Kırma Çarklarına ihtiyacınız olacak."
+  ],
+  "icon": "create:millstone",
+  "x": 12.5,
+  "y": 7.5,
+  "deps": {
+    "all": [
+      "create/andesite_machinery"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:millstone",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:wheat",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "minecraft:sugar_cane",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "create:cogwheel",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

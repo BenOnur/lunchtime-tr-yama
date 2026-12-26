@@ -1,0 +1,51 @@
+{
+  "title": "Pirinç Alaşımı",
+  "description": [
+    "Filtreler, Akıllı Kanallar ve trenler gibi Create'in daha gelişmiş parçaları için ihtiyacınız olan şey Pirinç'tir.",
+    "",
+    "Pirinç Külçe yapmak için bakır ve çinko külçeleri Mekanik Mikserin altındaki bir Havzaya koyun. Havzanın ayrıca onu ısıtmak için altında yakıtla çalışan bir Blaze Burner'a ihtiyacı var. Her bakır ve çinko çifti 2 Pirinç Külçe oluşturur.",
+    "",
+    "§7İşler: pirinç karıştırmak için Mühendis 10.§r gerekir"
+  ],
+  "icon": "create:andesite_alloy",
+  "x": 10.5,
+  "y": 5.5,
+  "deps": {
+    "all": [
+      "create/getting_started_with_create"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:andesite_alloy",
+      "type": "item"
+    },
+    {
+      "item": "create:brass_ingot",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:blaze_cake",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "create:brass_casing",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "create:electron_tube",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "size": 1.5,
+  "shape": "rsquare"
+}

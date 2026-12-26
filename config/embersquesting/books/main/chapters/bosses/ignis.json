@@ -1,0 +1,170 @@
+{
+  "title": "Ateş",
+  "description": [
+    {
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "pose": "idle",
+      "entity": "cataclysm:ignis",
+      "height": 125,
+      "type": "entity",
+      "scale": 26.0,
+      "spin": true
+    },
+    "Ignis, Burning Arena'ya çağrıldı. Dövüşü başlatmak için Yanan Külleri Ateş Altarı'na koyun.",
+    "",
+    "Ateş Direncine ihtiyacınız olacak ve size saldırdığında bir kalkanın çok faydası olur.",
+    {
+      "items": [
+        "cataclysm:ignitium_ingot",
+        "cataclysm:the_incinerator"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "cataclysm:ignitium_helmet{Damage:0}",
+  "x": 1,
+  "y": 5,
+  "deps": {
+    "all": [
+      "bosses/ignited_revenant"
+    ]
+  },
+  "tasks": [
+    {
+      "entity": "cataclysm:ignis",
+      "type": "kill",
+      "title": "Kill Ignis",
+      "icon": "cataclysm:ignitium_helmet{Damage:0}"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "cataclysm:ignitium_ingot",
+      "type": "item",
+      "count": 1
+    },
+    {
+      "item": "minecraft:magma_cream",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:golden_apple",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "numismatics:cog",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "levels": 5,
+      "type": "xp"
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "type": "item",
+          "item": "relics:magic_mirror"
+        },
+        {
+          "type": "item",
+          "item": "relics:ice_skates"
+        },
+        {
+          "type": "item",
+          "item": "relics:roller_skates"
+        },
+        {
+          "type": "item",
+          "item": "relics:amphibian_boot"
+        },
+        {
+          "type": "item",
+          "item": "relics:aqua_walker"
+        },
+        {
+          "type": "item",
+          "item": "relics:magma_walker"
+        },
+        {
+          "type": "item",
+          "item": "relics:holy_locket"
+        },
+        {
+          "type": "item",
+          "item": "relics:bastion_ring"
+        },
+        {
+          "type": "item",
+          "item": "relics:enders_hand"
+        },
+        {
+          "type": "item",
+          "item": "relics:midnight_robe"
+        },
+        {
+          "type": "item",
+          "item": "relics:space_dissector"
+        },
+        {
+          "type": "item",
+          "item": "relics:shadow_glaive"
+        },
+        {
+          "type": "item",
+          "item": "relics:blazing_flask"
+        },
+        {
+          "type": "item",
+          "item": "relics:elytra_booster"
+        },
+        {
+          "type": "item",
+          "item": "relics:spore_sack"
+        },
+        {
+          "type": "item",
+          "item": "relics:hunter_belt"
+        },
+        {
+          "type": "item",
+          "item": "relics:drowned_belt"
+        },
+        {
+          "type": "item",
+          "item": "relics:arrow_quiver"
+        },
+        {
+          "type": "item",
+          "item": "relics:wool_mitten"
+        },
+        {
+          "type": "item",
+          "item": "relics:ice_breaker"
+        },
+        {
+          "type": "item",
+          "item": "relics:chorus_inhibitor"
+        },
+        {
+          "type": "item",
+          "item": "relics:spatial_sign"
+        },
+        {
+          "type": "item",
+          "item": "relics:leather_belt"
+        }
+      ]
+    }
+  ],
+  "shape": "star",
+  "tags": [
+    "boss",
+    "challenge"
+  ]
+}

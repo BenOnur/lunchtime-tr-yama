@@ -1,0 +1,39 @@
+{
+  "title": "Artifacts'a hoş geldiniz",
+  "description": [
+    "Eserler, size kullanışlı bonuslar veren özel objelerdir. Bunları maden ocakları, gemi enkazları ve antik kentler gibi yapı sandıklarında ve yer altı kamp alanlarında bulabilirsiniz.",
+    "",
+    "Çift atlama, yangından korunma ve ekstra kalp gibi pasif avantajlar elde etmek için bunları Curios yuvalarınıza koyun."
+  ],
+  "icon": "artifacts:crystal_heart",
+  "x": 16,
+  "y": 6,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Hunting for Artifacts",
+      "icon": "artifacts:crystal_heart"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "table",
+      "table": "relic_cache"
+    }
+  ],
+  "optional": true,
+  "size": 1.5,
+  "shape": "octagon",
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Tren Kapalı Kapıları",
+  "description": [
+    "Tren Trapdoor'ları tren vagonlarınıza düz zemin kapakları ve tavan kapakları sağlar.",
+    "",
+    "Vagon çatılarına ve tren vagonları arasındaki yürüyüş yollarına düzgünce sığarlar."
+  ],
+  "icon": "create:train_trapdoor",
+  "x": 8.5,
+  "y": 25,
+  "deps": {
+    "all": [
+      "create/locomotives_and_trains"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:train_trapdoor",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:train_door",
+      "type": "item"
+    },
+    {
+      "item": "create:railway_casing",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

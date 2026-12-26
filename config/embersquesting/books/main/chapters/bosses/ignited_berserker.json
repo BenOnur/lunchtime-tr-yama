@@ -1,0 +1,55 @@
+{
+  "title": "Ignited Berserker",
+  "description": [
+    {
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "entity": "cataclysm:ignited_berserker",
+      "height": 115,
+      "scale": 30.0,
+      "type": "entity"
+    },
+    "Cehennem Kaleleri'nde ortaya çıkan ateşli bir canavar. Doğrudan size hücum eder, bu nedenle bir kalkan veya yay yardımcı olacaktır.",
+    {
+      "items": [
+        "cataclysm:dying_ember",
+        "minecraft:magma_cream"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "cataclysm:dying_ember",
+  "x": 5,
+  "y": 2,
+  "deps": {
+    "all": [
+      "bosses/expeditions_and_bosses"
+    ]
+  },
+  "tasks": [
+    {
+      "icon": "cataclysm:dying_ember",
+      "entity": "cataclysm:ignited_berserker",
+      "type": "kill"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:magma_cream",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:fire_charge",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "levels": 2,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

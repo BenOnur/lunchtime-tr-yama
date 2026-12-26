@@ -1,0 +1,42 @@
+{
+  "title": "Yol Gösterici",
+  "description": [
+    "Compasses unlock at 10 and return scrolls at 20. At §6Explorer 25§r you can craft your own §6Waystones§r, so you don't have to hunt for them in villages."
+  ],
+  "icon": "waystones:waystone",
+  "x": 13,
+  "y": 18,
+  "deps": {
+    "all": [
+      "jobs/explorer_field_guide"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "waystones:waystone",
+      "type": "craft"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:ender_pearl",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 3
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "jobs",
+    "explorer"
+  ],
+  "shape": "circle"
+}

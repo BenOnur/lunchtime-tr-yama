@@ -1,0 +1,43 @@
+{
+  "title": "Kalıntı Sandığı",
+  "description": [
+    "Rastgele bir Kalıntı.",
+    "",
+    "Grubunuz Bistro'yu açtığında kilidi açılır.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "relics:magic_mirror",
+  "x": 14,
+  "y": 12.5,
+  "deps": {
+    "all": [
+      "grand_opening/tier_2_bistro"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:crown",
+      "count": 1,
+      "mode": "consume",
+      "title": "Pay 1 Crown"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "table",
+      "table": "relic_crate"
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

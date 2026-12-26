@@ -1,0 +1,44 @@
+{
+  "title": "İnşaatçının Erişimi",
+  "description": [
+    "§6Builder 5§r'da bir blok öteye ulaşabilirsiniz. İnşa ederken Chipped'in §6Mason Table§r'ını deneyin: taşları dekoratif stillere dönüştürür ve herkes bunu yapabilir.",
+    "",
+    "25'te Long Reach bir blok daha ekler."
+  ],
+  "icon": "chipped:mason_table",
+  "x": 18,
+  "y": 10,
+  "deps": {
+    "all": [
+      "builder"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "chipped:mason_table"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:stone_bricks",
+      "count": 32
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "builder"
+  ]
+}

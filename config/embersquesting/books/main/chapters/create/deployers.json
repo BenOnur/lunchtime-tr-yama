@@ -1,0 +1,74 @@
+{
+  "title": "Dağıtıcılar",
+  "description": [
+    {
+      "type": "label",
+      "text": "§6§lDeployers: Simulated Player Hands",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#E67E22"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "Dağıtıcılar tıpkı bir oyuncunun yapacağı gibi sizin için bir şeyleri tıklatan mekanik pirinç ellerdir.",
+    "",
+    "• Varsayılan olarak sağ tıklarlar, böylece blokları yerleştirirler, öğeleri kullanırlar ve blokları etkinleştirirler.",
+    "• Bir İngiliz Anahtarı kullanarak bunları sol tıklamaya geçirin, böylece blokları kırıp bunun yerine yaratıklara saldırabilirler.",
+    "• Bir öğe vermek veya öğeleri otomatik olarak göndermek için ön tarafa sağ tıklayın.",
+    "",
+    "§7İşler: Mühendise ihtiyaç var 25.§r",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "create:deployer",
+        "create:brass_hand",
+        "create:electron_tube",
+        "create:andesite_casing"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "create:deployer",
+  "x": 13.5,
+  "y": 3.5,
+  "deps": {
+    "all": [
+      "create/andesite_machinery"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:deployer",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:brass_hand",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "create:electron_tube",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

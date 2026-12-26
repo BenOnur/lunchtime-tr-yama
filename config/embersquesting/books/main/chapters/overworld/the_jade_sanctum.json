@@ -1,0 +1,40 @@
+{
+  "title": "Yeşim Tapınağı",
+  "description": [
+    "Yerin derinliklerinde, ŞaNefrit Jeodezikleri kayanın içinde ışıltılı yeşil kristal odalar oluşturur.",
+    "",
+    "Cilalı bloklar haline getirebileceğiniz Nefrit Parçalarını elde etmek için bu kümeleri kazın. Bir Sculk bloğunu 8 cilalı nefrit ile çevreleyerek §eOymalı Nefrit§r yapın. XP'nizi depolayan bir pil gibi çalışır.",
+    "",
+    "Gevşek XP kürelerini emmek için Nephrite Sifonlarını ve redstone darbesi aldıklarında depolanan XP'nin dışarı çıkmasını sağlamak için Nephrite Çeşmelerini ekleyin. Birlikte yeraltında otomatik bir XP bankası oluştururlar."
+  ],
+  "icon": "spelunkery:nephrite_chunk",
+  "x": 3,
+  "y": -1,
+  "deps": {
+    "all": [
+      "overworld/subterranean_minerals"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "spelunkery:nephrite_chunk",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "spelunkery:carved_nephrite",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "spelunkery:nephrite_siphon",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Yıldızların Altında Uyumak",
+  "description": [
+    "Comforts'un uyku tulumları ve hamakları seyahat ederken olmazsa olmazlardandır.",
+    "",
+    "§6Sleeping Bag§r, evinizdeki yatağınızdaki üreme noktasını değiştirmeden gece boyunca vahşi doğada uyuyabilmenizi sağlar.",
+    "",
+    "Bunun yerine gündüzleri atlamak, belki geceleri canavar avlamak veya balık tutmak ister misiniz? İki Halat ve Çivi arasına bir §6Hamak§r asın ve gün batımına kadar dinlenin."
+  ],
+  "x": 8,
+  "y": 2,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "tag": "comforts:sleeping_bags",
+      "type": "item",
+      "title": "Any #comforts:sleeping_bags"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:white_wool",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Antik Kalıntı",
+  "description": [
+    {
+      "yaw": 215.0,
+      "pitch": -8.0,
+      "pose": "idle",
+      "entity": "cataclysm:ancient_remnant",
+      "height": 120,
+      "type": "entity",
+      "scale": 20.0,
+      "spin": true
+    },
+    "Antik Kalıntı, Lanetli Piramidin altında uyuyor. Çölün Gözü sizi oraya götürür.",
+    "",
+    "Çok büyük ve çok fazla yer kaplıyor. Etrafında dönmeye devam edin ve hareketsiz durmayın.",
+    {
+      "items": [
+        "cataclysm:remnant_skull",
+        "cataclysm:sandstorm_in_a_bottle",
+        "cataclysm:ancient_metal_block"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "cataclysm:remnant_skull",
+  "x": 7,
+  "y": 3,
+  "deps": {
+    "all": [
+      "bosses/expeditions_and_bosses"
+    ]
+  },
+  "tasks": [
+    {
+      "entity": "cataclysm:ancient_remnant",
+      "type": "kill",
+      "icon": "cataclysm:remnant_skull"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:golden_apple",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "simplyswords:runic_tablet",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "levels": 5
+    }
+  ],
+  "optional": true,
+  "shape": "star",
+  "tags": [
+    "boss",
+    "challenge",
+    "optional"
+  ]
+}

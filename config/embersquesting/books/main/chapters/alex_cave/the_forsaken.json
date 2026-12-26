@@ -1,0 +1,72 @@
+{
+  "title": "Terkedilmiş",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "alexscaves:forsaken",
+      "height": 120,
+      "scale": 28.0,
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "idle"
+    },
+    "Underzealot'lar bir ritüelde bir Akşam Yemeği kurban ettiğinde bir Forsaken ortaya çıkar. Forlorn Hollows'un en güçlü canavarıdır ve sağlığı düşük olduğunda, doğrudan ışık dışında hızla iyileşir.",
+    "",
+    "Dreadbow için ihtiyaç duyacağınız Pure Darkness'ı düşürür.",
+    {
+      "type": "item",
+      "items": [
+        "alexscaves:pure_darkness",
+        "alexscaves:desolate_dagger",
+        "alexscaves:dreadbow"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "alexscaves:pure_darkness",
+  "x": 6,
+  "y": 10,
+  "deps": {
+    "all": [
+      "alex_cave/the_forlorn_hollows"
+    ]
+  },
+  "tasks": [
+    {
+      "entity": "alexscaves:forsaken",
+      "type": "kill",
+      "title": "Slay a Forsaken",
+      "icon": "alexscaves:pure_darkness"
+    },
+    {
+      "item": "alexscaves:pure_darkness",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:darkened_apple",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:ender_pearl",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 450
+    }
+  ],
+  "optional": true,
+  "size": 1.25,
+  "shape": "star",
+  "tags": [
+    "boss",
+    "challenge",
+    "optional"
+  ]
+}

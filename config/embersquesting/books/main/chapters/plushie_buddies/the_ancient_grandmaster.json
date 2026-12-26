@@ -1,0 +1,54 @@
+{
+  "title": "Antik Büyük Usta",
+  "description": [
+    "Gizli Dostum: Küçük Yeşil Usta",
+    "Büyüleyici Şişeler, Yeşil Yün, Zümrütler ve Bir Sopa, bu ticaretin ihtiyacı var. Küçük yeşil akıl hocanız rafınızda oturacak ve bilgeliği evinize getirecek.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_yoga",
+  "x": 12,
+  "y": 18.5,
+  "deps": {
+    "all": [
+      "plushie_buddies/the_collector_s_reserve_master"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:experience_bottle",
+      "mode": "consume",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:green_wool",
+      "count": 8,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:emerald",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:stick",
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_yoga",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

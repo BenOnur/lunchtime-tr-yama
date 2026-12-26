@@ -1,0 +1,107 @@
+{
+  "title": "Depolama Denetleyicisi",
+  "description": [
+    {
+      "align": "center",
+      "color": "#8B0000",
+      "text": "§4§lThe Storage Controller",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "world_preview": true,
+      "pitch": -22.0,
+      "zoom": 1.1,
+      "height": 155,
+      "yaw": 220.0,
+      "layers": [
+        [
+          "FFFFF",
+          "FFFFF",
+          "FFFFF"
+        ],
+        [
+          "     ",
+          "1X4S ",
+          "     "
+        ]
+      ],
+      "key": {
+        "F": "minecraft:stone_bricks",
+        "1": "sophisticatedstorage:limited_barrel_1[facing=south]",
+        "X": "sophisticatedstorage:controller",
+        "4": "sophisticatedstorage:limited_barrel_4[facing=south]",
+        "S": "sophisticatedstorage:storage_link"
+      },
+      "type": "scene"
+    },
+    "Tek bir §6Storage Controller§r, tüm depolama bloğunu çalıştırır. Fıçılarınıza dokunacak şekilde yerleştirin ve etrafındaki depoyu birbirine bağlar, böylece eşyaları onun içinden geçirebilir ve boruları içeri ve dışarı aktarabilirsiniz.",
+    "",
+    "§6Storage Link§r, ayrı bir depolama grubunu denetleyiciye bağlar. Bağlamak için §6Storage Tool§r'u kullanın.",
+    "",
+    "§e§lTom'un Depolama Alanına Bağlanma:§r",
+    "Tom's §6Inventory Cable Connector§r'ı Depolama Denetleyicisinin tam karşısına yerleştirin. Bağlı depolama alanınız depolama terminalinizde görünecektir, böylece hepsini tek bir yerde arayabilirsiniz.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "sophisticatedstorage:controller",
+        "toms_storage:ts.inventory_cable_connector",
+        "sophisticatedstorage:storage_link"
+      ],
+      "size": 24,
+      "type": "item"
+    },
+    {
+      "style": "reveal",
+      "type": "divider"
+    },
+    {
+      "align": "center",
+      "color": "#2ECC71",
+      "text": "§a§l✔ Mastered: Linking Storage to Tom's Terminal",
+      "scale": 1.05,
+      "type": "label"
+    }
+  ],
+  "icon": "sophisticatedstorage:controller",
+  "x": 5,
+  "y": -1,
+  "deps": {
+    "all": [
+      "storage/storage_drawers"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "sophisticatedstorage:controller",
+      "type": "item"
+    },
+    {
+      "item": "sophisticatedstorage:storage_tool",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "sophisticatedstorage:limited_barrel_1",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "sophisticatedstorage:upgrade_base",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

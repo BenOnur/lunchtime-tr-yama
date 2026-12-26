@@ -1,0 +1,35 @@
+{
+  "title": "Terminit Zırhı",
+  "description": [
+    "Terminit'i, Talasyum veya Demir'i, Son Taş Eritme Tesisinde Ender Tozu ile karıştırarak elde edersiniz.",
+    "",
+    "Terminit Zırhı sizi elmas kadar korur ve büyüleri çok daha iyi alır."
+  ],
+  "icon": "betterend:terminite_chestplate{Damage:0}",
+  "x": 9,
+  "y": 22,
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "betterend:terminite_chestplate",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "betterend:terminite_ingot",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "betterend:eternal_crystal",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare"
+}

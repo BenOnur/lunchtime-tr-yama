@@ -1,0 +1,53 @@
+{
+  "title": "Manavın Siparişi",
+  "description": [
+    "Manavın rafları boş. Lahanaya, domatese ve soğana ihtiyaçları var.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "farmersdelight:cabbage",
+  "x": 6,
+  "y": 5,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "farmersdelight:cabbage",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:tomato",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:onion",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:sprocket",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

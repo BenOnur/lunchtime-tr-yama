@@ -1,0 +1,56 @@
+{
+  "title": "Kancalar",
+  "description": [
+    "Kancalar avın gidişatını değiştirir ve Ametist Kancası lavda balık tutmanıza bile olanak tanır. Bunları istediğiniz zaman Mücadele Kutusunda değiştirebilirsiniz.",
+    "",
+    "Balıkçı seviyeniz yükseldikçe daha iyi kancaların kilidi açılır:",
+    "• §6Ağır Kanca:§r Bu, Balıkçı 10'da açılır.",
+    "• §6Split ve Gold Hooks:§r Bunlar Fisherman 25'te açılır.",
+    "• §6Amethyst Hook:§r This unlocks at Fisherman 40 and lets you fish in lava.",
+    {
+      "items": [
+        "starcatcher:amethyst_hook",
+        "starcatcher:gold_hook",
+        "starcatcher:copper_hook",
+        "starcatcher:echoing_hook"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "starcatcher:stone_hook",
+  "x": 9,
+  "y": 3,
+  "deps": {
+    "all": [
+      "fishing/starcatcher_rod"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "starcatcher:stone_hook"
+    },
+    {
+      "type": "item",
+      "item": "starcatcher:copper_hook"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:string",
+      "count": 8
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

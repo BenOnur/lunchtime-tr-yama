@@ -1,0 +1,49 @@
+{
+  "title": "Highland Lama Değişimi",
+  "description": [
+    "Nadir Highland Koleksiyonluk Eşyası",
+    "Lamalar rüzgarlı dağ yamaçlarında sakince otluyor. Bu nazik dağ lama dostunu sahiplenmek için Beyaz Halı, Kurşun ve Zümrüt takası yapın.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_llama",
+  "x": 23,
+  "y": 16.5,
+  "deps": {
+    "all": [
+      "plushie_buddies/curator_of_the_wild"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:white_carpet",
+      "count": 8,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:lead",
+      "count": 2,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:emerald",
+      "count": 4,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_llama",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

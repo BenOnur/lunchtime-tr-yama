@@ -1,0 +1,58 @@
+{
+  "title": "Stok Potu",
+  "description": [
+    "Stockpot, yavaş pişirilen et suları ve doyurucu çorbalar için tasarlanmıştır. İşte nasıl kullanılacağı:",
+    "",
+    "• §6Heat:§r Bir ısı kaynağının üzerine ayarlayın.",
+    "• §6Pişirme:§r Et suyu bazını ve malzemeleri sırasıyla ekleyin ve ardından kapakla kapatın.",
+    "• §6Dikkatli:§r Kapağın açılması pişirmeyi duraklatır ve yanlış adımlar şüpheli bir çorbaya neden olur.",
+    "",
+    "Kapak aynı zamanda kalkan görevi de görüyor!"
+  ],
+  "icon": "kaleidoscope_cookery:stockpot",
+  "x": 15,
+  "y": 6,
+  "deps": {
+    "all": [
+      "farming_and_feasts/stir_fries_and_recipe_sheets"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "kaleidoscope_cookery:stockpot",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "kaleidoscope_cookery:stockpot_lid",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_cookery:beef_noodle",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:tomato_sauce",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "farmersdelight:chicken_soup",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:bowl",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25
+}

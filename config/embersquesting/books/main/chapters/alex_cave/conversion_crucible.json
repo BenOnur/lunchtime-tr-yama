@@ -1,0 +1,54 @@
+{
+  "title": "Dönüşüm Potası",
+  "description": [
+    "Dönüşüm Potası etrafındaki küçük bir alanı farklı bir biyoma dönüştürür. Licowitch kuleleri bunlara sahiptir veya altın bloklardan, bir kazandan ve Işıldayan Özden bir tane yapabilirsiniz.",
+    "",
+    "Biyomu seçmek için, tamamen açken o biyomda bir Biyom İkramını yiyin. Ciltli ikramı atın, ardından potaya blokları ve istediği nadir öğeyi verin. Gerisini Mağara Özeti açıklıyor."
+  ],
+  "icon": "alexscaves:conversion_crucible",
+  "x": 10,
+  "y": 9,
+  "deps": {
+    "all": [
+      "alex_cave/licowitches_and_confection_oven"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "alexscaves:conversion_crucible",
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:biome_treat",
+      "type": "item"
+    },
+    {
+      "advancement": "alexscaves:alexscaves/convert_biome",
+      "type": "advancement",
+      "title": "Convert a Biome with a Conversion Crucible",
+      "icon": "alexscaves:biome_treat"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:amethyst_shard",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "alexscaves:pewen_sapling",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "alexscaves:thornwood_sapling",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 400
+    }
+  ],
+  "shape": "hexagon"
+}

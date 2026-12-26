@@ -1,0 +1,59 @@
+{
+  "title": "Cucky Civciv Değişimi",
+  "description": [
+    "Küratörlüğünde Pastoral Koleksiyonluk Eşya",
+    "Bu tatlı küçük Civciv peluşunu sahiplenmek için tavuk kümesinizden Yumurtaları, Tüyleri, Buğday Tohumlarını ve Saman Balyasını teslim edin.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_chicken",
+  "x": 2,
+  "y": 9,
+  "deps": {
+    "all": [
+      "plushie_buddies/welcome_to_plushie_buddies"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:egg",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:feather",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:wheat_seeds",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:hay_block",
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_chicken",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "routes": {
+    "plushie_buddies/welcome_to_plushie_buddies": {
+      "style": "hidden"
+    }
+  }
+}

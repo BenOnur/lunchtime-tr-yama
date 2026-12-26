@@ -1,0 +1,48 @@
+{
+  "title": "Deri Kemer",
+  "description": [
+    "Daha fazla kutsal emanet mi giymek istiyorsunuz? Deri Kemer daha fazlasını donatmanızı sağlar.",
+    "",
+    "Daha fazla kalıntı yuvası elde etmek için onu kemerinizin antika yuvasına koyun."
+  ],
+  "icon": "relics:leather_belt",
+  "x": 6,
+  "y": 6,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:leather_belt",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "spelunkery:glowstick",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:coal",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

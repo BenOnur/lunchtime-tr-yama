@@ -1,0 +1,33 @@
+{
+  "title": "Modlanmış Zırh ve Elytra Yuvası",
+  "description": [
+    "Göğüs zırhı giymekle Elytra ile süzülmek arasında seçim yapmak zorunda değilsiniz.",
+    "",
+    "Elytra Yuvası sayesinde Elytra'nız Curios'un arka yuvasına girebilir. Onu orada donatırsanız, göğüs zırhınız açıkken serbestçe uçabilirsiniz, böylece kaza yaparsanız tek atış yapma riskiyle karşı karşıya kalmazsınız."
+  ],
+  "icon": "betterend:crystalite_chestplate{Damage:0}",
+  "y": 3,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Armour & Flight"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:phantom_membrane",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

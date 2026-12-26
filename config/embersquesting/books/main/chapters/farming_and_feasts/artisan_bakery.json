@@ -1,0 +1,62 @@
+{
+  "title": "Esnaf Fırını",
+  "description": [
+    "Hiçbir şey fırından yeni çıkmış taze ekmekten daha güzel kokamaz. İşte kendi yemeğinizi nasıl pişireceğiniz:",
+    "",
+    "• §6Hamur:§r Hamur yapmak için malzemeleri Crafting Bowl'da karıştırın. Tatlı Hamur, buğday, şeker, bir yumurta ve bir şişe su alır.",
+    "• §6Pişirme:§r Ekmeklerinizi Farm & Charm Soba'da pişirin. Örgü Ekmek hamur, Tatlı Hamur ve şekeri alır.",
+    "• §6Pastalar:§r Kekleri kesmek için Ekmek Bıçağını kullanın."
+  ],
+  "icon": "farm_and_charm:crafting_bowl",
+  "x": 12,
+  "y": 9,
+  "deps": {
+    "all": [
+      "farming_and_feasts/farming_and_feasts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "farm_and_charm:crafting_bowl",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "bakery:rolling_pin",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "bakery:bread_knife",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "item": "bakery:braided_bread",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "bakery:croissant",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "bakery:sweet_dough",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:sugar",
+      "count": 6,
+      "type": "item"
+    },
+    {
+      "points": 75,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

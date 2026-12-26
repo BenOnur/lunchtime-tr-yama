@@ -1,0 +1,39 @@
+{
+  "title": "Yığın Yükseltme II",
+  "description": [
+    "§6Stack Yükseltme Tier 2§r, her yuvanın 4 kat daha fazla yığın tutmasını sağlar.",
+    "",
+    "Kütük, kömür veya buğday gibi çok fazla topladığınız şeyler için iyi bir seçimdir."
+  ],
+  "icon": "sophisticatedstorage:stack_upgrade_tier_2",
+  "x": 5,
+  "y": 1,
+  "deps": {
+    "all": [
+      "storage/storage_drawers"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "sophisticatedstorage:stack_upgrade_tier_2",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "sophisticatedstorage:upgrade_base",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Şişedeki Bulut",
+  "description": [
+    "Şişedeki Bulut size çift atlama olanağı sağlar. Havadayken atlama tuşuna tekrar basmanız yeterli.",
+    {
+      "type": "item",
+      "items": [
+        "artifacts:cloud_in_a_bottle",
+        "artifacts:whoopee_cushion",
+        "artifacts:plastic_drinking_hat"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "artifacts:cloud_in_a_bottle",
+  "x": 15,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:cloud_in_a_bottle",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:feather",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:leather",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "y": 0,
+  "tags": [
+    "optional"
+  ]
+}

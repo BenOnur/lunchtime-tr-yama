@@ -1,0 +1,42 @@
+{
+  "title": "Kitap: Tamir",
+  "description": [
+    "Grubunuz Bistro'yu açtığında kilidi açılır.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "minecraft:enchanted_book",
+  "x": 4,
+  "y": 16.0,
+  "deps": {
+    "all": [
+      "grand_opening/tier_2_bistro"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:crown",
+      "count": 1,
+      "mode": "consume",
+      "title": "Pay 1 Crown"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:enchanted_book",
+      "components": "{StoredEnchantments:[{id:\"minecraft:mending\",lvl:1s}]}"
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

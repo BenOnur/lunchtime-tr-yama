@@ -1,0 +1,42 @@
+{
+  "title": "Batan Cazibesi",
+  "description": [
+    "Batan Cazibesi, yüzmek yerine suda batmanızı sağlar, böylece su altında özgürce hareket edebilirsiniz.",
+    "",
+    "Ayrıca su altında tam hızda madencilik yapabilirsiniz, böylece orada inşaat yapmak ve kazmak çok daha kolaylaşır."
+  ],
+  "icon": "artifacts:charm_of_sinking",
+  "x": 12.5,
+  "y": 5,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:charm_of_sinking",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "table",
+      "table": "relic_cache"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

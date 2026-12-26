@@ -1,0 +1,18 @@
+{
+  "title": "§2Çiftlik §a& §eBayramlar§r",
+  "icon": "farmersdelight:cooking_pot",
+  "order": 6,
+  "scope": "solo",
+  "tags": [
+    "farming",
+    "cooking",
+    "food"
+  ],
+  "world_reveal": false,
+  "world_toggle": true,
+  "group": "lunch_butt",
+  "defaults": {
+    "progression": "linear"
+  },
+  "world": "embersquesting:meadow"
+}

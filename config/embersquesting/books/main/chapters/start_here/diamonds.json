@@ -1,0 +1,44 @@
+{
+  "title": "Elmaslar!",
+  "description": [
+    "Elmasları bulmak için \"Y = 0\"ın altındaki derin tabaka katmanlarına gidin. Ne kadar derine inerseniz o kadar yaygınlaşırlar, bu nedenle \"Y = -58\" civarında araştırma yapmayı deneyin.",
+    "",
+    "Orada madencilik yaparken §6Stonelings§r'a dikkat edin. Bu utangaç küçük yaratıklar etrafta koşuşturur ve sıklıkla bir eşya taşırlar."
+  ],
+  "icon": "minecraft:diamond",
+  "x": 12,
+  "y": 3,
+  "deps": {
+    "all": [
+      "start_here/acquire_hardware"
+    ]
+  },
+  "tasks": [
+    {
+      "advancement": "minecraft:story/mine_diamond",
+      "type": "advancement"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "spelunkery:rough_diamond_shard",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "spelunkery:glowstick",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:torch",
+      "type": "item",
+      "count": 24
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

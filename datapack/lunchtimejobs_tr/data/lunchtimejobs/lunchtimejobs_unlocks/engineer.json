@@ -1,0 +1,263 @@
+{
+  "profession": "lunchtimejobs:engineer",
+  "exempt_recipes": [
+    "create:crafting/logistics/stock_ticker_clear",
+    "create:crafting/logistics/stock_link_clear",
+    "create:crafting/logistics/redstone_requester_clear"
+  ],
+  "tiers": [
+    {
+      "level": 5,
+      "key": "copper_fittings",
+      "name": "Bakır Tesisat",
+      "description": "Sıvılar için borular ve hortumlar.",
+      "rewards": [
+        {
+          "type": "apply",
+          "key": "copper_casing",
+          "name": "Bakır Kaplama",
+          "description": "Bloklara bakır kaplama uygula.",
+          "items": [
+            "create:copper_casing"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "fluid_transport",
+          "name": "Hortum Makarası ve Sıvı Arayüzü",
+          "description": "Hortum makarası ve taşınabilir sıvı arayüzü üret.",
+          "items": [
+            "create:hose_pulley",
+            "create:portable_fluid_interface"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "key": "fluid_processing",
+      "name": "İlk Pirinç",
+      "description": "Musluklar, süzgeçler, pirinç ve pirinç kaplama.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "spout_drain",
+          "name": "Musluk ve Eşya Süzgeci",
+          "description": "Musluk ve eşya süzgecini üret.",
+          "items": [
+            "create:spout",
+            "create:item_drain"
+          ]
+        },
+        {
+          "type": "apply",
+          "key": "brass_casing",
+          "name": "Pirinç Kaplama",
+          "description": "Bloklara pirinç kaplama uygula.",
+          "items": [
+            "create:brass_casing"
+          ]
+        },
+        {
+          "type": "machine",
+          "key": "brass_mixing",
+          "name": "Pirinç Karıştırma",
+          "description": "Haznede pirinç karıştır.",
+          "recipes": [
+            "create:mixing/brass_ingot"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "key": "steam_power",
+      "name": "Buhar Gücü",
+      "description": "Makinelere buharla güç ver.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "steam_engine",
+          "name": "Buhar Motoru",
+          "description": "Bir buhar motoru üret.",
+          "items": [
+            "create:steam_engine"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "key": "brass_age",
+      "name": "Pirinç Lojistiği",
+      "description": "Pirinç ve pirinç lojistiği üret.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "brass_logistics",
+          "name": "Pirinç Lojistiği",
+          "description": "Pirinç huniler, tüneller, akıllı oluklar, borular ve ekran bağlantıları üret.",
+          "items": [
+            "create:brass_funnel",
+            "create:brass_tunnel",
+            "create:smart_chute",
+            "create:smart_fluid_pipe",
+            "create:content_observer",
+            "create:stockpile_switch",
+            "create:display_link"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 25,
+      "key": "brass_machinery",
+      "name": "Pirinç Makineleri",
+      "description": "Senin için çalışan makineler.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "brass_machines",
+          "name": "Pirinç Makineler",
+          "description": "Yerleştiriciler, mekanik üreticiler, sıralı vitesler, asansör makaraları ve saat mekanizması yatakları üret.",
+          "items": [
+            "create:deployer",
+            "create:mechanical_crafter",
+            "create:sequenced_gearshift",
+            "create:elevator_pulley",
+            "create:clockwork_bearing"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 30,
+      "key": "factory_logistics",
+      "name": "Fabrika Lojistiği",
+      "description": "Bir stok ağı yönet.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "stock_network",
+          "name": "Stok Ağı",
+          "description": "Stok bağlantıları, stok sayaçları ve kızıltaş istemcileri üret.",
+          "items": [
+            "create:stock_link",
+            "create:stock_ticker",
+            "create:redstone_requester"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 35,
+      "key": "precision_engineering",
+      "name": "Hassas Mühendislik",
+      "description": "Hassas makineler ve parçalar.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "precision_machines",
+          "name": "Hassas Makineler",
+          "description": "Mekanik kol, dönüş hızı kontrolcüsü ve fabrika göstergesini üret.",
+          "items": [
+            "create:mechanical_arm",
+            "create:rotation_speed_controller",
+            "create:factory_gauge"
+          ]
+        },
+        {
+          "type": "machine",
+          "key": "precision_mechanism",
+          "name": "Hassas Mekanizma",
+          "description": "Hassas mekanizmalar üret.",
+          "recipes": [
+            "create:sequenced_assembly/precision_mechanism"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 40,
+      "key": "railway_engineering",
+      "name": "Demiryolu Mühendisliği",
+      "description": "Trenler inşa et.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "train_parts",
+          "name": "Tren Parçaları",
+          "description": "Tren kontrolleri, el arabaları, yakıt tankları ve yakıt arayüzleri üret.",
+          "items": [
+            "create:controls",
+            "railways:handcar",
+            "railways:fuel_tank",
+            "railways:portable_fuel_interface"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 45,
+      "key": "industrial_synthesis",
+      "name": "Endüstriyel Sentez",
+      "description": "Büyük fabrikalar ve derin deniz ekipmanları.",
+      "rewards": [
+        {
+          "type": "machine",
+          "key": "ultimate_factory",
+          "name": "Nihai Fabrika",
+          "description": "Create Ultimate Factory tariflerini çalıştır.",
+          "recipes": [
+            "create_ultimate_factory:*"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "netherite_diving",
+          "name": "Netherite Dalış Ekipmanı",
+          "description": "Sırt tankını ve dalış ekipmanını netherite'a yükselt ve giy.",
+          "items": [
+            "create:netherite_backtank",
+            "create:netherite_diving_helmet",
+            "create:netherite_diving_boots"
+          ],
+          "permissions": [
+            "craft",
+            "produce",
+            "wear"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 50,
+      "key": "master_engineer",
+      "name": "Baş Mühendis",
+      "description": "Create ile büyüleri şişele.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "enchantment_industry",
+          "name": "Büyü Endüstrisi",
+          "description": "Büyü sökücü, yazıcı, büyü rehberi ve deneyim rotorunu üret.",
+          "items": [
+            "create_enchantment_industry:disenchanter",
+            "create_enchantment_industry:printer",
+            "create_enchantment_industry:enchanting_guide",
+            "create_enchantment_industry:experience_rotor"
+          ]
+        },
+        {
+          "type": "machine",
+          "key": "hyper_experience",
+          "name": "Hiper Deneyim",
+          "description": "Hiper deneyim karıştır.",
+          "recipes": [
+            "create_enchantment_industry:mixing/hyper_experience"
+          ]
+        }
+      ]
+    }
+  ]
+}

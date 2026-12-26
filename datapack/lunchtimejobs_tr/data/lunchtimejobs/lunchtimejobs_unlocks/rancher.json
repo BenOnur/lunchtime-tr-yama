@@ -1,0 +1,226 @@
+{
+  "profession": "lunchtimejobs:rancher",
+  "exempt_recipes": [
+    "farm_and_charm:cat_food_bag",
+    "farm_and_charm:cat_food_from_bag",
+    "farm_and_charm:dog_food_bag",
+    "farm_and_charm:dog_food_from_bag"
+  ],
+  "tiers": [
+    {
+      "level": 5,
+      "key": "poultry",
+      "name": "Kümes Hayvancısı",
+      "description": "Tavuklarına düzgün bir yuva ver.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "coop",
+          "name": "Tavuk Kümesi ve Foluk",
+          "description": "Bir tavuk kümesi ve foluk üret.",
+          "items": [
+            "farm_and_charm:chicken_coop",
+            "farm_and_charm:chicken_nest"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "key": "feeding",
+      "name": "Besleme Zamanı",
+      "description": "Sürünü düzgün besle.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "troughs",
+          "name": "Yemlikler",
+          "description": "Yemlikler üret.",
+          "items": [
+            "farm_and_charm:feeding_trough",
+            "quark:feeding_trough"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "key": "breeding_feeds",
+      "name": "Hayvan Yemleri",
+      "description": "Yem karıştır ve evcil hayvan kaplarını doldur.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "breeding_feeds",
+          "name": "Tavuk Yemi",
+          "description": "Tavuk yemi üret.",
+          "items": [
+            "farm_and_charm:chicken_feed"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "pet_bowl",
+          "name": "Evcil Hayvan Kabı",
+          "description": "Bir evcil hayvan kabı üret.",
+          "items": [
+            "farm_and_charm:pet_bowl"
+          ]
+        },
+        {
+          "type": "machine",
+          "key": "bowl_cat_food",
+          "name": "Kedi Maması",
+          "description": "Üretim kasesinde kedi maması yap.",
+          "recipes": [
+            "farm_and_charm:crafting_bowl/cat_food"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "key": "cheesemaker",
+      "name": "Peynirci",
+      "description": "Sütü peynire dönüştür.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "cheese_form",
+          "name": "Peynir Kalıbı",
+          "description": "Bir peynir kalıbı üret.",
+          "items": [
+            "meadow:cheese_form"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 25,
+      "key": "horse_tack",
+      "name": "At Koşum Takımı",
+      "description": "Atların için daha iyi ekipmanlar.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "horse_gear",
+          "name": "Eyer, Nal ve Araba Ekipmanı",
+          "description": "Geliştirilmiş eyer, nal ekipmanı ve araba ekipmanını üret.",
+          "items": [
+            "icys-better-horses:upgraded_saddle",
+            "icys-better-horses:horse_hooves_gear",
+            "icys-better-horses:horse_cart_gear"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 30,
+      "key": "working_animals",
+      "name": "Çalışan Hayvanlar",
+      "description": "Atları ve köpekleri tok ve sağlıklı tut.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "working_feeds",
+          "name": "At Yemi",
+          "description": "At samanı ve at yemi üret.",
+          "items": [
+            "farm_and_charm:horse_fodder",
+            "farmersdelight:horse_feed"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "horse_medkit",
+          "name": "At İlk Yardım Ekipmanı",
+          "description": "At ilk yardım ekipmanını üret.",
+          "items": [
+            "icys-better-horses:horse_medkit_gear"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        },
+        {
+          "type": "machine",
+          "key": "bowl_dog_food",
+          "name": "Köpek Maması",
+          "description": "Üretim kasesinde köpek maması yap.",
+          "recipes": [
+            "farm_and_charm:crafting_bowl/dog_food"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 35,
+      "key": "aged_cheeses",
+      "name": "Olgunlaştırılmış Peynirler",
+      "description": "Kaliteli peynirleri olgunlaştır.",
+      "rewards": [
+        {
+          "type": "machine",
+          "key": "keg_cheese",
+          "name": "Fıçı Peynirleri",
+          "description": "Fıçıda keten ve kızıl peynir olgunlaştır.",
+          "recipes": [
+            "brewinandchewin:fermenting/flaxen_cheese_from_milk",
+            "brewinandchewin:fermenting/scarlet_cheese_from_milk"
+          ]
+        },
+        {
+          "type": "machine",
+          "key": "exotic_cheese",
+          "name": "Egzotik Peynirler",
+          "description": "Peynir kalıbında ametist, çarpık ve manda peyniri yap.",
+          "recipes": [
+            "meadow:cheese_form/amethyst_cheese",
+            "meadow:cheese_form/warped_cheese",
+            "meadow:cheese_form/buffalo_cheese"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 40,
+      "key": "horse_master",
+      "name": "At Ustası",
+      "description": "Var olan en iyi at ekipmanı.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "horse_master_gear",
+          "name": "Dengeleyici Ekipman ve Tüp",
+          "description": "At dengeleyici ekipmanı ve tüpü üret.",
+          "items": [
+            "icys-better-horses:horse_stabilizer_gear",
+            "icys-better-horses:canister"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    }
+  ],
+  "legacy": [
+    {
+      "key": "pet_bowl",
+      "level": 5,
+      "reward": "pet_bowl",
+      "name": "Pet Bowl",
+      "description": "Earned at level 5 before it moved up: yours to keep."
+    }
+  ]
+}

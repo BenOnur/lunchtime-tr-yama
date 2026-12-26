@@ -1,0 +1,53 @@
+{
+  "title": "Ejderha Yeniden Doğdu",
+  "description": [
+    "Ender Ejderhasıyla tekrar savaşmak ister misin?",
+    "",
+    "Dört Uç Kristali yapın ve ortadaki ana kaya çıkış portalının dört düz tarafının her birine bir tane yerleştirin. Kristaller obsidiyen sütunlara ışınlar fırlatır, bu da kristalleri oraya geri getirir ve ejderhayı yeniden doğurur.",
+    "",
+    "Ejderhayı bir kereden fazla yendiğinizde dış adalarda yeni yerlere açılan daha fazla geçit kapısı açılır."
+  ],
+  "icon": "minecraft:end_crystal",
+  "x": 6,
+  "y": 2,
+  "deps": {
+    "all": [
+      "the_end/end_cities_and_shulkers"
+    ]
+  },
+  "tasks": [
+    {
+      "advancement": "minecraft:end/respawn_dragon",
+      "title": "Respawn the Ender Dragon",
+      "type": "advancement"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:netherite_scrap",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "simplyswords:runic_tablet",
+      "type": "item"
+    },
+    {
+      "item": "numismatics:cog",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "levels": 5,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "size": 1.25,
+  "shape": "star",
+  "tags": [
+    "boss",
+    "challenge",
+    "optional"
+  ]
+}

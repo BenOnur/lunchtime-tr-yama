@@ -1,0 +1,50 @@
+{
+  "title": "Balıkçı",
+  "description": [
+    "Every catch gives you Fisherman XP, and rare fish and treasure give even more.",
+    "",
+    "Starcatcher kamışlarının §6Fisherman 5§r'ye ihtiyacı vardır, bu nedenle sade bir oltayla başlayın."
+  ],
+  "icon": "minecraft:fishing_rod",
+  "x": 16,
+  "y": 12,
+  "deps": {
+    "all": [
+      "jobs/lunchtime_jobs"
+    ]
+  },
+  "tasks": [
+    {
+      "icon": "minecraft:fishing_rod",
+      "stat": "minecraft:fish_caught",
+      "min": 10,
+      "since_start": true,
+      "type": "stat",
+      "title": "Catch 10 fish"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher:worm",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 75,
+      "type": "xp"
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "jobs",
+    "fisherman"
+  ],
+  "shape": "hexagon",
+  "lines_in": "hover",
+  "size": 1.25
+}

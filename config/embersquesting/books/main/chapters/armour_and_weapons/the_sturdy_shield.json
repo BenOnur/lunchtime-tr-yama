@@ -1,0 +1,36 @@
+{
+  "title": "Sağlam Kalkan",
+  "description": [
+    "Kalkan, erken dövüşlerde hayatta kalmak için sahip olabileceğiniz en iyi şeydir. Kalaslardan ve demir külçeden bir tane yapın.",
+    "",
+    "Önden gelen okları, yakın dövüş saldırılarını ve sarmaşık patlamalarını engellemek için sağ tıklamayı basılı tutun."
+  ],
+  "icon": "minecraft:shield{Damage:0}",
+  "x": 1,
+  "y": 10,
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "minecraft:shield",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:iron_ingot",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:leather",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

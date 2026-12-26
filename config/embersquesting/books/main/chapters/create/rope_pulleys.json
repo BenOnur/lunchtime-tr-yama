@@ -1,0 +1,43 @@
+{
+  "title": "Halat Makaraları",
+  "description": [
+    "Bir §6Halat Makarası§r, hemen altındaki bir halata platformlar, matkaplar ve kafesler asar.",
+    "",
+    "Halatı dışarı çıkarmak ve yükü indirmek için makarayı bir yönde döndürün. Tavana geri çekmek için diğer tarafa çevirin."
+  ],
+  "icon": "create:rope_pulley",
+  "y": 15,
+  "deps": {
+    "all": [
+      "create/andesite_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:rope_pulley",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:rope",
+      "count": 16,
+      "type": "item"
+    },
+    {
+      "item": "create:shaft",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "x": 0,
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Şnorkel",
+  "description": [
+    "Snorkel sınırlı bir süre için su altında nefes almanızı sağlar.",
+    "",
+    "Kıyıya yakın yerlerde sığ dalış, zıpkınla balık avlama ve kil toplama için idealdir."
+  ],
+  "icon": "artifacts:snorkel",
+  "x": 20.5,
+  "y": 5,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:snorkel",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:prismarine_crystals",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:sea_pickle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

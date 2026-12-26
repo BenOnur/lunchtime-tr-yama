@@ -1,0 +1,41 @@
+{
+  "title": "Ender'in Eli",
+  "description": [
+    "Ender Hand, baktığınız bir mafyayla yer değiştirmenizi sağlar.",
+    "",
+    "Bir hedefe nişan alın ve elinizi kullanarak onunla yer değiştirin. Köşelerden çıkmak veya vadilerden geçmek için kullanışlıdır. Bu aynı zamanda Endermen'i size karşı tarafsız kılar."
+  ],
+  "icon": "relics:enders_hand",
+  "y": 5,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:enders_hand",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    },
+    {
+      "table": "relic_cache",
+      "type": "table"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

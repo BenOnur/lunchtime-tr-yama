@@ -1,0 +1,42 @@
+{
+  "title": "Andezit Tünelleri",
+  "description": [
+    "Kemerlerinizi örtmek ve eşyaların dökülmesini önlemek için §6Andezit Tünellerini§r kemerlerinizin üzerine yerleştirin.",
+    "",
+    "Bir tünelin yanlarına bağlı bantlar varsa, içinden geçen her istiften tam olarak bir parça alır ve bu yan bantlara gönderir. Yığının geri kalanı düz ilerlemeye devam ediyor."
+  ],
+  "icon": "create:andesite_tunnel",
+  "x": 17,
+  "y": 19.5,
+  "deps": {
+    "all": [
+      "create/andesite_alloy"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:andesite_tunnel",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:belt_connector",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "create:depot",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

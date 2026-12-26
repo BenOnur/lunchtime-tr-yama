@@ -1,0 +1,46 @@
+{
+  "title": "Elitra",
+  "description": [
+    "Bazı Son Şehirlerin yanında yüzen bir Son Gemi bulunur.",
+    "",
+    "Elytra, geminin içindeki bir eşya çerçevesinde asılı duruyor. Curios'un arka yuvasına takın, böylece kayabilir ve göğüs plakasını takabilirsiniz."
+  ],
+  "icon": "minecraft:elytra{Damage:0}",
+  "x": 4,
+  "y": 4,
+  "deps": {
+    "all": [
+      "the_end/end_cities_and_shulkers"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "minecraft:elytra",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:firework_rocket",
+      "type": "item",
+      "count": 32
+    },
+    {
+      "item": "numismatics:cog",
+      "type": "item",
+      "count": 1
+    },
+    {
+      "points": 300,
+      "type": "xp"
+    }
+  ],
+  "shape": "shield",
+  "tags": [
+    "elytra",
+    "end",
+    "progression"
+  ]
+}

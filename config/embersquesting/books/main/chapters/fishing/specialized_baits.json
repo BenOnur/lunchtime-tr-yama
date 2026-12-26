@@ -1,0 +1,52 @@
+{
+  "title": "Özel Yemler",
+  "description": [
+    "Bazı balıklar seçicidir ve yalnızca en sevdikleri yemi verirseniz ısırırlar. İşte deneyebileceğiniz birkaçı:",
+    "",
+    "• §6Meteorolojik Yem:§r Bu, hava durumunu ve günün saati sınırlarını göz ardı eder, böylece fırtına balıkları güneş parladığında bile ısırabilir.",
+    "• §6Lush Bait:§r This helps in Lush Caves.",
+    "• §6Kiraz Yemi:§r Bu Kiraz Bahçelerinde yardımcı olur.",
+    "• §6Efsanevi Yem:§r Bu, efsanevi balıklara yardımcı olur.",
+    "",
+    "İşler: Yemyeşil Yem, Kiraz Yemi ve Meteorolojik Yem için Balıkçı 15'e ihtiyaç vardır. Bu sizin işiniz değilse, bir arkadaşınız veya bir mağaza size bir tane satabilir."
+  ],
+  "icon": "starcatcher:lush_bait",
+  "x": 3,
+  "y": 3,
+  "deps": {
+    "all": [
+      "fishing/worms_and_seeking_bait"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:lush_bait",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:cherry_bait",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:meteorological_bait",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:blaze_powder",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "starcatcher:worm",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

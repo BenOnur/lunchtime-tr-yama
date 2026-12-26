@@ -1,0 +1,40 @@
+{
+  "title": "Aha! İlk Keşif",
+  "description": [
+    "§6Spyglass§r'ınızı alın ve yakınınızdaki herhangi bir yaratığa veya yabani bitkiye bakın. Bir koyun, inek, arı veya kır çiçeği mükemmeldir.",
+    "",
+    "Tarama bitene ve girişin kilidi açılana kadar ona bakmaya devam edin. Daha sonra ne düştüğünü ve nerede yaşadığını görmek için Saha Rehberinizi açın."
+  ],
+  "icon": "minecraft:filled_map",
+  "x": 3,
+  "y": 7,
+  "deps": {
+    "all": [
+      "start_here/through_the_looking_glass"
+    ]
+  },
+  "tasks": [
+    {
+      "advancement": "fieldguide:first_discovery",
+      "type": "advancement"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "exposure:color_film",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:paper",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25
+}

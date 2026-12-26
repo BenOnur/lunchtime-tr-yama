@@ -1,0 +1,56 @@
+{
+  "title": "Denizaltılar ve Derin Olanlar",
+  "description": [
+    "Abisal Harabeler eski bir Denizaltıyı barındırabilir. Bakır Külçelerle sabitleyin. Yeni bir tane inşa etmek için Enigmatic Engine'i bakır bloklarla çevreleyin ve ön tarafa altı adet Derinlik Camı yerleştirin. Pilotluk yaparken size hava verir.",
+    "",
+    "Midyeler İnci düşürebilir. Onlarla ticaret yapmak için Derinlerdekilerin yakınındaki Abisal Altar'a bir İnci yerleştirin."
+  ],
+  "icon": "alexscaves:submarine",
+  "x": 2,
+  "y": 6,
+  "deps": {
+    "all": [
+      "alex_cave/the_abyssal_chasm"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "alexscaves:pearl",
+      "type": "item"
+    },
+    {
+      "advancement": "alexscaves:alexscaves/trade_with_deep_one",
+      "type": "advancement",
+      "title": "Trade with a Deep One at an Abyssal Altar",
+      "icon": "alexscaves:abyssal_altar"
+    },
+    {
+      "advancement": "alexscaves:alexscaves/ride_submarine",
+      "type": "advancement",
+      "title": "Pilot a Submarine",
+      "icon": "alexscaves:submarine"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:deep_sea_sushi_roll",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "alexscaves:bioluminescent_torch",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:prismarine_crystals",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "circle"
+}

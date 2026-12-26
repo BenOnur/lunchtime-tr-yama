@@ -1,0 +1,53 @@
+{
+  "title": "Kahve ve Çay Sürahileri",
+  "description": [
+    "Daha güçlü bir pick-me-up'a mı ihtiyacınız var?",
+    "",
+    "• §6Kahve:§r Yabani Kahve Bitkileri vahşi doğada yetişir. Kahve çekirdeklerini su ısıtıcınızda cam şişeyle demleyin.",
+    "• §6Sütlü Kahve:§r Süt Kovasıyla Kahve Demleyin.",
+    "• §6Jug:§r Üç farklı çaya kadar tutar. Tüm etkilerini bir kerede almak için ondan iç.",
+    "",
+    "İpucu: Isısını yükseltmek için su ısıtıcısına Blaze Powder ekleyin."
+  ],
+  "icon": "herbalbrews:coffee",
+  "x": 11,
+  "y": 10,
+  "deps": {
+    "all": [
+      "farming_and_feasts/herbal_brews"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "herbalbrews:coffee",
+      "type": "item"
+    },
+    {
+      "item": "herbalbrews:milk_coffee",
+      "type": "item"
+    },
+    {
+      "item": "herbalbrews:jug",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "herbalbrews:coffee_beans",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:blaze_powder",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "obtainable": true,
+  "shape": "hexagon"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Andezit Muhafaza",
+  "description": [
+    "§6Andesite Alloy§r içeren soyulmuş herhangi bir kütüğü veya soyulmuş ahşap bloğu Andezit Muhafazaya dönüştürmek için sağ tıklayın.",
+    "",
+    "Mekanik Presler, Mekanik Karıştırıcılar ve Mekanik Matkaplar gibi ilk makinelerinizi oluşturmak için Andezit Muhafazaya ihtiyacınız olacak."
+  ],
+  "icon": "create:andesite_casing",
+  "x": 5,
+  "y": 16.5,
+  "deps": {
+    "all": [
+      "create/getting_started_with_create"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:andesite_casing",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:andesite_alloy",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:stripped_oak_log",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "size": 2.0,
+  "shape": "rsquare"
+}

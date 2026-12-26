@@ -1,0 +1,35 @@
+{
+  "title": "§6Hatıra: Dostça Ruh§r",
+  "description": [
+    "Bunu Overworld'deki Kaleyi bulduğunuz için alırsınız.",
+    "Gözleri takip ettiniz ve yerin derinliklerinde Kaleyi buldunuz. İşte boşluğa doğru ilerlerken seni neşelendirecek bir Allay arkadaşı.",
+    "",
+    "§dKeepsake Ödülü§r: Tek seferlik bölüm koleksiyonu."
+  ],
+  "icon": "plushie_buddies:plushie_allay",
+  "x": 20,
+  "y": 3,
+  "deps": {
+    "all": [
+      "overworld/the_stronghold"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Claim Keepsake"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_allay",
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Elitra",
+  "description": [
+    "§5Elytra§r'ı yüzen Son Gemilerin içinde bulabilirsiniz. Dünyanın her yerinde özgürce süzülmenizi sağlar.",
+    "",
+    "Bunu Curios'unuzun arka yuvasına takın, böylece göğüs zırhınızı çıkarmadan uçabilirsiniz. Bu pakette Hayaletler kapalıdır, bu yüzden bir örs üzerinde onarmak için Marketten (Market) Hayalet Membranları satın alın."
+  ],
+  "icon": "minecraft:elytra{Damage:0}",
+  "x": 5,
+  "y": 4,
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "minecraft:elytra",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:firework_rocket",
+      "type": "item",
+      "count": 32
+    },
+    {
+      "item": "minecraft:phantom_membrane",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

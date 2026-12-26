@@ -1,0 +1,35 @@
+{
+  "title": "§6Hatıra: Çöl Yolcusu§r",
+  "description": [
+    "Bunu Seyahat ve Taşımacılıkta bir Savaş Gemisi inşa ettiğinizde alırsınız.",
+    "Devasa bir uçan savaş gemisi inşa ettiniz ve gökyüzünü ele geçirdiniz. İşte ufukta seyrederken size pilot koltuğunda eşlik edecek sağlam bir Camel peluş oyuncak.",
+    "",
+    "§dKeepsake Ödülü§r: Tek seferlik bölüm koleksiyonu."
+  ],
+  "icon": "plushie_buddies:plushie_camel",
+  "x": 16,
+  "y": 3,
+  "deps": {
+    "all": [
+      "transportation/the_warship"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Claim Keepsake"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_camel",
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}

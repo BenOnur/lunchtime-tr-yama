@@ -1,0 +1,43 @@
+{
+  "title": "Portal Arabaları",
+  "description": [
+    "Portal Arabaları, dönen Portal Şaftlarından oluşan bir hat boyunca ilerler.",
+    "",
+    "Portal Şaftı döndükçe taşıyıcı da onun boyunca ileri geri kayar. Bunu vinçler, kayar kapılar ve hareketli taş ocağı kolları yapmak için kullanabilirsiniz."
+  ],
+  "icon": "create:gantry_carriage",
+  "x": 2.5,
+  "y": 19.5,
+  "deps": {
+    "all": [
+      "create/andesite_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:gantry_carriage",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:gantry_shaft",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "create:andesite_casing",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

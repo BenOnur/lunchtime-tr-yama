@@ -1,0 +1,39 @@
+{
+  "title": "Neterit Demirciliği",
+  "description": [
+    "BetterNether donanımının kilidi 10 ve 20'de açılır. §6Blacksmith 25§r'da aletleri ve zırhı netherite yükseltebilirsiniz ve Runic Forge 35'te sizi bekliyor.",
+    "",
+    "Netherite külçeleri Madencilerin kilidini açar, bu nedenle bir Madenciyle takım kurun veya kendiniz birinci seviyeyi yükseltin."
+  ],
+  "icon": "minecraft:netherite_pickaxe",
+  "x": 20,
+  "y": 6,
+  "deps": {
+    "all": [
+      "blacksmith_weapon_forms"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:netherite_pickaxe"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:cog"
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "diamond",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "blacksmith"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Suda Yürüteç",
+  "description": [
+    "Aqua Walkers suyun üstünde yürümenizi sağlar."
+  ],
+  "icon": "relics:aqua_walker",
+  "x": 3,
+  "y": 3,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:aqua_walker",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:prismarine_crystals",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:sea_pickle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

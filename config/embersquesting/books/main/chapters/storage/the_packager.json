@@ -1,0 +1,39 @@
+{
+  "title": "Paketleyici",
+  "description": [
+    "§6Packager§r, Create lojistik ağınız için öğeleri kutular ve kutudan çıkarır.",
+    "",
+    "Çalışması gereken envantere ekleyin ve ağınıza katılmak için üzerine bir Hisse Senedi Bağlantısı koyun. Bir sipariş geldiğinde Paketleyici, sevk edilebilmeleri için malları kutular. İçine bir paket koyarsanız her şey sığdığı sürece o envantere açılır."
+  ],
+  "icon": "create:packager",
+  "x": 1,
+  "y": 1,
+  "deps": {
+    "all": [
+      "storage/stock_links"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:packager",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:cardboard",
+      "count": 16,
+      "type": "item"
+    },
+    {
+      "item": "create:brass_sheet",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

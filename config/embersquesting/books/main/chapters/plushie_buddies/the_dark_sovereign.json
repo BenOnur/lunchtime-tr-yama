@@ -1,0 +1,54 @@
+{
+  "title": "Karanlık Egemen",
+  "description": [
+    "Gizli Buddy: Karanlık Tarafın Efendisi",
+    "Kadim Enkaz, Solmuş İskelet Kafatası, Ağlayan Obsidiyen ve Kızıltaş Blokları. Ağır makine solunumu ayrı satılır.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_dark_father",
+  "x": 14,
+  "y": 18.5,
+  "deps": {
+    "all": [
+      "plushie_buddies/the_collector_s_reserve_master"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:ancient_debris",
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:wither_skeleton_skull",
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:crying_obsidian",
+      "count": 8,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:redstone_block",
+      "count": 2,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_dark_father",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare",
+  "optional": true
+}

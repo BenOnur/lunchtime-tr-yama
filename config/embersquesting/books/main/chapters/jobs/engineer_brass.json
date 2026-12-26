@@ -1,0 +1,45 @@
+{
+  "title": "Pirinç Çağı",
+  "description": [
+    "§6Engineer 10§r büyük bir tanesidir. Pirinç kaplama ve pirinci bir leğende karıştırmak için ihtiyacınız var. Pirinç huniler, tüneller ve akıllı kanallar 20'de onu takip ediyor.",
+    "",
+    "Andezitten sonraki Yaratma bölümünün çoğu bu seviyeden geçer."
+  ],
+  "icon": "create:brass_casing",
+  "x": 22,
+  "y": 2,
+  "deps": {
+    "all": [
+      "engineer_steam"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "create:brass_casing",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "create:brass_ingot",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 200
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 3
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "engineer"
+  ]
+}

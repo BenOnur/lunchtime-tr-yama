@@ -1,0 +1,41 @@
+{
+  "title": "Crystalite Elytra",
+  "description": [
+    "Crystalite Elytra bir göğüs plakası değil, yükseltilmiş bir Elytra'dır.",
+    "",
+    "Bunu yapmak için, bir Elytra'ya Aurora Kristal Parçaları, Büyülü Zarlar ve bir İnfüzyon Kaidesi üzerinde bir Amber Cevheri aşılayın."
+  ],
+  "icon": "betterend:elytra_crystalite{Damage:0}",
+  "x": 11,
+  "y": 24,
+  "deps": {
+    "all": [
+      "armour_and_weapons/crystalite_armor"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "betterend:elytra_crystalite",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "betterend:crystal_shards",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:firework_rocket",
+      "type": "item",
+      "count": 32
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare"
+}

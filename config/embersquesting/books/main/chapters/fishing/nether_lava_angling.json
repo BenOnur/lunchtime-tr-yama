@@ -1,0 +1,48 @@
+{
+  "title": "Nether Lava Angling",
+  "description": [
+    "Çubuğunuza bir Ametist Kancası takın ve lavda balık tutmak için Nether'a gidin.",
+    "",
+    "Embergills ve Magma Fish'in ikisi de Nether lavını ısırır."
+  ],
+  "icon": "starcatcher:embergill",
+  "x": 13,
+  "y": 3,
+  "deps": {
+    "all": [
+      "fishing/amethyst_hook_and_lava_fishing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:embergill",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:magma_fish",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher_delight:magma_fish_balls",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:magma_cream",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:fire_charge",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare"
+}

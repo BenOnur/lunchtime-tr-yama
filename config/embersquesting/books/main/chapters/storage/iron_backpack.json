@@ -1,0 +1,38 @@
+{
+  "title": "Demir Sırt Çantası",
+  "description": [
+    "Temel sırt çantanızı §6Iron Backpack§r'a yükseltmek size 54 envanter yuvası ve 2 yükseltme yuvası sağlar.",
+    "",
+    "Bu, uzaya ilk büyük atlayışınızdır ve size ilk yükseltmeleriniz için yer sağlar."
+  ],
+  "icon": "sophisticatedbackpacks:iron_backpack",
+  "x": 11,
+  "y": 1,
+  "deps": {
+    "all": [
+      "storage/your_first_backpack"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "sophisticatedbackpacks:iron_backpack",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "sophisticatedbackpacks:pickup_upgrade",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

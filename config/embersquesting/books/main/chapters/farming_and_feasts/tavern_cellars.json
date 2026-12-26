@@ -1,0 +1,65 @@
+{
+  "title": "Taverna Mahzenleri",
+  "description": [
+    "Kendi içeceklerinizi hazırlamak ister misiniz? İşte nasıl:",
+    "",
+    "• §6Üzüm:§r Kafeste asma yetiştirin. Meşe ağaçlarının altında yabani asmalar yetişiyor ve kafesin altındaki blok üzüm türünü belirliyor.",
+    "• §6Presleme:§r Üzümleri Presleme Küvetinde presleyin, ardından bir Fıçıyı meyve suyuyla doldurun ve malzemelerinizi ekleyin.",
+    "• §6Bira Üretimi:§r Ne kadar uzun süre demlenirse, Vintage'a kadar demleme seviyesi o kadar yüksek olur.",
+    "• §6Dökme:§r Bir kaba dökmek için Musluğu kullanın.",
+    "",
+    "İşler: Presleme Küvetinin Barmen 10'a ihtiyacı var; Namlu ve Tap'ın Barmen 20'ye ihtiyacı var."
+  ],
+  "icon": "kaleidoscope_tavern:barrel",
+  "x": 13,
+  "y": 4,
+  "deps": {
+    "all": [
+      "farming_and_feasts/the_wok"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "kaleidoscope_tavern:trellis",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_tavern:pressing_tub",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_tavern:barrel",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_tavern:tap",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_tavern:wine",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "kaleidoscope_tavern:empty_bottle",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "vinery:red_grape_seeds",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "brewinandchewin:beer",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

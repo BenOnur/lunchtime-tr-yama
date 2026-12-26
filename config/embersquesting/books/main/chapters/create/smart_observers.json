@@ -1,0 +1,44 @@
+{
+  "title": "Akıllı Gözlemciler",
+  "description": [
+    "The §6Smart Observer§r notices items or fluids inside containers, and items moving along belts, chutes and pipes.",
+    "",
+    "Bir öğeyi filtre yuvasına yerleştirin, böylece yalnızca o öğeye tepki verir. Ayrıca bir öğe huniye girdiğinde veya huniden çıktığında bir darbe gönderir.",
+    "",
+    "§7İşler: Mühendise ihtiyaç var 20.§r"
+  ],
+  "icon": "create:content_observer",
+  "x": 7.5,
+  "y": 7.5,
+  "deps": {
+    "all": [
+      "create/brass_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:content_observer",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:stockpile_switch",
+      "type": "item"
+    },
+    {
+      "item": "create:electron_tube",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

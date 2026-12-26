@@ -1,0 +1,72 @@
+{
+  "title": "Taşınabilir Depolama Arayüzü",
+  "description": [
+    {
+      "type": "label",
+      "text": "§a§lContraption Cargo & Mobile Transfers",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#27AE60"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "§6Taşınabilir Depolama Arayüzü§r, öğeleri hareketli mekanizmalar ile yerinde kalan depolama arasında taşır.",
+    "",
+    "Birini hareket halindeki çiftliğinize veya treninize dışarı bakacak şekilde yerleştirin ve ikincisini aralarında 1 veya 2 blok boşluk olacak şekilde deponuzun duvarına yerleştirin.",
+    "",
+    "Ne zaman mekanizma geçse, ikisi birbirine bağlanır. Duvardaki, mekanizmadaki tüm envanterler gibi hareket eder, böylece üzerindeki huniler veya oluklar hasadı sandıklarınıza çekebilir.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "create:portable_storage_interface",
+        "create:item_vault",
+        "create:chute",
+        "create:belt_connector"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "create:portable_storage_interface",
+  "x": 12.5,
+  "y": 3.5,
+  "deps": {
+    "all": [
+      "create/andesite_machinery"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:portable_storage_interface",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:andesite_casing",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "create:chute",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Mutfak Hazırlığı: Bıçak ve Tahta",
+  "description": [
+    {
+      "align": "center",
+      "color": "#FF9800",
+      "text": "§6§lFirst Steps in the Kitchen",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    "§6Kesme Tahtası§r ve bıçak, çoğu Farmer's Delight yemek hazırlığının başladığı yerdir.",
+    "",
+    "Tahtanızı aşağıya yerleştirin, üzerine bir malzeme koymak için sağ tıklayın ve ardından bıçağınızla dilimleyin.",
+    "",
+    "Bunu et kıymak, balık dilimlemek ve sebzeleri yemeklik malzemelere doğramak için kullanacaksınız. Birkaç başka şey için de kullanışlıdır:",
+    "• §6Logs:§r Bunun yerine tahtadaki bir kütüğün üzerinde bir balta kullanın; böylece soyulmuş bir kütük ve kağıda dönüştürebileceğiniz Ağaç Kabuğu elde edersiniz.",
+    "• §6Straw:§r Çim veya buğdayı bıçakla kırmak bazen size Straw verir. Dört Hasır Kanvas yapar.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "farmersdelight:flint_knife",
+        "farmersdelight:cutting_board",
+        "farmersdelight:straw",
+        "farmersdelight:canvas"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "farmersdelight:flint_knife{Damage:0}",
+  "x": 7,
+  "y": 9,
+  "deps": {
+    "all": [
+      "start_here/sowing_the_first_seeds"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "farmersdelight:flint_knife",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:cutting_board",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:cutting_board",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:canvas",
+      "type": "item",
+      "count": 6
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ],
+  "shape": "rsquare"
+}

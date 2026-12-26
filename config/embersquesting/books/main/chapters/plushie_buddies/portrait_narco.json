@@ -1,0 +1,61 @@
+{
+  "title": "Portrait: Narco",
+  "description": [
+    {
+      "align": "center",
+      "color": "#16A085",
+      "text": "§3§lStaff Team: Narco§r",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "type": "divider"
+    },
+    "Narco is part of the Lunchtime staff team. Thank you so much for everything you do to keep things running and help everyone out!",
+    "",
+    "§61 Cog§r karşılığında küçük bir 1×1 çerçeve veya büyük bir 4×4 tuval satın alın. Dilediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "gentleseasons:painting_narco_small",
+  "x": 11,
+  "y": -2,
+  "deps": {
+    "all": [
+      "plushie_buddies/welcome_to_plushie_buddies"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "numismatics:cog",
+      "count": 1,
+      "mode": "consume",
+      "type": "item",
+      "title": "Pay 1 Cog"
+    }
+  ],
+  "rewards": [
+    {
+      "options": [
+        {
+          "item": "gentleseasons:painting_narco_small",
+          "type": "item"
+        },
+        {
+          "item": "gentleseasons:painting_narco_large",
+          "type": "item"
+        }
+      ],
+      "type": "choice"
+    }
+  ],
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "optional": true
+}

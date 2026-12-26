@@ -1,0 +1,39 @@
+{
+  "title": "Donanım Edinme",
+  "description": [
+    "İlk demir külçenizi eritmek, sağlam aletler, zırhlar ve kalkanlar gibi birçok yeni şeyin önünü açar.",
+    "",
+    "§7§lKüçük bir ipucu:§r§7 Damar madenciliği bu paketteki bir iş yeteneğidir. §6Miner 15§r§7'de cevher çıkarırken gizlice damarı çıkarın ve §6Miner 40§r§7'de damarlar büyür. §6Carpenter 20§r§7'de doğal bir ağacı keserken gizlice gizlice girip tüm ağacı kesin.§r"
+  ],
+  "icon": "minecraft:iron_ingot",
+  "x": 10,
+  "y": 3,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "advancement": "minecraft:story/smelt_iron",
+      "type": "advancement"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:coal",
+      "type": "item",
+      "count": 12
+    },
+    {
+      "item": "minecraft:smooth_stone",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

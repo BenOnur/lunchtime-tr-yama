@@ -1,0 +1,71 @@
+{
+  "title": "Yıldız Yakalayıcı Çubuğu",
+  "description": [
+    {
+      "type": "label",
+      "text": "§b§lStarcatcher: Celestial Angling Mechanics",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#2980B9"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "Starcatcher changes fishing completely, with custom rods, tackle boxes, bobbers and a reeling minigame. Here's what's new:",
+    "",
+    "• §6Tackle Box:§r Kamışınızı burada farklı kancalar, bobber'lar ve yemlerle özelleştirin.",
+    "• §6Yeni yerler:§r Gökyüzündeki açık hava, lavlar ve End gibi sudan daha fazla yerde balık tutabilirsiniz.",
+    "• §6Zamanlama:§r Bazı balıklar yalnızca geceleri veya belirli hava koşullarında ısırır.",
+    "",
+    "İşler: Starcatcher kamışlarının Fisherman 5'e ihtiyacı var.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "starcatcher:starcatcher_rod",
+        "starcatcher:starcatcher_guide",
+        "starcatcher:tackle_box"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "starcatcher:starcatcher_rod{Damage:0}",
+  "x": 7,
+  "y": 5,
+  "deps": {
+    "all": [
+      "fishing/starcatcher_s_guide"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "starcatcher:starcatcher_rod",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher:steady_bobber",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:worm",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "size": 1.25,
+  "shape": "rsquare"
+}

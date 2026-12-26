@@ -1,0 +1,36 @@
+{
+  "title": "Balığa Gittim",
+  "description": [
+    "Burada balık tutmak için Starcatcher kullanılıyor, bu nedenle bir şey ısırdığında biraz sersemletici bir mini oyun oynayacaksınız. Başlamak için ihtiyacınız olan tek şey sade bir oltadır.",
+    "",
+    "İşler: Starcatcher'ın kendi oltalarının Balıkçı 5'e ihtiyacı var. Balıkçılık bölümü oradan devam ediyor."
+  ],
+  "icon": "minecraft:fishing_rod",
+  "x": 10,
+  "y": 5,
+  "deps": {
+    "all": [
+      "start_here/acquire_hardware"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:fishing_rod",
+      "match_components": "none",
+      "components": "{Damage:0}"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher:starcatcher_guide",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:worm",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "shape": "rsquare"
+}

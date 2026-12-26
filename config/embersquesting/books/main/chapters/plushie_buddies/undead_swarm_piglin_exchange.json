@@ -1,0 +1,56 @@
+{
+  "title": "Ölümsüz Swarm Piglin Takası",
+  "description": [
+    "Koleksiyoncu Yedeği: Nether Atıkları",
+    "Zombileşmiş Piglinler, altın kılıçlarıyla Cehennem Çorakları'nda dolaşıyor. Bu sakin Nether dostunu rafınıza eklemek için Altın Külçeleri, Altın Kılıç ve Çürük Eti takas edin.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_zombified_piglin",
+  "x": 18,
+  "y": 9.5,
+  "deps": {
+    "all": [
+      "plushie_buddies/seeker_of_the_rare",
+      "plushie_buddies/the_grand_plushie_collector"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:gold_ingot",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "minecraft:golden_sword",
+      "components": "{Damage:0}",
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:rotten_flesh",
+      "count": 32,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_zombified_piglin",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "routes": {
+    "plushie_buddies/seeker_of_the_rare": {
+      "style": "hidden"
+    }
+  }
+}

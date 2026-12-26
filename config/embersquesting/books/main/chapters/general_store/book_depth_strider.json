@@ -1,0 +1,42 @@
+{
+  "title": "Kitap: Derinlik Yolgezeri III",
+  "description": [
+    "Grubunuz Bistro'yu açtığında kilidi açılır.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "minecraft:enchanted_book",
+  "x": 10,
+  "y": 18.0,
+  "deps": {
+    "all": [
+      "grand_opening/tier_2_bistro"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:cog",
+      "count": 4,
+      "mode": "consume",
+      "title": "Pay 4 Cogs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:enchanted_book",
+      "components": "{StoredEnchantments:[{id:\"minecraft:depth_strider\",lvl:3s}]}"
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

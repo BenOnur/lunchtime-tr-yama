@@ -1,0 +1,44 @@
+{
+  "title": "Toksik Tehlikeli Madde Elbisesi",
+  "description": [
+    "Zehirli Mağaralar sizi çok çabuk hasta edecek. İçeri girmeden önce tam Tehlikeli Madde Elbisesini giyin.",
+    {
+      "items": [
+        "alexscaves:hazmat_mask",
+        "alexscaves:hazmat_chestplate",
+        "alexscaves:hazmat_leggings",
+        "alexscaves:hazmat_boots"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "alexscaves:hazmat_chestplate{Damage:0}",
+  "x": 9,
+  "y": 26,
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "alexscaves:hazmat_chestplate",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:polymer_plate",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "alexscaves:toxic_paste",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Mekanik Pulluklar",
+  "description": [
+    "Mekanik Pulluklar hareket ettikçe toprağı tarım arazisine dönüştürür. Ayrıca içinden geçebileceğiniz blokları da kırarlar.",
+    "",
+    "Uzun sıra sıra toprakları işlemek için bunları hareketli tarım makinelerine koyun. Ayrıca çarptıkları her şeyi onlara zarar vermeden deviriyorlar.",
+    "",
+    "İşler: Mekanik Pulluklar Çiftçi 35'e ihtiyaç duyar. İşi olan biri bunu sizin için yapabilir."
+  ],
+  "icon": "create:mechanical_plough",
+  "x": 3.5,
+  "y": 12.5,
+  "deps": {
+    "all": [
+      "create/andesite_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:mechanical_plough",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:andesite_casing",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:rail",
+      "count": 16,
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Rough Waters",
+  "description": [
+    "Mücadele kutuları 10'da, yemler ise 15'te açılır. §6Fisherman 20§r'da yakınlarda ne yakalayabileceğinizi gösteren bir §6Fish Radar§r ve bir Balık Tuzağı oluşturabilirsiniz."
+  ],
+  "icon": "starcatcher:fish_radar",
+  "x": 20,
+  "y": 12,
+  "deps": {
+    "all": [
+      "jobs/fisherman_starcatcher"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:fish_radar",
+      "type": "craft"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:sprocket",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "jobs",
+    "fisherman"
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,112 @@
+{
+  "title": "Depolama, Basitleştirilmiş",
+  "description": [
+    {
+      "align": "center",
+      "color": "#4A90E2",
+      "text": "§b§lTom's Simple Storage — Centralized Warehouse",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "world_preview": true,
+      "slice": "off",
+      "pitch": 35.0,
+      "ortho": true,
+      "height": 169,
+      "yaw": -125.0,
+      "structure": "eqpack:structures/terminal_vault.nbt",
+      "type": "scene"
+    },
+    "Havuçlarınızı bulmak için on farklı sandığı kontrol etmekten bıktınız mı? Tom'un Basit Deposu, sandıklarınızı birbirine bağlamanıza olanak tanır, böylece hepsini tek bir yerde arayabilirsiniz. İhtiyacınız olan şey:",
+    "",
+    "• §6Envanter Konektörü:§r Ağınızı başlatmak için bunu herhangi bir sandığa veya varile dokunacak şekilde yerleştirin.",
+    "• §6Depolama Terminali:§r Bunu duvarınıza konektöre dokunacak şekilde (veya ona kabloyla) yerleştirin. Tüm öğelerinizi tek bir pencerede görmenizi ve aramanızı sağlar.",
+    "• §6Envanter Döşemeleri ve Kablolar:§r Odanızın her tarafında borular görünmeden ayrı sandıkları birbirine bağlamak için zeminin altındaki döşemeleri çalıştırın.",
+    "",
+    "§7§lKüçük bir ipucu:§r§7 Envanter Bağlayıcısını doğrudan Öğe Kasası Oluştur üzerine yerleştirmek tüm kasayı terminalinize bağlar.§r",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "toms_storage:ts.inventory_connector",
+        "toms_storage:ts.storage_terminal",
+        "toms_storage:ts.trim",
+        "create:item_vault"
+      ],
+      "size": 24,
+      "type": "item"
+    },
+    {
+      "recipe": "toms_storage:inventory_connector",
+      "type": "recipe"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "align": "center",
+      "color": "#D35400",
+      "text": "§6§lVerified Crafting Blueprint",
+      "scale": 1.05,
+      "type": "label"
+    },
+    {
+      "recipe": "toms_storage:inventory_connector",
+      "type": "recipe"
+    },
+    {
+      "style": "reveal",
+      "type": "divider"
+    },
+    {
+      "align": "center",
+      "color": "#2ECC71",
+      "text": "§a§l✔ Mastered: Framed Cables & Clean Interiors",
+      "scale": 1.05,
+      "type": "label"
+    },
+    "§7§lKüçük bir ipucu:§r§7 Depolama kablolarınızın normal zemin ve duvar tahtaları gibi görünmesini sağlamak için Çerçeveli Envanter Kabloları ve Boya Kiti kullanın.§r"
+  ],
+  "icon": "toms_storage:ts.storage_terminal",
+  "x": 7,
+  "y": 5,
+  "tasks": [
+    {
+      "item": "toms_storage:ts.inventory_connector",
+      "type": "item"
+    },
+    {
+      "item": "toms_storage:ts.storage_terminal",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "toms_storage:ts.trim",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:chest",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "toms_storage:ts.inventory_cable",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "hexagon"
+}

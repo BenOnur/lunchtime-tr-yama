@@ -1,0 +1,46 @@
+{
+  "title": "Kuyumcu Siparişi",
+  "description": [
+    "Shiny things for a jeweller's window.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "minecraft:amethyst_shard",
+  "x": 12,
+  "y": 7,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "count": 16,
+      "mode": "consume",
+      "type": "item",
+      "item": "minecraft:amethyst_shard"
+    },
+    {
+      "count": 16,
+      "mode": "consume",
+      "type": "item",
+      "tag": "forge:gems/quartz"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:cog",
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

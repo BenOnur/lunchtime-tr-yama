@@ -1,0 +1,168 @@
+{
+  "title": "Netherite Canavarlığı",
+  "description": [
+    {
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "idle",
+      "entity": "cataclysm:netherite_monstrosity",
+      "height": 125,
+      "scale": 22.0,
+      "type": "entity"
+    },
+    "Netherite Canavarı, Ruh Demircisinde yaşıyor. Canavarın Gözü seni oraya götürür.",
+    "",
+    "Drink a Fire Resistance potion before you go in, and run in for a few hits after it slams the ground.",
+    {
+      "items": [
+        "cataclysm:monstrous_horn",
+        "cataclysm:infernal_forge",
+        "cataclysm:lava_power_cell"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "cataclysm:monstrous_helm{Damage:0}",
+  "x": 3,
+  "y": 3,
+  "deps": {
+    "all": [
+      "bosses/expeditions_and_bosses"
+    ]
+  },
+  "tasks": [
+    {
+      "icon": "cataclysm:monstrous_helm{Damage:0}",
+      "entity": "cataclysm:netherite_monstrosity",
+      "type": "kill",
+      "title": "Kill the Netherite Monstrosity"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:netherite_scrap",
+      "type": "item"
+    },
+    {
+      "item": "cataclysm:monstrous_horn",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:gold_block",
+      "type": "item"
+    },
+    {
+      "item": "numismatics:cog",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "levels": 4,
+      "type": "xp"
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "type": "item",
+          "item": "relics:magic_mirror"
+        },
+        {
+          "type": "item",
+          "item": "relics:ice_skates"
+        },
+        {
+          "type": "item",
+          "item": "relics:roller_skates"
+        },
+        {
+          "type": "item",
+          "item": "relics:amphibian_boot"
+        },
+        {
+          "type": "item",
+          "item": "relics:aqua_walker"
+        },
+        {
+          "type": "item",
+          "item": "relics:magma_walker"
+        },
+        {
+          "type": "item",
+          "item": "relics:holy_locket"
+        },
+        {
+          "type": "item",
+          "item": "relics:bastion_ring"
+        },
+        {
+          "type": "item",
+          "item": "relics:enders_hand"
+        },
+        {
+          "type": "item",
+          "item": "relics:midnight_robe"
+        },
+        {
+          "type": "item",
+          "item": "relics:space_dissector"
+        },
+        {
+          "type": "item",
+          "item": "relics:shadow_glaive"
+        },
+        {
+          "type": "item",
+          "item": "relics:blazing_flask"
+        },
+        {
+          "type": "item",
+          "item": "relics:elytra_booster"
+        },
+        {
+          "type": "item",
+          "item": "relics:spore_sack"
+        },
+        {
+          "type": "item",
+          "item": "relics:hunter_belt"
+        },
+        {
+          "type": "item",
+          "item": "relics:drowned_belt"
+        },
+        {
+          "type": "item",
+          "item": "relics:arrow_quiver"
+        },
+        {
+          "type": "item",
+          "item": "relics:wool_mitten"
+        },
+        {
+          "type": "item",
+          "item": "relics:ice_breaker"
+        },
+        {
+          "type": "item",
+          "item": "relics:chorus_inhibitor"
+        },
+        {
+          "type": "item",
+          "item": "relics:spatial_sign"
+        },
+        {
+          "type": "item",
+          "item": "relics:leather_belt"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "boss",
+    "challenge"
+  ],
+  "shape": "star"
+}

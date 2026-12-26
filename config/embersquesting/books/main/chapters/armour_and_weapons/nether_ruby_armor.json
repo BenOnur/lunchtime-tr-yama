@@ -1,0 +1,44 @@
+{
+  "title": "Nether Yakut Zırhı",
+  "description": [
+    "Bunu, Nether'deki Nether Yakut Cevherinden çıkardığınız Nether Yakutlarından yaparsınız. Yakut dişli elmastan daha sağlamdır.",
+    "",
+    "Fireruby Yükseltme Demircilik Şablonu ve Sculk Katalizörü ile Demircilik Masasında onu §6Fireruby§r teçhizatına yükseltebilirsiniz. Şablonu Nether ganimet sandıklarında bulacaksınız. Fireruby daha da güçlü.",
+    "",
+    "İşler: Nether Ruby Chestplate'in Blacksmith 20'ye ihtiyacı var."
+  ],
+  "icon": "betternether:nether_ruby_chestplate{Damage:0}",
+  "x": 1,
+  "y": 24,
+  "deps": {
+    "all": [
+      "armour_and_weapons/cincinnasite_mail"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "betternether:nether_ruby_chestplate",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "betternether:nether_ruby",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "betternether:cincinnasite_ingot",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

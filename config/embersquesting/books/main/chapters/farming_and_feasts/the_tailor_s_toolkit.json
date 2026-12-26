@@ -1,0 +1,47 @@
+{
+  "id": "farming_and_feasts/the_tailor_s_toolkit",
+  "chapter": "farming_and_feasts",
+  "title": "Terzinin Araç Takımı",
+  "description": [
+    "Çıplak ellerinizle gardırop dikemezsiniz. İhtiyacınız olan şey:",
+    "",
+    "• §6Dokuma Makası:§r İki demir külçe ve bir demir külçesinden bunları yapın. Yün yelek ve atlet gibi bazı giysilerin tarifte makasa ihtiyacı vardır. Stilleri değiştirmek istiyorsanız, bunları bitmiş kıyafetleri tekrar kumaşa dönüştürmek için de kullanabilirsiniz.",
+    "• §6İğne:§r Üç demir külçesinden bir tane yapın, ardından ip ekleyerek bir İğne ve İplik elde edin. Artık dikişe başlamaya hazırsınız!"
+  ],
+  "icon": "weaversparadise:weavers_shears",
+  "x": 1.0,
+  "y": 12.0,
+  "shape": "circle",
+  "size": 1.0,
+  "deps": {
+    "all": [
+      "farming_and_feasts/spinning_a_yarn"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "weaversparadise:weavers_shears"
+    },
+    {
+      "type": "item",
+      "item": "weaversparadise:needle_with_thread"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "weaversparadise:button",
+      "count": 6
+    },
+    {
+      "type": "item",
+      "item": "minecraft:iron_nugget",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ]
+}

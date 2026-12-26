@@ -1,0 +1,32 @@
+{
+  "title": "Wither Saldırı Omuz Silahı",
+  "description": [
+    "Bu omuz topu, Haberci'nin geride bıraktığı şeylerden yapıldı. Ateşlemek için sağ tıklayın."
+  ],
+  "icon": "cataclysm:wither_assault_shoulder_weapon",
+  "x": 3,
+  "y": 16,
+  "tasks": [
+    {
+      "item": "cataclysm:wither_assault_shoulder_weapon",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:wither_skeleton_skull",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "minecraft:blaze_rod",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "rsquare"
+}

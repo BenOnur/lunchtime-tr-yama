@@ -1,0 +1,70 @@
+{
+  "title": "Kullandıkça Üret",
+  "description": [
+    {
+      "type": "label",
+      "text": "§e§lThe Crafting Terminal",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#F5A623"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "§6Crafting Terminal§r, yerleşik 3x3 üretim ızgarasına sahip arama pencerenizdir. Basit bir Depolama Terminalinden büyük bir adımdır.",
+    "",
+    "• Malzemeleri sandıklarınızdan, varillerinizden ve tonozlarınızdan doğrudan üretim ızgarasına çeker.",
+    "• Click the `+` button in JEI or EMI to move a recipe's ingredients into the grid right away, as long as you have the items somewhere in your storage.",
+    "• Eski Depolama Terminalinizin olduğu yere koyabilirsiniz.",
+    "",
+    "İşler: Crafting Terminal'in Builder 20'ye ihtiyacı var. Bu sizin işiniz değilse, bir arkadaşınız veya bir mağaza size bir tane satabilir.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "toms_storage:ts.crafting_terminal",
+        "minecraft:crafting_table",
+        "toms_storage:ts.storage_terminal"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "toms_storage:ts.crafting_terminal",
+  "x": 7,
+  "y": 7,
+  "deps": {
+    "all": [
+      "storage/storage_simplified"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "toms_storage:ts.crafting_terminal",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:crafting_table",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:crafting_table",
+      "count": 2
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Alevli Brülör",
+  "description": [
+    "Blaze Brülörler, Create'in Mekanik Mikserleri, Buhar Motorları ve diğer otomatik tarifler için ihtiyacınız olan güçlü, sabit ısıyı size sağlar.",
+    "",
+    "Boş bir Blaze Burner yapın, ardından Nether Kalesi'ndeki canlı bir Blaze'e veya Blaze Spawner'a sağ tıklayarak Blaze'i içeride hapsedin."
+  ],
+  "icon": "create:blaze_burner",
+  "x": 6,
+  "y": 5,
+  "deps": {
+    "all": [
+      "the_nether/nether_fortresses"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:blaze_burner",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:blaze_cake",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:netherrack",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

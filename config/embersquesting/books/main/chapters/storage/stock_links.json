@@ -1,0 +1,36 @@
+{
+  "title": "Hisse Senedi Bağlantıları",
+  "description": [
+    "Paketleyicinin envanterini Create lojistik ağınıza eklemek için Paketleyiciye bir §6Stock Link§r ekleyin. Aynı ağa katılmak için yenisini yerleştirmeden önce mevcut bağlantıya sağ tıklayın.",
+    "",
+    "Bağlandıktan sonra Hisse Senedi Takipçileri ve diğer ağ blokları içerideki öğeleri bulabilir ve sipariş edebilir.",
+    "",
+    "İşler: Stock Link'in Mühendis 30'a ihtiyacı var."
+  ],
+  "icon": "create:stock_link",
+  "x": 1,
+  "y": 3,
+  "tasks": [
+    {
+      "item": "create:stock_link",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:display_link",
+      "type": "item"
+    },
+    {
+      "item": "create:brass_casing",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "hexagon",
+  "optional": true
+}

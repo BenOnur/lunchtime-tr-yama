@@ -1,0 +1,44 @@
+{
+  "title": "At Ustası",
+  "description": [
+    "Seviye atladıkça Icy's Better Horses teçhizatının kilidi açılır: 25'te Yükseltilmiş Eyer, ardından 30'da at yemi ve ilk yardım seti.",
+    "",
+    "§6Rancher 40§r'da bir §6Glidewing Harness§r yapabilirsiniz. Yükseltilmiş Eyer takan bir atın üzerine koyun ve büyük düşüşleri yavaşlatacaktır."
+  ],
+  "icon": "icys-better-horses:horse_stabilizer_gear",
+  "x": 4,
+  "y": 4,
+  "deps": {
+    "all": [
+      "rancher_cheesemaker"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "icys-better-horses:horse_stabilizer_gear"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:cog"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:golden_carrot",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "diamond",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "rancher"
+  ]
+}

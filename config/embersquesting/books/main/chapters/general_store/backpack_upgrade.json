@@ -1,0 +1,78 @@
+{
+  "title": "Sırt Çantası Yükseltmesi",
+  "description": [
+    "Grubunuz Lokantayı açtığında kilidi açılır.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "sophisticatedbackpacks:magnet_upgrade",
+  "x": 8,
+  "y": 9.0,
+  "deps": {
+    "all": [
+      "grand_opening/tier_1_diner"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:cog",
+      "count": 2,
+      "mode": "consume",
+      "title": "Pay 2 Cogs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "type": "item",
+          "item": "sophisticatedbackpacks:magnet_upgrade"
+        },
+        {
+          "type": "item",
+          "item": "sophisticatedbackpacks:pickup_upgrade"
+        },
+        {
+          "type": "item",
+          "item": "sophisticatedbackpacks:feeding_upgrade"
+        },
+        {
+          "type": "item",
+          "item": "sophisticatedbackpacks:crafting_upgrade"
+        },
+        {
+          "type": "item",
+          "item": "sophisticatedbackpacks:auto_smelting_upgrade"
+        },
+        {
+          "type": "item",
+          "item": "sophisticatedbackpacks:compacting_upgrade"
+        },
+        {
+          "type": "item",
+          "item": "sophisticatedbackpacks:restock_upgrade"
+        },
+        {
+          "type": "item",
+          "item": "sophisticatedbackpacks:deposit_upgrade"
+        },
+        {
+          "type": "item",
+          "item": "sophisticatedbackpacks:tool_swapper_upgrade"
+        }
+      ]
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

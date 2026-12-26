@@ -1,0 +1,42 @@
+{
+  "title": "Fermantasyon",
+  "description": [
+    "§6Barmen 5§r, Brewin' ve Chewin'den §6Keg§r'ın kilidini açar. Doldurun, biraz zaman verin; birayı, bal likörünü ve daha fazlasını fermente edecektir."
+  ],
+  "icon": "brewinandchewin:keg",
+  "x": 8,
+  "y": 10,
+  "deps": {
+    "all": [
+      "bartender"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "brewinandchewin:keg"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:wheat",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "bartender"
+  ]
+}

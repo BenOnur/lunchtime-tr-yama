@@ -1,0 +1,32 @@
+{
+  "title": "Yol taşları",
+  "description": [
+    "Yol taşları üslerinizi, ileri karakollarınızı ve arkadaşlarınızın kasabalarını birbirine bağlar. Bulduğunuz herhangi bir şeyi ağınıza eklemek için sağ tıklayın (köylerde genellikle bir tane bulunur) ve ardından bunu işaretleyin.",
+    "",
+    "İşler: geri dönüş ve ciltleme parşömenleri için Explorer 20 gerekir ve yol taşlarını işlemek için Explorer 25 gerekir. Bu işi yapan biri sizin için de bir tane yapabilir."
+  ],
+  "x": 3,
+  "y": 4,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Found or placed a waystone"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "waystones:return_scroll",
+      "type": "item",
+      "count": 3
+    },
+    {
+      "item": "waystones:bound_scroll",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "hexagon"
+}

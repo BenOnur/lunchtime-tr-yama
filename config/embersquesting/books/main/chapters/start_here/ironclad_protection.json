@@ -1,0 +1,63 @@
+{
+  "title": "Demir Kaplamalı Koruma",
+  "description": [
+    "Sadece deri giyiyorsanız veya hiçbir şey giymiyorsanız, geceleri mağaralar ve devriyeler tehlikelidir.",
+    "",
+    "Tam bir demir zırh seti hazırlayın, böylece her beş dakikada bir yatağınıza koşmadan sürpriz Creeper patlamalarından ve İskelet oklarından sağ çıkabilirsiniz."
+  ],
+  "icon": "minecraft:iron_helmet{Damage:0}",
+  "x": 10,
+  "y": 1,
+  "deps": {
+    "all": [
+      "start_here/acquire_hardware"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "minecraft:iron_helmet",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "minecraft:iron_chestplate",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "minecraft:iron_leggings",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "minecraft:iron_boots",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:grindstone",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:leather",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:iron_nugget",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

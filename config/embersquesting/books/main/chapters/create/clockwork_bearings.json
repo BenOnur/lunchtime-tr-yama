@@ -1,0 +1,44 @@
+{
+  "title": "Otomatik Rulmanlar",
+  "description": [
+    "§6Clockwork Bearing§r, oyun içi günün saatini gösterecek şekilde önündeki yapıyı döndürür.",
+    "",
+    "Dakika ibresini de ister misin? Akrebin önüne, akrebe yapıştırmadan ikinci bir yapı yerleştirin, yelkovan gibi dönecektir. Gerçekten işe yarayan şehir saat kuleleri inşa etmek harika.",
+    "",
+    "§7İşler: Mühendise ihtiyaç var 25.§r"
+  ],
+  "icon": "create:clockwork_bearing",
+  "x": 6,
+  "y": 5.5,
+  "deps": {
+    "all": [
+      "create/brass_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:clockwork_bearing",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:brass_casing",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:clock",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

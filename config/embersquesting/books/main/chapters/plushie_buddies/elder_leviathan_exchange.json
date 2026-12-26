@@ -1,0 +1,49 @@
+{
+  "title": "Yaşlı Leviathan Değişimi",
+  "description": [
+    "Collector's Reserve: Ocean Depths",
+    "Yaşlı Muhafızlar deniz altındaki Okyanus Anıtlarını korur. Bu tek gözlü antik peluş oyuncak için bir Islak Sünger, Prismarine Parçaları ve Dark Prismarine verin.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_elder_guardian",
+  "x": 16,
+  "y": 11.2,
+  "deps": {
+    "all": [
+      "plushie_buddies/seeker_of_the_rare",
+      "plushie_buddies/the_grand_plushie_collector"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:wet_sponge",
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:prismarine_shard",
+      "mode": "consume",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "minecraft:dark_prismarine",
+      "count": 8,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_elder_guardian",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

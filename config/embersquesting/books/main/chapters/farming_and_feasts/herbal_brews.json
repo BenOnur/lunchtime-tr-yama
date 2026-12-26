@@ -1,0 +1,51 @@
+{
+  "title": "Bitkisel Biralar",
+  "description": [
+    "Uygun bir fincan çay içmenin zamanı geldi!",
+    "",
+    "• §6Çay Çiçekleri:§r Çiçekleri bulmak için makasla kırın, ardından Yeşil Çay Yaprakları bırakan Çay Bitkileri yetiştirmek için onları ekin.",
+    "• §6Kurutma:§r Craft 9 yapraklarını Yeşil Çay Yaprağı Bloğuna koyun ve güneşte bırakın. Kuruduktan sonra Kurutulmuş Yeşil Çay için kırın.",
+    "• §6Demleme:§r Çaydanlığı ocağa (veya başka bir ısı kaynağına) koyun, su ekleyin, ardından Kurutulmuş Yeşil Çayı bir cam şişeyle demleyin."
+  ],
+  "icon": "herbalbrews:tea_kettle",
+  "x": 10,
+  "y": 8,
+  "deps": {
+    "all": [
+      "farming_and_feasts/farming_and_feasts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "herbalbrews:stove",
+      "type": "item"
+    },
+    {
+      "item": "herbalbrews:tea_kettle",
+      "type": "item"
+    },
+    {
+      "item": "herbalbrews:green_tea",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "herbalbrews:tea_blossom",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:glass_bottle",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 75
+    }
+  ],
+  "shape": "hexagon",
+  "optional": true,
+  "obtainable": true
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Demirci Çubuğu Yükseltmeleri",
+  "description": [
+    "Çubuğunuzun biraz farklı görünmesini ister misiniz? Çubuk dış görünüm şablonları bazı yerlerde nadir görülen yakalamalardır.",
+    "",
+    "The Humble skin template can turn up while you fish in rivers. Put it in a smithing table with any Starcatcher rod and a stick to make the Humble Rod."
+  ],
+  "icon": "starcatcher:humble_rod{Damage:0}",
+  "x": 11,
+  "y": 5,
+  "deps": {
+    "all": [
+      "fishing/hooks"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "starcatcher:humble_rod",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:diamond"
+    },
+    {
+      "type": "item",
+      "item": "starcatcher:worm",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare",
+  "obtainable": true
+}

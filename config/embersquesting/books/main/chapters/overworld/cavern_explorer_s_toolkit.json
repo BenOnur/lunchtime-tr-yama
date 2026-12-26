@@ -1,0 +1,47 @@
+{
+  "title": "Mağara Kaşifinin Araç Seti",
+  "description": [
+    "Büyük yer altı mağaraları normal meşale ışıklarını hızla yutar. Doğru mağaracılık aletleri büyük bir fark yaratır:",
+    "",
+    "• §eGlowsticks:§r Bunları bir meşale gibi zemine, duvarlara veya tavanlara yerleştirin veya atın.",
+    "• §bParaşüt:§r Bunu envanterinizde bulundurun, kötü bir düşüş yaparsanız kendiliğinden açılır. Ayrıca havadayken sağ tıklayabilirsiniz. İndikten sonra gizlice girin ve bir sonraki atlamanızdan önce onu tekrar paketlemek için sağ tıklamayı 3 saniye basılı tutun."
+  ],
+  "icon": "spelunkery:glowstick",
+  "x": 1,
+  "y": 3,
+  "deps": {
+    "all": [
+      "overworld/into_the_depths"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "spelunkery:glowstick",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "spelunkery:parachute",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "spelunkery:glowstick",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:leather",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

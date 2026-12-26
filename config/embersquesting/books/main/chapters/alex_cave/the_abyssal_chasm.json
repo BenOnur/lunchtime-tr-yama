@@ -1,0 +1,54 @@
+{
+  "title": "Abisal Uçurum",
+  "description": [
+    "Abyssal Chasm, okyanus biyomlarının altındaki derin, karanlık bir hendektir. Gossamer Solucanları, su altında parıldayan Biyolüminesans Meşaleler ve sizi yüzeye hızlı bir şekilde taşıyan Şamandıralar yapan Biyolüminesans'ı düşürür.",
+    "",
+    "Su soluma veya dalış ekipmanı yolculuğu çok daha kolaylaştırır."
+  ],
+  "icon": "alexscaves:diving_helmet{Damage:0}",
+  "x": 4,
+  "y": 6,
+  "deps": {
+    "all": [
+      "alex_cave/cave_biome_maps"
+    ]
+  },
+  "tasks": [
+    {
+      "advancement": "alexscaves:alexscaves/discover_abyssal_chasm",
+      "type": "advancement",
+      "title": "Discover the Abyssal Chasm",
+      "icon": "alexscaves:abyssmarine_bricks"
+    },
+    {
+      "item": "alexscaves:bioluminescent_torch",
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:floater",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:bioluminescent_torch",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:prismarine_crystals",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "alexscaves:pearl",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Portre: MemeSausage",
+  "description": [
+    {
+      "align": "center",
+      "color": "#2980B9",
+      "text": "§b§lSupporter: MemeSausage§r",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "type": "divider"
+    },
+    "Öğle Yemeği'ni desteklediğiniz için çok teşekkür ederiz MemeSausage!",
+    "",
+    "§61 Cog§r karşılığında küçük bir 1×1 çerçeve veya büyük bir 4×4 tuval satın alın. Dilediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "gentleseasons:painting_memesausage_small",
+  "x": 21,
+  "y": -6,
+  "deps": {
+    "all": [
+      "plushie_buddies/welcome_to_plushie_buddies"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "numismatics:cog",
+      "count": 1,
+      "mode": "consume",
+      "type": "item",
+      "title": "Pay 1 Cog"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "item": "gentleseasons:painting_memesausage_small",
+          "type": "item"
+        },
+        {
+          "item": "gentleseasons:painting_memesausage_large",
+          "type": "item"
+        }
+      ]
+    }
+  ],
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "optional": true
+}

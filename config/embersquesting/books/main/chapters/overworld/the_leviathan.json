@@ -1,0 +1,67 @@
+{
+  "title": "Batık Şehir",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "cataclysm:the_leviathan",
+      "height": 125,
+      "scale": 15.0,
+      "yaw": 210.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "idle"
+    },
+    "Uçurumun Gözü okyanus tabanındaki Batık Şehir'e götürür. Leviathan'ın sunağı onun kalbindedir.",
+    "",
+    "Su solunumu ve gece görüşünü getirin. Orası karanlık.",
+    {
+      "type": "item",
+      "items": [
+        "cataclysm:tidal_claws",
+        "cataclysm:abyssal_egg"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "cataclysm:abyss_eye",
+  "x": 6,
+  "y": 7,
+  "deps": {
+    "all": [
+      "overworld/charting_the_overworld"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "cataclysm:abyss_eye"
+    },
+    {
+      "type": "location",
+      "structure": "cataclysm:sunken_city",
+      "title": "Find The Sunken City",
+      "icon": "cataclysm:abyss_eye"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:sea_lantern",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "optional": true,
+  "shape": "octagon",
+  "tags": [
+    "optional"
+  ]
+}

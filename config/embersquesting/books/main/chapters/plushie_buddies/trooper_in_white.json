@@ -1,0 +1,57 @@
+{
+  "title": "Beyazlı Asker",
+  "description": [
+    "Gizli Buddy: Amaç Dahil Değil",
+    "Bir Demir Miğfer, Beyaz Beton, Arbalet ve biraz Kızıltaş. Her atışı kaçıracağı garanti.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_storm_soldier",
+  "x": 6,
+  "y": 18.5,
+  "deps": {
+    "all": [
+      "plushie_buddies/the_collector_s_reserve_master"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:white_concrete",
+      "count": 32,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "minecraft:iron_helmet",
+      "components": "{Damage:0}",
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "minecraft:crossbow",
+      "components": "{Damage:0}",
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:redstone",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_storm_soldier",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

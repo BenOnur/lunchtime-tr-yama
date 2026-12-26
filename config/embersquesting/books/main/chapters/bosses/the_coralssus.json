@@ -1,0 +1,60 @@
+{
+  "title": "Mercanlar",
+  "description": [
+    {
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "pose": "idle",
+      "entity": "cataclysm:coralssus",
+      "height": 120,
+      "type": "entity",
+      "scale": 28.0,
+      "spin": true
+    },
+    "Coralssus, Batık Şehir'i koruyan bir mercan golemidir. Uçurumun Gözü sizi oraya götürür. Size yumruk atıyor ve atlıyor, bu yüzden mesafenizi koruyun.",
+    {
+      "items": [
+        "cataclysm:coral_chunk",
+        "cataclysm:coral_spear"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "cataclysm:coral_chunk",
+  "x": 7,
+  "y": 7,
+  "deps": {
+    "all": [
+      "bosses/expeditions_and_bosses"
+    ]
+  },
+  "tasks": [
+    {
+      "entity": "cataclysm:coralssus",
+      "type": "kill",
+      "icon": "cataclysm:coral_chunk"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:prismarine_shard",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:sea_pickle",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "levels": 2
+    }
+  ],
+  "shape": "star",
+  "tags": [
+    "boss",
+    "challenge"
+  ]
+}

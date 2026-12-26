@@ -1,0 +1,45 @@
+{
+  "id": "farming_and_feasts/wear_your_creativity",
+  "chapter": "farming_and_feasts",
+  "title": "Yaratıcılığınızı Giyin",
+  "description": [
+    "İğnenizi ve kumaşınızı iyi bir şekilde kullanma zamanı!",
+    "",
+    "Pelerinleri, yelekleri, üstleri ve etekleri birbirine dikin. Bir Pamuklu Pelerin için beş Pamuklu Kumaş ve bir İplikli İğne gerekir. Weaver's Paradise'ın kıyafetleri doğrudan §bCurios§r yuvalarınıza girer, böylece istediğiniz gibi giyinebilir ve zırh korumanızı koruyabilirsiniz."
+  ],
+  "icon": "weaversparadise:cotton_cape",
+  "x": 1.0,
+  "y": 14.0,
+  "shape": "rsquare",
+  "size": 1.1,
+  "deps": {
+    "all": [
+      "farming_and_feasts/from_thread_to_fabric",
+      "farming_and_feasts/the_tailor_s_toolkit"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "weaversparadise:cotton_cape",
+      "title": "Tailor a Cotton Cape (or any garment)"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:bevel",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "weaversparadise:cotton_cloth",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true
+}

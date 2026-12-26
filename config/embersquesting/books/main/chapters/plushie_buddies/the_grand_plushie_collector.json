@@ -1,0 +1,40 @@
+{
+  "title": "§6§lBüyük Peluş Koleksiyoncusu§r",
+  "description": [
+    "Koleksiyoncu Rezervini açmak ister misiniz? Nadir Buluntu takaslarını ve şu dönüm noktalarını tamamlayın: Ufuk Bekliyor, Kale, Pirinç Muhafaza, Merkez Parça Ziyafetleri, Netherite Sırt Çantası ve Nether.",
+    "",
+    "İşte bu noktaya kadar gelebilmeniz için bir Muhafız peluşu. Bu, duvarlarınızı sonik olarak patlatmayacak!"
+  ],
+  "icon": "plushie_buddies:plushie_warden",
+  "x": 13,
+  "y": 7,
+  "deps": {
+    "all": [
+      "start_here/the_horizon_awaits",
+      "overworld/the_stronghold",
+      "create/brass_casing",
+      "farming_and_feasts/centerpiece_feasts",
+      "storage/netherite_backpack",
+      "the_nether/the_nether",
+      "plushie_buddies/seeker_of_the_rare"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Master of Lunchtime"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_warden",
+      "type": "item"
+    },
+    {
+      "levels": 5,
+      "type": "xp"
+    }
+  ],
+  "size": 2.0,
+  "shape": "octagon"
+}

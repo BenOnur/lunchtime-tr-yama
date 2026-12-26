@@ -1,0 +1,49 @@
+{
+  "title": "Kasap Ticareti",
+  "description": [
+    "Kasaplık, hayvan çiftçiliğini gerçek bir ticarete dönüştürüyor.",
+    "",
+    "Bir hayvanı satırla öldürün, bütün leşini düşürür. Dikkatli olun, leş taşımak sizi yavaşlatır! Kesime başlamak için karkası bir Kancaya asın."
+  ],
+  "icon": "butchery:iron_cleaver{Damage:0}",
+  "x": 7,
+  "y": 4,
+  "deps": {
+    "all": [
+      "farming_and_feasts/knives_and_cutting_boards"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "butchery:iron_cleaver",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "item": "butchery:hook",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "butchery:salt",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "butchery:animal_fat",
+      "count": 4
+    },
+    {
+      "item": "farmersdelight:iron_knife",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ],
+  "shape": "rsquare"
+}

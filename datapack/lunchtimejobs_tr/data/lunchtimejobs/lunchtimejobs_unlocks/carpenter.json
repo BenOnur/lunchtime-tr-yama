@@ -1,0 +1,56 @@
+{
+  "profession": "lunchtimejobs:carpenter",
+  "tiers": [
+    {
+      "level": 5,
+      "key": "chipped_table",
+      "name": "Seviye 5",
+      "description": "Burada henüz ödül yok (dekorasyon ve depolama 2026-11-20'de serbest bırakıldı).",
+      "rewards": []
+    },
+    {
+      "level": 10,
+      "key": "drawers",
+      "name": "Seviye 10",
+      "description": "Burada henüz ödül yok (dekorasyon ve depolama 2026-11-20'de serbest bırakıldı).",
+      "rewards": []
+    },
+    {
+      "level": 15,
+      "key": "storage_upgrades",
+      "name": "Seviye 15",
+      "description": "Burada henüz ödül yok (dekorasyon ve depolama 2026-11-20'de serbest bırakıldı).",
+      "rewards": []
+    },
+    {
+      "level": 20,
+      "key": "tree_felling",
+      "name": "Devir!",
+      "description": "Tek seferde tüm ağacı devir.",
+      "rewards": [
+        {
+          "type": "ability",
+          "key": "tree_felling",
+          "name": "Ağaç Devirme",
+          "description": "Doğal bir ağacı keserken eğilerek (Shift) tümünü tek seferde devir.",
+          "ability": "tree_felling",
+          "icon": "minecraft:oak_log"
+        }
+      ]
+    },
+    {
+      "level": 25,
+      "key": "drawer_network",
+      "name": "Seviye 25",
+      "description": "Burada henüz ödül yok (dekorasyon ve depolama 2026-11-20'de serbest bırakıldı).",
+      "rewards": []
+    },
+    {
+      "level": 30,
+      "key": "master_joiner",
+      "name": "Seviye 30",
+      "description": "Burada henüz ödül yok (dekorasyon ve depolama 2026-11-20'de serbest bırakıldı).",
+      "rewards": []
+    }
+  ]
+}

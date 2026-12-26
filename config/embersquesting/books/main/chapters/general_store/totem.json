@@ -1,0 +1,41 @@
+{
+  "title": "Ölümsüzün Totemi",
+  "description": [
+    "Grubunuz Grand Restaurant'ı açtığında kilidi açılır.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "minecraft:totem_of_undying",
+  "x": 14,
+  "y": 21.5,
+  "deps": {
+    "all": [
+      "grand_opening/tier_3_grand_restaurant"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:crown",
+      "count": 1,
+      "mode": "consume",
+      "title": "Pay 1 Crown"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:totem_of_undying"
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

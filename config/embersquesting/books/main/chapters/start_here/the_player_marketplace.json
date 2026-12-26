@@ -1,0 +1,44 @@
+{
+  "title": "Oyuncu Pazarı",
+  "description": [
+    {
+      "align": "center",
+      "color": "#D35400",
+      "text": "§6§lCreate: Numismatics — Player Commerce §e✦",
+      "scale": 1.15,
+      "type": "label"
+    },
+    "Bir Satıcı, siz çevrimdışıyken bile madeni para karşılığında ürün satın alır veya satar. Birini yedek mahsul, yemek veya makine parçalarıyla doldurun ve insanların geçtiği bir yere koyun.",
+    "",
+    "İşler ticareti değerli kılar. Sunucudaki en iyi Şef veya Madenci sizseniz, ürünleriniz başkalarının henüz üretemeyeceği ürünlerdir."
+  ],
+  "icon": "numismatics:vendor",
+  "x": 8,
+  "y": 8,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_the_market"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Open for Business"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:vendor",
+      "type": "item"
+    },
+    {
+      "item": "numismatics:white_card",
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

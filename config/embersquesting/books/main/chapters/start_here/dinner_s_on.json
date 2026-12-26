@@ -1,0 +1,48 @@
+{
+  "title": "Akşam Yemeği Başlıyor!",
+  "description": [
+    "§6Cooking Pot§r'unuzu kamp ateşi, ocak veya ateş gibi bir ısı kaynağının tam üstüne yerleştirin.",
+    "",
+    "Sıcak çorbalar ve güveçler hazırlamak için malzemelerinizi atın ve kap yuvasına §6Ahşap Kaseler§r'i (veya hangi yemekle servis ediliyorsa) koyun.",
+    "",
+    "Çok sayıda tencere yemeği de size bir tutku verir:",
+    "• §6Konfor:§r Ne kadar aç olursanız olun, doğal olarak sağlığınıza kavuşursunuz.",
+    "• §6Beslenme:§r Yemek sayacınızın azalması durur."
+  ],
+  "icon": "farmersdelight:cooking_pot",
+  "x": 4,
+  "y": 2,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "advancement": "farmersdelight:main/place_cooking_pot",
+      "type": "advancement"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:beef_stew",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:onion",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:bowl",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

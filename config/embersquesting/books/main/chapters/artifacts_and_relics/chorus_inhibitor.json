@@ -1,0 +1,42 @@
+{
+  "title": "Koro Engelleyici",
+  "description": [
+    "Koro meyvesi genellikle sizi rastgele bir yere gönderir. Chorus Inhibitor bunu düzeltir.",
+    "",
+    "Onu takarken, koro meyvesi yemek, ulaşabildiğiniz sürece sizi baktığınız bloğa ışınlar."
+  ],
+  "icon": "relics:chorus_inhibitor",
+  "x": 7,
+  "y": 4,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:chorus_inhibitor",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    },
+    {
+      "table": "relic_cache",
+      "type": "table"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

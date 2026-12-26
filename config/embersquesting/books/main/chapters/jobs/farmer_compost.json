@@ -1,0 +1,44 @@
+{
+  "title": "Kompost Yığını",
+  "description": [
+    "§6Farmer 5§r'da §6Organik Kompost§r'ı karıştırabilirsiniz. Onu yere koyun ve yavaş yavaş Zengin Toprak'a dönüşecektir.",
+    "",
+    "Çiftçi 10'da, Zengin Toprak'ı tarım arazisine dönüştürebilirsiniz ve mahsuller burada daha hızlı büyür."
+  ],
+  "icon": "farmersdelight:organic_compost",
+  "x": 8,
+  "y": 2,
+  "deps": {
+    "all": [
+      "farmer"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "farmersdelight:organic_compost"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "farmersdelight:straw",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "farmer"
+  ]
+}

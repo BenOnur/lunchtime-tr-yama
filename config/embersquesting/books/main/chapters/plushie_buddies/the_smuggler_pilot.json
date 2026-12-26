@@ -1,0 +1,54 @@
+{
+  "title": "Kaçakçı Pilotu",
+  "description": [
+    "Gizli Dostum: Alçak Pilot",
+    "Bir deri yelek, bir Pusula, bir Spyglass ve biraz altın. Kesinlikle ilk o vurdu.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_dan_rolo",
+  "x": 8,
+  "y": 18.5,
+  "deps": {
+    "all": [
+      "plushie_buddies/the_collector_s_reserve_master"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "minecraft:leather_chestplate",
+      "components": "{Damage:0}",
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:compass",
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:spyglass",
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "count": 8,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_dan_rolo",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

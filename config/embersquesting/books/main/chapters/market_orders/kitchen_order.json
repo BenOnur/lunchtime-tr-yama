@@ -1,0 +1,40 @@
+{
+  "title": "Mutfak Siparişi",
+  "description": [
+    "Pazardaki kalabalığa sıcak çorba. Bir Pişirme Tenceresi bunu kolaylaştırır.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "farmersdelight:vegetable_soup",
+  "x": 4,
+  "y": 1,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "farmersdelight:vegetable_soup",
+      "count": 8,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:cog",
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

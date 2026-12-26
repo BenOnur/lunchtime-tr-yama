@@ -1,0 +1,46 @@
+{
+  "title": "Vahşi Av ve Özel Kesimler",
+  "description": [
+    "Delightful and Farmer's Delight add a few extra cuts of meat.",
+    "",
+    "Keçiler Çiğ Keçiyi düşürür. Koyun etini Koyun Eti Pirzolasına dönüştürmek için kesme tahtası üzerinde bir bıçak da kullanabilirsiniz."
+  ],
+  "icon": "delightful:venison_chops",
+  "x": 3,
+  "deps": {
+    "all": [
+      "farming_and_feasts/mince_and_kitchen_prep"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "delightful:raw_goat",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:mutton_chops",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:steak_and_potatoes",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "farmersdelight:smoked_ham",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:leather",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

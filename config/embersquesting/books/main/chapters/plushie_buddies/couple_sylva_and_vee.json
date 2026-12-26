@@ -1,0 +1,53 @@
+{
+  "title": "Portre: Sylvia ve Vee",
+  "description": [
+    {
+      "align": "center",
+      "color": "#E91E63",
+      "text": "§d§lCouple Portrait: Sylvia & Vee§r",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "type": "divider"
+    },
+    "Sylvia ve Vee için küçük bir hediye! Portrelerinden birini satın aldığınızda bunun kilidini açarsınız.",
+    "",
+    "Bu tabloyu §61 Cog§r karşılığında satın alın. Dilediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "gentleseasons:painting_sylvia_vee_large",
+  "x": 9,
+  "y": -16,
+  "deps": {
+    "any": [
+      "plushie_buddies/portrait_sylva",
+      "plushie_buddies/portrait_vee"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "numismatics:cog",
+      "count": 1,
+      "mode": "consume",
+      "type": "item",
+      "title": "Pay 1 Cog"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "gentleseasons:painting_sylvia_vee_large",
+      "type": "item"
+    }
+  ],
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "optional": true
+}

@@ -1,0 +1,35 @@
+{
+  "title": "§6Hatıra: Nazik Grazer§r",
+  "description": [
+    "Bunu Çiftlik ve Ziyafetlerde Merkezi Ziyafetlere hizmet ettiğiniz için alırsınız.",
+    "Tarlalara baktınız, hasadı getirdiniz ve bir hizmetçiye yetecek kadar yiyecek pişirdiniz. İşte usta şefin mutfağı için yumuşak bir İnek peluşu.",
+    "",
+    "§dKeepsake Ödülü§r: Tek seferlik bölüm koleksiyonu."
+  ],
+  "icon": "plushie_buddies:plushie_cow",
+  "x": 8,
+  "y": 3,
+  "deps": {
+    "all": [
+      "farming_and_feasts/centerpiece_feasts"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Claim Keepsake"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_cow",
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}

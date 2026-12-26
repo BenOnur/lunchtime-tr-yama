@@ -1,0 +1,42 @@
+{
+  "title": "Amethyst Hook and Lava Fishing",
+  "description": [
+    "Normal olta takımı lavta balık avlayamaz ama bir §dAmetist Hook§r bunu yapabilir!",
+    "",
+    "Bir Demir Kanca, ametist parçaları ve bir elmastan bir tane yapın. Daha sonra ateşte yaşayan balıkları yakalamak için doğrudan lavın içine atın.",
+    "",
+    "İşler: Ametist Kancasının Balıkçı 40'a ihtiyacı var."
+  ],
+  "icon": "starcatcher:amethyst_hook",
+  "x": 11,
+  "y": 3,
+  "deps": {
+    "all": [
+      "fishing/hooks"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:amethyst_hook",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:amethyst_shard",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:magma_cream",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Depodan Zanaat",
+  "description": [
+    "Tom'un Basit Depolama terminalleri ve kabloları herkes içindir. Builder ekstraları ekler: filtreler, seviye yayıcı ve §6Builder 20§r'deki §6Crafting Terminal§r.",
+    "",
+    "The §6Storage§r chapter shows you how to connect it all together."
+  ],
+  "icon": "toms_storage:ts.crafting_terminal",
+  "x": 20,
+  "y": 10,
+  "deps": {
+    "all": [
+      "builder_reach"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "toms_storage:ts.crafting_terminal"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:cog"
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "diamond",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "builder"
+  ]
+}

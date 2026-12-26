@@ -1,0 +1,39 @@
+{
+  "title": "İçki fabrikası",
+  "description": [
+    "Let's Do Brewery'nin istasyonları kademeli olarak gelir. Ahşap olanlar 25'te, §6bakır§r 30'da ve netherit 35'te açılır.",
+    "",
+    "Demirci Masasında bir bira üretim istasyonunu bakıra yükseltin."
+  ],
+  "icon": "brewery:copper_brewingstation",
+  "x": 4,
+  "y": 10,
+  "deps": {
+    "all": [
+      "bartender_winemaker"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "brewery:copper_brewingstation"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:cog"
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "diamond",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "bartender"
+  ]
+}

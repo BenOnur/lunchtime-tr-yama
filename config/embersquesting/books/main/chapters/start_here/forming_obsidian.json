@@ -1,0 +1,44 @@
+{
+  "title": "Obsidyen Oluşturma",
+  "description": [
+    "§5Obsidian§r'a dönüştürmek için lav kaynağı bloğunun üzerine su dökün. Bir Nether portalı çerçevesi oluşturmak için elmas kazmayla çıkarılan bunlardan en az 10 tanesine ihtiyacınız olacak.",
+    "",
+    "§7§lKüçük bir ipucu:§r§7 Suyu akan lavlara değil, durgun lav kaynağı bloklarına döktüğünüzden emin olun. Aksi takdirde yalnızca arnavut kaldırımı taşıyla kalırsınız.§r"
+  ],
+  "icon": "minecraft:obsidian",
+  "x": 14,
+  "y": 3,
+  "deps": {
+    "all": [
+      "start_here/diamonds"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:obsidian",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:crying_obsidian",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:fire_charge",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

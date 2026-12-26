@@ -1,0 +1,39 @@
+{
+  "title": "Göklere Çıkın",
+  "description": [
+    "§6Explorer 30§r, Immersive Aircraft'tan ilk uçağın ve ayrıca Küçük Gemi tersanesinin kilidini açar.",
+    "",
+    "Hava gemileri 40'ta, savaş gemisi ise 45'te açılır. Yolcular her zaman birlikte yolculuk edebilir."
+  ],
+  "icon": "immersive_aircraft:biplane",
+  "x": 13,
+  "y": 20,
+  "deps": {
+    "all": [
+      "jobs/explorer_waymaker"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "immersive_aircraft:biplane",
+      "type": "craft"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:cog",
+      "type": "item"
+    },
+    {
+      "points": 250,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "jobs",
+    "explorer"
+  ],
+  "shape": "diamond",
+  "size": 1.25
+}

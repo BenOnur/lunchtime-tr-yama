@@ -1,0 +1,43 @@
+{
+  "title": "Mimic'in İstifi",
+  "description": [
+    "Mimikler Öğle Yemeğinde kapatıldığı için hazineleri burada bitiyor: rastgele bir Eser.",
+    "",
+    "Grubunuz Lokantayı açtığında kilidi açılır.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "artifacts:crystal_heart",
+  "x": 14,
+  "y": 9.0,
+  "deps": {
+    "all": [
+      "grand_opening/tier_1_diner"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:cog",
+      "count": 3,
+      "mode": "consume",
+      "title": "Pay 3 Cogs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "table",
+      "table": "mimic_hoard"
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

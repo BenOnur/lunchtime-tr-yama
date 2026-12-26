@@ -1,0 +1,62 @@
+{
+  "title": "Clawdian",
+  "description": [
+    {
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "pose": "idle",
+      "entity": "cataclysm:clawdian",
+      "height": 115,
+      "type": "entity",
+      "scale": 30.0,
+      "spin": true
+    },
+    "Clawdian, Akropolis'ten gelen dev bir zırhlı yengeçtir. Bu, Fırtınanın Gözü'nün sizi götürdüğü deniz tapınağıdır.",
+    "",
+    "Pençeleriyle sallanır ve yumruk atar, üzerinize saldırır, dalgalar oluşturmak için yere basar ve sizi yakalayıp fırlatabilir.",
+    {
+      "items": [
+        "cataclysm:chitin_claw",
+        "cataclysm:lacrima"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "starcatcher:lava_crab_claw",
+  "x": 7,
+  "y": 5,
+  "deps": {
+    "all": [
+      "bosses/expeditions_and_bosses"
+    ]
+  },
+  "tasks": [
+    {
+      "entity": "cataclysm:clawdian",
+      "type": "kill",
+      "icon": "starcatcher:lava_crab_claw"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:prismarine_crystals",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "starcatcher:pearl",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "levels": 3
+    }
+  ],
+  "shape": "star",
+  "tags": [
+    "boss",
+    "challenge"
+  ]
+}

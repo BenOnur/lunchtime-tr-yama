@@ -1,0 +1,43 @@
+{
+  "title": "Pegasus Eğitimi",
+  "description": [
+    "Dik uçurumlar ve derin kanyonlar atınızın sonu olmak zorunda değil.",
+    "",
+    "§bGlidewing Harness§r Yükseltilmiş bir Sele'ye uyar. Atınız büyük bir düşüş yaşarsa açılır ve düşüşü yavaşlatır ve düşme hasarını tamamen durdurabilir. Bittiğinde, bir Teneke Kutu ile Örs üzerinde yakıt ikmali yapın.",
+    "",
+    "İşler: Glidewing Harness ve Canister'ın Rancher 40'a ihtiyacı var. Bu işi yapan biri bunu sizin için de yapabilir."
+  ],
+  "icon": "icys-better-horses:horse_stabilizer_gear{Damage:0}",
+  "x": 5.5,
+  "y": 10,
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "icys-better-horses:horse_stabilizer_gear",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "item": "icys-better-horses:canister",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:leather",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:copper_ingot",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Lokomotifler ve Trenler",
+  "description": [
+    "Create Trains, pürüzsüz kavisli raylarda koşarak istediğiniz kadar vagonla kendi trenlerinizi oluşturmanıza olanak tanır.",
+    "",
+    "İşte yapmanız gerekenler:",
+    "",
+    "• §6Tracks:§r İz hatlarınızı yerleştirin.",
+    "• §6Arabalar:§r Arabalarınızı umacılar üzerine inşa edin ve onları Süper Yapıştırıcı ile bir arada tutun.",
+    "• §6Kontroller:§r Tren Kontrollerini Ekle.",
+    "• §6İstasyon:§r Treninizi bir Tren İstasyonunda toplayın ve ardından onu dünyanızın bir ucuna sürün."
+  ],
+  "icon": "create:track",
+  "x": 10.5,
+  "y": 23,
+  "deps": {
+    "all": [
+      "create/getting_started_with_create"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "advancement",
+      "title": "Assemble Your First Train",
+      "advancement": "create:train"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:track",
+      "count": 32,
+      "type": "item"
+    },
+    {
+      "type": "item",
+      "item": "create:railway_casing",
+      "count": 4
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "size": 2.0,
+  "shape": "rsquare"
+}

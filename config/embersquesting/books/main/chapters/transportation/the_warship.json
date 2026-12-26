@@ -1,0 +1,50 @@
+{
+  "title": "Savaş gemisi",
+  "description": [
+    "§6Warship§r, tehlikeli yerlere uzun yolculuklar yapmak için inşa edilmiş zırhlı bir zeplindir.",
+    "",
+    "Çok sayıda yolcu taşıyor, bol miktarda kargo alanına sahip ve kendini savunmak için ağır silahların takılabileceği montaj yerleri var.",
+    "",
+    "İşler: Savaş Gemisinin Explorer 45'e ihtiyacı var. Bu işe sahip biri bunu sizin için yapabilir."
+  ],
+  "icon": "immersive_aircraft:warship",
+  "y": 1,
+  "deps": {
+    "all": [
+      "transportation/the_gyrodyne"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "immersive_aircraft:warship",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "smallships:cannon_ball",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "minecraft:gunpowder",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "minecraft:tnt",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "x": 0,
+  "tags": [
+    "optional"
+  ]
+}

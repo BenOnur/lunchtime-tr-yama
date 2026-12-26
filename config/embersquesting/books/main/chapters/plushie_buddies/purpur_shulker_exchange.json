@@ -1,0 +1,50 @@
+{
+  "title": "Purpur Shulker Borsası",
+  "description": [
+    "Koleksiyoncu Yedeği: Son Kale",
+    "Shulker'lar End City kulelerinin tepesinde sert kabuklarının içinde saklanırlar. Bu kutulu mor arkadaş için Shulker Kabuklarını, Patlatılmış Koro Meyvesini ve Purpur Bloklarını teslim edin.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_shulker",
+  "x": 12,
+  "y": 11.2,
+  "deps": {
+    "all": [
+      "plushie_buddies/seeker_of_the_rare",
+      "plushie_buddies/the_grand_plushie_collector"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:shulker_shell",
+      "count": 2,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:popped_chorus_fruit",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:purpur_block",
+      "count": 8,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_shulker",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

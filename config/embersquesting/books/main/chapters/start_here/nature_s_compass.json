@@ -1,0 +1,44 @@
+{
+  "title": "Doğanın Pusulası",
+  "description": [
+    "Üssünüzü inşa etmek veya fidan toplamak için belirli bir biyom mu arıyorsunuz? §aNature's Compass§r onu bulmanıza yardımcı olacaktır.",
+    "",
+    "Biyom listesini açmak için sağ tıklayın, gitmek istediğiniz yeri seçin ve ara tuşuna basın.",
+    "",
+    "Pusula doğrudan en yakın eşleşen biyomu işaret eder ve mesafeyi doğrudan ekranınızda gösterir.",
+    "",
+    "§7İşler: Pusula üretimi Explorer 10.§r gerektirir"
+  ],
+  "icon": "naturescompass:naturescompass",
+  "x": 5,
+  "y": 5,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "naturescompass:naturescompass",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:oak_sapling",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:apple",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare"
+}

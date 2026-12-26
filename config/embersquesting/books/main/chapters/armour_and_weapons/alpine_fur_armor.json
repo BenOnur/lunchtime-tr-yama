@@ -1,0 +1,36 @@
+{
+  "title": "Kürk Zırh",
+  "description": [
+    "You can make Meadow's Fur Armor from leather and rabbit hide.",
+    "",
+    "+2 Geri İtme Direnci elde etmek için setin tamamını giyin."
+  ],
+  "icon": "meadow:fur_chestplate{Damage:0}",
+  "x": 1,
+  "y": 26,
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "meadow:fur_chestplate",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "meadow:alpine_salt",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:leather",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

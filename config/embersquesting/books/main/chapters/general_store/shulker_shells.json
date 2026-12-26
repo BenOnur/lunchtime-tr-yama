@@ -1,0 +1,42 @@
+{
+  "title": "Shulker Kabukları",
+  "description": [
+    "Grubunuz Grand Restaurant'ı açtığında kilidi açılır.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "minecraft:shulker_shell",
+  "x": 4,
+  "y": 23.5,
+  "deps": {
+    "all": [
+      "grand_opening/tier_3_grand_restaurant"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:crown",
+      "count": 1,
+      "mode": "consume",
+      "title": "Pay 1 Crown"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:shulker_shell",
+      "count": 2
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

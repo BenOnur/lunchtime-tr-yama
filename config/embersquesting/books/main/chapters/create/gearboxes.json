@@ -1,0 +1,42 @@
+{
+  "title": "Şanzımanlar",
+  "description": [
+    "Bir §6Gearbox§r, 90 derecelik bir köşe etrafında dönüş gönderir veya bir giriş milini üç çıkışa böler.",
+    "",
+    "Dikey ve yatay versiyonlar oluşturabilirsiniz, böylece gücü duvarlardan ve zeminden düzgün bir şekilde göndermek kolaydır."
+  ],
+  "icon": "create:gearbox",
+  "x": 7.5,
+  "y": 20.5,
+  "deps": {
+    "all": [
+      "create/andesite_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:gearbox",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:shaft",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "create:vertical_gearbox",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

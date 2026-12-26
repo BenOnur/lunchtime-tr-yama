@@ -1,0 +1,117 @@
+{
+  "enabled": true,
+  "messages": [
+    {
+      "id": "community",
+      "trigger": "finish",
+      "once": true,
+      "afterReplay": false,
+      "lines": [
+        [
+          {
+            "text": "Uğradığın için teşekkürler! ",
+            "color": "#F2A65A",
+            "bold": true
+          },
+          {
+            "text": "Lunchtime'ı keşfederken iyi eğlenceler!",
+            "color": "#F2A65A"
+          },
+          {
+            "text": " ♥",
+            "color": "#E47C3D"
+          }
+        ],
+        [
+          {
+            "text": "[Discord'umuza katıl]",
+            "color": "#7289DA",
+            "url": "https://discord.gg/WH3b2WWtgf",
+            "hoverText": "Lunchtime topluluğuyla sohbet et"
+          },
+          " ",
+          {
+            "text": "[Patreon'da destek ol]",
+            "color": "#FF6A48",
+            "url": "https://patreon.com/cw/Fierolam",
+            "hoverText": "Lunchtime'a Patreon'da destek ol"
+          }
+        ],
+        [
+          {
+            "text": "[Web sitesi]",
+            "color": "#F2A65A",
+            "url": "https://www.misostudio.dev/",
+            "hoverText": "Miso Studio: Lunchtime, modlarımız ve haberler"
+          },
+          " ",
+          {
+            "text": "[Wiki]",
+            "color": "#F2A65A",
+            "url": "https://www.misostudio.dev/wiki/",
+            "hoverText": "Lunchtime nasıl çalışır: meslekler, görevler, yemek, Create, sunucular"
+          }
+        ],
+        [
+          {
+            "text": "[Mod listesi ve hata bildirimleri]",
+            "color": "#C9D1D9",
+            "url": "https://github.com/Miso-Studio/Lunchtime-Cozy-Create-Farming",
+            "hoverText": "Tam mod listesi, performans ipuçları ve hata bildirimleri"
+          }
+        ],
+        [
+          {
+            "text": "Sunucu mu açıyorsun? ",
+            "color": "#AAAAAA"
+          },
+          {
+            "text": "Bisect Hosting",
+            "color": "#38B6FF",
+            "url": "https://bisecthosting.com/LUNCH",
+            "hoverText": "Bisect Hosting partner bağlantısı"
+          },
+          {
+            "text": " ile ",
+            "color": "#AAAAAA"
+          },
+          {
+            "text": "LUNCH",
+            "color": "#FFD966",
+            "bold": true
+          },
+          {
+            "text": " kodunu kullanarak %25 indirim al!",
+            "color": "#AAAAAA"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "about",
+      "trigger": "manual",
+      "once": false,
+      "lines": [
+        [
+          {
+            "text": "Lunchtime Studio'dan Miso's Little Guide: ",
+            "color": "#AAAAAA"
+          },
+          {
+            "text": "[GitHub]",
+            "color": "#C9D1D9",
+            "url": "https://github.com/wtfyls/Miso-s-Little-Guide",
+            "hoverText": "Projeyi GitHub'da görüntüle"
+          },
+          " ",
+          {
+            "text": "[Web sitesi]",
+            "color": "#F2A65A",
+            "url": "https://www.misostudio.dev/projects/misos-little-guide/",
+            "hoverText": "misostudio.dev üzerinde Miso's Little Guide"
+          }
+        ]
+      ]
+    }
+  ]
+}

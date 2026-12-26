@@ -1,0 +1,106 @@
+{
+  "title": "Eşya Kasaları",
+  "description": [
+    {
+      "align": "center",
+      "color": "#D47E32",
+      "text": "§6§lCreate Item Vaults — Multiblock Bulk Storage",
+      "scale": 1.15,
+      "type": "label"
+    },
+    "",
+    "Create'in §6Item Vaults§r'ı büyük bir kasa halinde bir araya gelen depolama bloklarıdır. Bunları Demir Saclardan ve Namludan üretiyorsunuz. Tabanları 3x3'e kadar olabileceği gibi, geniş oldukları sürece 3 katına kadar da büyüyebilirler.",
+    "",
+    "Çok miktarda eşya barındırırlar ve Huniler, Oluklar ve Kemerlerle iyi çalışırlar.",
+    "",
+    "§e§lTom'un Depolama Alanına Bağlanma:§r",
+    "Bir kasayı elle açamazsınız çünkü menüsü yoktur. Bunun yerine, Tom's §6Inventory Connector§r'ı Öğe Kasasının yan tarafına yerleştirin ve bir terminal takın. Daha sonra ona göz atabilir ve tıpkı gerçekten büyük bir sandık gibi eşyaları dışarı çıkarabilirsiniz.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "create:item_vault",
+        "toms_storage:ts.inventory_connector",
+        "toms_storage:ts.storage_terminal",
+        "toms_storage:ts.crafting_terminal"
+      ],
+      "size": 24,
+      "type": "item"
+    },
+    "§8[ 3x3 Öğe Kasası ] ➔ [ Envanter Konektörü ] ➔ [ Depolama / Üretim Terminali ]§r",
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "align": "center",
+      "color": "#D35400",
+      "text": "§6§lVerified Crafting Blueprint",
+      "scale": 1.05,
+      "type": "label"
+    },
+    {
+      "recipe": "create:crafting/kinetics/item_vault",
+      "type": "recipe"
+    },
+    {
+      "style": "reveal",
+      "type": "divider"
+    },
+    {
+      "align": "center",
+      "color": "#2ECC71",
+      "text": "§a§l✔ Mastered: Advanced Vault Logistics",
+      "scale": 1.05,
+      "type": "label"
+    },
+    {
+      "items": [
+        "create:brass_funnel",
+        "create:smart_chute",
+        "toms_storage:ts.wireless_terminal"
+      ],
+      "size": 20,
+      "type": "item"
+    },
+    "§7§lKüçük bir ipucu:§r§7 Belirli malzemeleri otomatik olarak çıkarmak için yanlarına nitelik filtreleri bulunan Pirinç Huniler koyun; Tom's Terminal ise size tam uzaktan erişim sağlamaya devam ediyor.§r"
+  ],
+  "icon": "create:item_vault",
+  "x": 3,
+  "y": 1,
+  "deps": {
+    "all": [
+      "storage/stock_links"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:item_vault",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:brass_tunnel",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "create:chute",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "create:andesite_casing",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

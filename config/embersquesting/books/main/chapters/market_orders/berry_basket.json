@@ -1,0 +1,41 @@
+{
+  "title": "Meyve Sepeti",
+  "description": [
+    "Reçel üreticilerinin meyvelere ihtiyacı var. Temiz bir çalı seçin ve onları içeri getirin.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "minecraft:sweet_berries",
+  "x": 4,
+  "y": -1,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:sweet_berries",
+      "count": 64,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:sprocket",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

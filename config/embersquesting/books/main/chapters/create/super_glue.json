@@ -1,0 +1,43 @@
+{
+  "title": "Süper Tutkal",
+  "description": [
+    "§6Süper Yapıştırıcı, blokları birbirine yapıştırarak tek bir mekanizma gibi hareket etmelerini sağlar.",
+    "",
+    "Click two corners to glue all the blocks in that box together. To remove the glue, punch the box while holding the glue. Glued blocks move together as one contraption on bearings, carts and pistons."
+  ],
+  "icon": "create:super_glue{Damage:0}",
+  "x": 12,
+  "y": 12.5,
+  "deps": {
+    "all": [
+      "create/engineer_s_toolkit"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "create:super_glue",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:clipboard",
+      "type": "item"
+    },
+    {
+      "item": "create:speedometer",
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

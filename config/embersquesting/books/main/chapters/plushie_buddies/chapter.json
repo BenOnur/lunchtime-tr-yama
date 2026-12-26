@@ -1,0 +1,20 @@
+{
+  "title": "§dCollectibles§r",
+  "icon": "gentleseasons:painting_land_lord_lam_large",
+  "order": 14,
+  "scope": "solo",
+  "tags": [
+    "collectibles",
+    "paintings",
+    "plushies",
+    "cozy"
+  ],
+  "world_reveal": false,
+  "world_toggle": true,
+  "group": "lunch_butt",
+  "defaults": {
+    "progression": "linear"
+  },
+  "world": "eqpack:collectibles",
+  "style": "world"
+}

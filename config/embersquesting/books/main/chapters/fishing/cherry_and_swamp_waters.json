@@ -1,0 +1,49 @@
+{
+  "title": "Kiraz ve Bataklık Suları",
+  "description": [
+    "Different biomes have completely different fish. Here are two to look for:",
+    "",
+    "• §6Blossomfish:§r Bunlar Cherry Grove sularında yaşar ve yalnızca açık havalarda ısırırlar. Cherry Bait onları yakalamanıza yardımcı olur.",
+    "• §6Çamur Yayın Balığı:§r Bunlar bataklıklarda yaşar. Murkwater Bait onları yakalamanıza yardımcı olur."
+  ],
+  "icon": "starcatcher:blossomfish",
+  "x": 3,
+  "y": 8,
+  "deps": {
+    "all": [
+      "fishing/freshwater_angling"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:blossomfish",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:sludge_catfish",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher_delight:blossom_toast",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:cherry_sapling",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:slime_ball",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare"
+}

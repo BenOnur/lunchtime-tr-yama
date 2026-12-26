@@ -1,0 +1,35 @@
+{
+  "title": "§6Hatıra: Mağara Flitter§r",
+  "description": [
+    "Bunu, Artifacts & Relics'te bir kutsal emanetin araştırma ekranını açtığınızda alırsınız.",
+    "Bir kalıntının araştırma ekranını açtınız ve kutsal emanetlerinizin seviyesini nasıl yükselteceğinizi öğrendiniz. İşte çalışma odanızdaki kitaplıkta takabileceğiniz sevimli bir Yarasa dostum.",
+    "",
+    "§dKeepsake Ödülü§r: Tek seferlik bölüm koleksiyonu."
+  ],
+  "icon": "plushie_buddies:plushie_bat",
+  "x": 17,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/the_researching_table"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Claim Keepsake"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_bat",
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Evcil Hayvan Mağazası",
+  "description": [
+    "Eve götürmek için bir evcil hayvan seçin.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "minecraft:wolf_spawn_egg",
+  "x": 10,
+  "y": 0,
+  "deps": {
+    "all": [
+      "general_store/welcome_to_the_store"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:cog",
+      "count": 2,
+      "mode": "consume",
+      "title": "Pay 2 Cogs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "type": "item",
+          "item": "minecraft:cat_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:wolf_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:parrot_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:fox_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:axolotl_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:frog_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "crittersandcompanions:otter_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "crittersandcompanions:red_panda_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "crittersandcompanions:ferret_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "hamsters:hamster_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "naturalist:duck_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "naturalist:butterfly_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "naturalist:snail_spawn_egg"
+        }
+      ]
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

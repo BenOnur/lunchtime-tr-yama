@@ -1,0 +1,53 @@
+{
+  "title": "Gurme Mezeler ve Taiyaki",
+  "description": [
+    "Starcatcher balıkları Çiftçi Lokumu Pişirme Tencereleri için harika malzemelerdir. İşte deneyebileceğiniz iki yemek:",
+    "",
+    "• §6Steamed Redscaled Tuna:§r Cook a Redscaled Tuna with two cabbages and an onion.",
+    "• §6Taiyaki:§r Buğday hamurunu ve herhangi bir Starcatcher balığını kakao çekirdekleri veya bir bal şişesiyle pişirin."
+  ],
+  "icon": "starcatcher_delight:steamed_redscaled_tuna",
+  "x": 13,
+  "y": 7,
+  "deps": {
+    "all": [
+      "fishing/starcatcher_sushi"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher_delight:steamed_redscaled_tuna",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher_delight:chocolate_taiyaki",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher_delight:honey_taiyaki",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher_delight:weather_soup",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "starcatcher_delight:chocolate_taiyaki",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:bowl",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare"
+}

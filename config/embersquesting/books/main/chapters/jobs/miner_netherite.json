@@ -1,0 +1,39 @@
+{
+  "title": "Netherite Refining",
+  "description": [
+    "Kanallar ve arnavut kaldırımı jeneratörü 20'de açılır. §6Miner 30§r'da antik kalıntıları §6Netherite Külçeleri§r'ye dönüştürebilirsiniz.",
+    "",
+    "Demircilerin 25. seviyeden itibaren netherite ihtiyacı vardır, bu nedenle bir Madencinin her zaman satış yapacak birileri olacaktır."
+  ],
+  "icon": "minecraft:netherite_ingot",
+  "x": 20,
+  "y": 4,
+  "deps": {
+    "all": [
+      "miner_headlamp"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "minecraft:netherite_ingot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:cog"
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "diamond",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "miner"
+  ]
+}

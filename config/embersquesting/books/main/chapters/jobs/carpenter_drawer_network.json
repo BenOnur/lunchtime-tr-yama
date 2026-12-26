@@ -1,0 +1,37 @@
+{
+  "title": "Depolama Ağı",
+  "description": [
+    "Tüm varillerinizi ve sandıklarınızı birbirine bağlamak için bir §6Storage Controller§r oluşturun. Herkes bunu yapabilir."
+  ],
+  "icon": "sophisticatedstorage:controller",
+  "x": 20,
+  "y": 8,
+  "deps": {
+    "all": [
+      "carpenter_drawers"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "sophisticatedstorage:controller"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:cog"
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "diamond",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "carpenter"
+  ]
+}

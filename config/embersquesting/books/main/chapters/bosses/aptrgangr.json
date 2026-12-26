@@ -1,0 +1,61 @@
+{
+  "title": "Aptrgangr",
+  "description": [
+    {
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "pose": "idle",
+      "entity": "cataclysm:aptrgangr",
+      "height": 120,
+      "type": "entity",
+      "scale": 28.0,
+      "spin": true
+    },
+    "Aptrgangr Buzlu Hapishaneyi koruyor. Burası Lanetin Gözünün seni götürdüğü buzlu zindan.",
+    "",
+    "Baltasını sallayıp vuruyor, balta bıçaklarını fırlatıyor ve üzerinize saldırıyor, o yüzden hareket etmeye devam edin.",
+    {
+      "items": [
+        "cataclysm:strange_key",
+        "cataclysm:black_steel_ingot"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "cataclysm:strange_key",
+  "x": 1,
+  "y": 7,
+  "deps": {
+    "all": [
+      "bosses/expeditions_and_bosses"
+    ]
+  },
+  "tasks": [
+    {
+      "entity": "cataclysm:aptrgangr",
+      "type": "kill",
+      "icon": "cataclysm:strange_key"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:golden_apple",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:iron_block",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "levels": 3
+    }
+  ],
+  "shape": "star",
+  "tags": [
+    "boss",
+    "challenge"
+  ]
+}

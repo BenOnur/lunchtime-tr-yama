@@ -1,0 +1,39 @@
+{
+  "title": "Derinliklere",
+  "description": [
+    "Spelunkery sayesinde Öğle Zamanı'ndaki madencilikte keşfedilecek çok daha fazla kaya ve taş türü var.",
+    "",
+    "4 Bakır Külçe ve 1 Redstone Tozu ile bir Derinlik Ölçer oluşturun. Ne kadar yüksek veya derin olduğunuzu gösterir, böylece hangi Y seviyesinde olduğunuzu her zaman bilirsiniz."
+  ],
+  "icon": "spelunkery:depth_gauge",
+  "x": 3,
+  "y": 3,
+  "deps": {
+    "all": [
+      "overworld/subterranean_biomes"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "spelunkery:depth_gauge",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:iron_nugget",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:torch",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

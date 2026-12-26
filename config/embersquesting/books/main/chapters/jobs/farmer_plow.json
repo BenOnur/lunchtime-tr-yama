@@ -1,0 +1,44 @@
+{
+  "title": "Çığır Açıyoruz",
+  "description": [
+    "§6Farmer 20§r unlocks the §6Plow§r and §6Supply Cart§r from Farm & Charm.",
+    "",
+    "Pulluk, çekildiğinde çim ve toprağı tarım arazisine dönüştüren bir arabadır. Büyük bir tarlayı elle çapalamaktan çok daha güzel."
+  ],
+  "icon": "farm_and_charm:plow",
+  "x": 6,
+  "y": 2,
+  "deps": {
+    "all": [
+      "farmer_compost"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "farm_and_charm:plow"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:hay_block",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 150
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 3
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "farmer"
+  ]
+}

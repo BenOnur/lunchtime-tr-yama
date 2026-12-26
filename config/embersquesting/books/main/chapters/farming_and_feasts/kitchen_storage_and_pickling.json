@@ -1,0 +1,57 @@
+{
+  "title": "Mutfak Depolama ve Turşulama",
+  "description": [
+    "Her iyi mutfağın iyi stoklanmış bir kilere ihtiyacı vardır. İşte ekleyebileceğiniz şeyler:",
+    "",
+    "• §6Turşu Kavanozu:§r Yiyecekleri tuzla fermente eder. Tuz ve marul Turşu Sebzeleri, tuz ve yumurta Tuzlu Yumurtayı, odun kömürü ve tuzla bir yumurta ise Yüzyıl Yumurtasını oluşturur.",
+    "• §6Buzdolabı:§r Üstte soğutma bölgesi, altta ise donma bölgesi vardır.",
+    "• §6Kase Rafı:§r Bu, altındaki kaplardan kaseleri tutar.",
+    "",
+    "İşler: Turşu Kavanozunun Şef 20'ye ihtiyacı var. Bu sizin işiniz değilse, bir arkadaşınız veya bir dükkan size bir tane satabilir."
+  ],
+  "icon": "kaleidoscope_chinesefood:pickle_jar",
+  "x": 17,
+  "y": 6,
+  "deps": {
+    "all": [
+      "farming_and_feasts/the_stockpot"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "kaleidoscope_chinesefood:freezer",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_chinesefood:bowl_stack",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_chinesefood:pickle_jar",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "kaleidoscope_chinesefood:salt",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "farmersdelight:oak_cabinet",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "bakery:jar",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

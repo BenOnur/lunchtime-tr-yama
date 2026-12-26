@@ -1,0 +1,52 @@
+{
+  "title": "Pazar Tezgahı",
+  "description": [
+    "Satış Kutusu hurdalar için iyidir, ancak insanlar iyi ürünler için daha fazla para ödeyeceklerdir. Bir Satıcı kurun ve onu çiftliğinizin en iyi yaptığı şeyle doldurun.",
+    "",
+    "§7§lKüçük bir ipucu:§r§7 En çok ziyaretçi, doğuşun yakınındaki bir mağazaya veya tren istasyonuna gelir.§r",
+    {
+      "items": [
+        "selling_bin:selling_bin",
+        "numismatics:spur",
+        "numismatics:bevel",
+        "numismatics:sprocket"
+      ],
+      "size": 24,
+      "type": "item",
+      "align": "center"
+    }
+  ],
+  "icon": "numismatics:vendor",
+  "x": 6,
+  "y": 10,
+  "deps": {
+    "all": [
+      "farming_and_feasts/wild_crops"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "place_block",
+      "block": "numismatics:vendor",
+      "title": "Put out a Vendor"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "minecraft:item_frame",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

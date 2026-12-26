@@ -1,0 +1,45 @@
+{
+  "title": "Zindanlar ve Maden Kuyuları",
+  "description": [
+    "Terk edilmiş maden ocakları ve zindanlar gerçekten yararlı bazı ganimetleri saklıyor.",
+    "",
+    "Maden kuyularındaki minecart sandıklarını ve zindanlardaki sandıkları kontrol edin. End Portal için ihtiyacınız olacak §6Lost Eye§r'ı arıyorsunuz."
+  ],
+  "icon": "minecraft:spawner",
+  "x": 3,
+  "y": 5,
+  "deps": {
+    "all": [
+      "overworld/subterranean_biomes"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "endrem:lost_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:golden_apple",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:torch",
+      "type": "item",
+      "count": 24
+    },
+    {
+      "item": "minecraft:rail",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

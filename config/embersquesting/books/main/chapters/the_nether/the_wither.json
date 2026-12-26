@@ -1,0 +1,72 @@
+{
+  "title": "Solmuş",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "minecraft:wither",
+      "height": 120,
+      "scale": 32.0,
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "idle"
+    },
+    "Wither'ı çağırmak için T şeklindeki Soul Sand'ın üzerine üç Wither İskelet Kafatasını yerleştirin. Bir Nether Star düşürür ve End Remastered, damlalarına §6Wither Eye§r'ı ekler.",
+    "",
+    "Onu yeraltına, değer verdiğiniz her şeyden uzağa çağırın ve Soldurma etkisi için süt getirin.",
+    {
+      "type": "item",
+      "items": [
+        "minecraft:nether_star",
+        "minecraft:wither_skeleton_skull"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "minecraft:wither_skeleton_skull",
+  "x": 8,
+  "y": 3,
+  "deps": {
+    "any": [
+      "the_nether/the_nether",
+      "the_nether/nether_fortresses"
+    ]
+  },
+  "tasks": [
+    {
+      "entity": "minecraft:wither",
+      "type": "kill",
+      "title": "Kill The Wither",
+      "icon": "minecraft:wither_skeleton_skull"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:wither_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:diamond_block",
+      "type": "item",
+      "count": 1
+    },
+    {
+      "item": "numismatics:cog",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "levels": 5,
+      "type": "xp"
+    }
+  ],
+  "size": 1.25,
+  "shape": "star",
+  "tags": [
+    "boss",
+    "challenge"
+  ]
+}

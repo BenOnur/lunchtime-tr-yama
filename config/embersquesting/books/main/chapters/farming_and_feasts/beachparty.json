@@ -1,0 +1,54 @@
+{
+  "title": "Plaj partisi",
+  "description": [
+    "Soğuk bir içecekle sahile gitme zamanı!",
+    "",
+    "Öncelikle su şişelerini Mini Buzdolabında Buz haline getirin. Daha sonra Palm Bar'da kokteylleri karıştırın. Hindistan Cevizi Kokteyli açık bir Hindistan cevizi, Buz ve bir bal şişesi alır.",
+    "",
+    "İşler: Palm Bar'ın 30 Barmen'e ihtiyacı var. Bu sizin işiniz değilse, bir arkadaşınız veya bir mağaza size bir tane satabilir."
+  ],
+  "icon": "beachparty:palm_bar",
+  "x": 8,
+  "y": 5,
+  "deps": {
+    "all": [
+      "farming_and_feasts/farming_and_feasts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "beachparty:mini_fridge",
+      "type": "item"
+    },
+    {
+      "item": "beachparty:palm_bar",
+      "type": "item"
+    },
+    {
+      "item": "beachparty:coconut_cocktail",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "beachparty:coconut",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "beachparty:palm_sprout",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "beachparty:beach_chair",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 75
+    }
+  ],
+  "shape": "hexagon",
+  "optional": true
+}

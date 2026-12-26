@@ -1,0 +1,60 @@
+{
+  "title": "Son Mutfağı",
+  "description": [
+    "Sona adım attığınızda yemek pişirme durmuyor. İşte yapabilecekleriniz:",
+    "",
+    "• §6Ejderha Yumurta Yahnisi:§r Üç Ender Nanesi, iki yumurta ve çiğ ejderha etini bir tencerede pişirin. Obsidiyen ve Ejderha Tozu'ndan yaptığınız Ejderha Yumurtası Kabuğunda servis edilir.",
+    "• §6Ejderha Dişi Bıçağı:§r Demircilik masasında bir Netherite Bıçağı'nı Dragon Dust ve Ender Dragon demircilik şablonuyla yükseltin.",
+    "",
+    "İşler: Netherite Knife'ın Chef 40'a ihtiyacı var."
+  ],
+  "icon": "kaleidoscope_end:dark_dragon_egg_stew",
+  "x": 17,
+  "y": 4,
+  "deps": {
+    "all": [
+      "farming_and_feasts/the_stockpot"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "kaleidoscope_end:end_stove",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "kaleidoscope_end:dragon_tooth_knife",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_end:dragon_egg_shell",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_end:dark_dragon_egg_stew",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "kaleidoscope_end:ender_mint",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:chorus_fruit",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "kaleidoscope_end:chorus_flower_cake",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "hexagon"
+}

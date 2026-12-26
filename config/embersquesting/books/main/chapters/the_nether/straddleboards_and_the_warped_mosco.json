@@ -1,0 +1,40 @@
+{
+  "title": "Magma Denizlerinde Sörf Yapmak",
+  "description": [
+    "Lav gölleri Nether tabanının büyük bir kısmını kaplıyor ve bu da yürüyerek dolaşmayı zorlaştırıyor.",
+    "",
+    "Vahşi bir Yolgezer'e bir eyer koyun ve onu yönlendirmek için bir Çubuk§r üzerinde §6Warped Fungus'u tutun. Yoldaşlar lavların üzerinde güvenle yürüyebilir, böylece lav denizlerinin üzerinden geçebilirsiniz."
+  ],
+  "icon": "minecraft:warped_fungus_on_a_stick",
+  "y": 3,
+  "tasks": [
+    {
+      "item": "minecraft:warped_fungus_on_a_stick",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:saddle",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:warped_fungus_on_a_stick",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:saddle",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:crying_obsidian",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "points": 250,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

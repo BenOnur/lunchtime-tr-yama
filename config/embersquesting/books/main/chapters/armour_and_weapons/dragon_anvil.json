@@ -1,0 +1,34 @@
+{
+  "title": "Ejderha Örsü",
+  "description": [
+    "Ejderha Örsü, ejderha pullarıyla güçlendirilmiş bir oyunsonu örsüdür ve yok edilemez.",
+    "",
+    "Ne kadar kullanırsanız kullanın asla yıpranmaz, yıpranmaz ve kırılmaz. Aynı zamanda 'Çok Pahalı!' Çok sayıda büyüyle teçhizatı tamir ederken sınırlayın."
+  ],
+  "icon": "dragonloot:dragon_anvil",
+  "x": 7,
+  "y": 16,
+  "tasks": [
+    {
+      "item": "dragonloot:dragon_anvil",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "dragonloot:dragon_scale",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "minecraft:diamond",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare"
+}

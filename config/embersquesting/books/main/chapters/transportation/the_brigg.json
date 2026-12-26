@@ -1,0 +1,62 @@
+{
+  "title": "Brigg",
+  "description": [
+    "§6Brigg§r, uzun yolculuklar için yapılmış, iki direkli bir okyanus gemisidir.",
+    "",
+    "162 yuvalı bir kargo ambarına sahiptir ve her iki tarafta 3 adet olmak üzere 6 adete kadar Gemi Topu taşıyabilir. Ayrıca soğuk sularda daha hızlı seyreder.",
+    "",
+    "§7§lKüçük bir ipucu:§r§7 Bir tane inşa etmek için 240 Kalas, 48 ​​Beyaz Yün, 24 İp ve 8 Demir Külçeye ihtiyacınız olacak. Sadece onlara sahip olmanız yeterli, böylece burada sizden hiçbir şey alınamaz.§r"
+  ],
+  "x": 5,
+  "deps": {
+    "all": [
+      "transportation/the_cog"
+    ]
+  },
+  "tasks": [
+    {
+      "tag": "minecraft:planks",
+      "count": 240,
+      "type": "item",
+      "title": "240 Planks (any wood)"
+    },
+    {
+      "item": "minecraft:white_wool",
+      "count": 48,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:string",
+      "count": 24,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 8,
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:iron_ingot",
+      "type": "item",
+      "count": 6
+    },
+    {
+      "item": "minecraft:chain",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:spyglass",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare",
+  "y": 0,
+  "icon": "smallships:oak_brigg"
+}

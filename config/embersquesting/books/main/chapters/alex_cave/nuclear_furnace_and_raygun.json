@@ -1,0 +1,85 @@
+{
+  "title": "Nükleer Fırın ve Raygun",
+  "description": [
+    {
+      "align": "center",
+      "color": "#76FF03",
+      "text": "§a§lNuclear Energy & The Raygun",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    "Zehirli Mağaralardan gelen Uranyum bazı tehlikeli teknolojilere güç veriyor.",
+    "",
+    "• §6Nükleer Fırın:§r Sekiz Nükleer Fırın Bileşenini bir küpün içine yerleştirin. Uranyum Çubuklarını yakar ve yüksek fırın ürünlerini 5 kat daha hızlı eritir. Atıklarını temizlemek için Metal Fıçıları koyun, yoksa eriyecektir.",
+    "• §6Raygun:§r Nükleerlerin düşürebileceği Polimer Plakalardan, Uranyum Çubuklardan ve Bölünebilir Çekirdekten yapılmıştır. Işınlanmaya neden olan hızlı bir ışın ateşler ve cephane olarak Uranyum Çubukları kullanır.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "alexscaves:nuclear_furnace_component",
+        "alexscaves:raygun",
+        "alexscaves:uranium"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "alexscaves:raygun{Damage:0}",
+  "x": 10,
+  "y": 5,
+  "deps": {
+    "all": [
+      "alex_cave/the_toxic_caves"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "alexscaves:fissile_core",
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:nuclear_furnace_component",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "advancement": "alexscaves:alexscaves/stop_nuclear_furnace_meltdown",
+      "type": "advancement",
+      "title": "Barrel Waste in a Nuclear Furnace to Prevent Meltdown",
+      "icon": "alexscaves:waste_drum"
+    },
+    {
+      "match_components": "none",
+      "item": "alexscaves:raygun",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:uranium_rod",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:redstone",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "create:brass_sheet",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "circle"
+}

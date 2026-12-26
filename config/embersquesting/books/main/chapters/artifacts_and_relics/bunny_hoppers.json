@@ -1,0 +1,48 @@
+{
+  "title": "Bunny Hoppers",
+  "description": [
+    "Bunny Hoppers size bir sıçrama desteği sağlar ve tüm düşme hasarlarını durdurur.",
+    "",
+    "İncinmeden çıkıntılara atlamak ve uçurumlardan atlamak için bunları giyin."
+  ],
+  "icon": "artifacts:bunny_hoppers",
+  "x": 14.5,
+  "y": 11.5,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:bunny_hoppers",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:feather",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:leather",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

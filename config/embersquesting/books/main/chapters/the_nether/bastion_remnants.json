@@ -1,0 +1,52 @@
+{
+  "title": "Tabya Kalıntıları",
+  "description": [
+    "Burçlar piglinler tarafından yönetilen büyük kara taş kalelerdir.",
+    "",
+    "Altın zırh giyiyor olsanız bile size görünürde saldıran Piglin Brutes tarafından iyi korunuyorlar.",
+    "",
+    "Bir hazine kalesindeki hazine odası sandığı her zaman bir Netherite Yükseltme Demircilik Şablonuna sahiptir ve çoğu zaman da §6Cursed Eye§r'a sahiptir. Diğer kale sandıkları da şablona sahip olabilir."
+  ],
+  "icon": "endrem:cursed_eye{Damage:0}",
+  "x": 6,
+  "y": 1,
+  "deps": {
+    "all": [
+      "the_nether/the_nether"
+    ]
+  },
+  "tasks": [
+    {
+      "advancement": "minecraft:nether/find_bastion",
+      "type": "advancement",
+      "title": "Enter a Bastion Remnant"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:cursed_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:gilded_blackstone",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:gold_block",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "shield",
+  "tags": [
+    "bastion",
+    "nether",
+    "progression"
+  ]
+}

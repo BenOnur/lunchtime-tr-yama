@@ -1,0 +1,66 @@
+{
+  "title": "Merkez Parçası Ziyafetleri",
+  "description": [
+    {
+      "align": "center",
+      "color": "#E65100",
+      "text": "§6§lGrand Banquet Feasts",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    "Ziyafetler, yemek masanızın veya mutfak tezgâhınızın tam ortasına yerleştirebileceğiniz büyük yemek tabaklarıdır.",
+    "",
+    "Bir kase tutun ve servis almak için yerleştirilmiş bir ziyafete sağ tıklayın. Bu ziyafetlerin her biri, sekiz porsiyonluk Pirinç Rulo Karışık dışında dört porsiyondan oluşur. Herkes üste toplandığında arkadaşlarınızı beslemenin en iyi yolu bunlar.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "farmersdelight:roast_chicken_block",
+        "farmersdelight:stuffed_pumpkin_block",
+        "farmersdelight:shepherds_pie_block",
+        "farmersdelight:rice_roll_medley_block"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "farmersdelight:roast_chicken_block",
+  "x": 1,
+  "y": 6,
+  "deps": {
+    "all": [
+      "farming_and_feasts/the_cooking_pot"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "farmersdelight:roast_chicken_block",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:roast_chicken_block",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:apple_pie",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:canvas_sign",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25
+}

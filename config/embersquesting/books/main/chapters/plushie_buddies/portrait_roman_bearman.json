@@ -1,0 +1,61 @@
+{
+  "title": "Portre: Roman Bearman",
+  "description": [
+    {
+      "align": "center",
+      "color": "#9B59B6",
+      "text": "§d§lContent Creator: Roman Bearman§r",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "type": "divider"
+    },
+    "Roman Bearman harika bir içerik yaratıcısı ve piyasadaki en dürüst ve gerçeğe dayalı yaratıcılardan biri. Modifiye edilmiş Minecraft içeriği, güncellemeler ve daha fazlasını istiyorsanız Roman Bearman'a göz atın!",
+    "",
+    "§61 Cog§r karşılığında küçük bir 1×1 çerçeve veya büyük bir 4×4 tuval satın alın. Dilediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "gentleseasons:painting_roman_bearman_small",
+  "x": 15,
+  "y": -2,
+  "deps": {
+    "all": [
+      "plushie_buddies/welcome_to_plushie_buddies"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "numismatics:cog",
+      "count": 1,
+      "mode": "consume",
+      "type": "item",
+      "title": "Pay 1 Cog"
+    }
+  ],
+  "rewards": [
+    {
+      "options": [
+        {
+          "item": "gentleseasons:painting_roman_bearman_small",
+          "type": "item"
+        },
+        {
+          "item": "gentleseasons:painting_roman_bearman_large",
+          "type": "item"
+        }
+      ],
+      "type": "choice"
+    }
+  ],
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "optional": true
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Tren Gözlemcileri",
+  "description": [
+    "Tren Gözlemcileri, üzerlerinden bir tren geçtiğinde veya trenin kargosu sizin ayarladığınız değerle eşleştiğinde bir redstone sinyali gönderir.",
+    "",
+    "Bunları geçiş zillerini çalmak, yol kapılarını indirmek veya istasyon ekranlarını güncellemek için kullanın."
+  ],
+  "icon": "create:track_observer",
+  "x": 13.5,
+  "y": 24,
+  "deps": {
+    "all": [
+      "create/locomotives_and_trains"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:track_observer",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:redstone_contact",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:redstone",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

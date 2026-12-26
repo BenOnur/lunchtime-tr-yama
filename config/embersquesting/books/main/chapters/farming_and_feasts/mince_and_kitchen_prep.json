@@ -1,0 +1,61 @@
+{
+  "title": "Kıyma ve Mutfak Hazırlığı",
+  "description": [
+    "Yemek hazırlığınızı bir adım daha ileri taşımak ister misiniz? İşte yapabilecekleriniz:",
+    "",
+    "• §6Et Kıyma Makinesi:§r Sığır veya kuzu eti kıyma makinesi.",
+    "• §6Sosisler:§r Sosis yapmak için Sosis Aparatını ve bağırsakları ekleyin.",
+    "• §6Eti parçalayın:§r Yedek karkasları ve kafaları öğüterek hurda ete dönüştürün.",
+    "• §6 Kıyılmış Sığır Eti: §r Çiftçinin Lokumu Kıyılmış Sığır eti, sığır etinin kesme tahtası üzerinde kesilmesiyle elde edilir.",
+    "",
+    "İşler: Et Kıyma makinesinin Kasap 10'a ihtiyacı var."
+  ],
+  "icon": "butchery:meat_grinder",
+  "x": 5,
+  "y": 2,
+  "deps": {
+    "all": [
+      "farming_and_feasts/dressing_and_carving"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "butchery:meat_grinder",
+      "type": "item"
+    },
+    {
+      "item": "butchery:raw_beef_mince",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:minced_beef",
+      "type": "item"
+    },
+    {
+      "item": "butchery:sausage_attachment",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "butchery:cooked_sausage",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "farmersdelight:beef_patty",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:bread",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

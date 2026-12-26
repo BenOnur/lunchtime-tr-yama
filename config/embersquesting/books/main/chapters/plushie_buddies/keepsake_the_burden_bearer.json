@@ -1,0 +1,35 @@
+{
+  "title": "§6Hatıra: Yük Taşıyıcısı§r",
+  "description": [
+    "Bunu Depolama ve Sıralama bölümünde Netherite Sırt Çantası işleyerek elde edersiniz.",
+    "Bu, Cobblestone'un bir bloğunu bile geride bırakmayan gerçek paketçi için. Artık tüm depoları sırtınızda taşıyabilirsiniz ve bu Eşek peluşu sıkı çalışmaya saygı duyar.",
+    "",
+    "§dKeepsake Ödülü§r: Tek seferlik bölüm koleksiyonu."
+  ],
+  "icon": "plushie_buddies:plushie_donkey",
+  "x": 14,
+  "y": 3,
+  "deps": {
+    "all": [
+      "storage/netherite_backpack"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Claim Keepsake"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_donkey",
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}

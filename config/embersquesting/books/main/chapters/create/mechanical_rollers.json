@@ -1,0 +1,45 @@
+{
+  "title": "Mekanik Makaralar",
+  "description": [
+    "Mekanik Silindirler, mekanizmaları hareket ettikçe zemini temizler ve bir yol açar. Eğer onlara kaldırım taşı vermezseniz, blokları matkap gibi kırarlar.",
+    "",
+    "Mekanizma parçalara ayrılırken bir kaldırım taşı yerleştirin ve mekanizmanın üzerindeki sandıkları veya fıçıları bu blokla dolu tutun. Daha sonra silindir, altındaki katmanı da değiştirecektir.",
+    "",
+    "Doldurma modları herhangi bir bloğu kırmadan yere kadar iner. Silindirler en çok trenlerde kullanışlıdır."
+  ],
+  "icon": "create:mechanical_roller",
+  "x": 14.5,
+  "y": 4,
+  "deps": {
+    "all": [
+      "create/andesite_machinery"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:mechanical_roller",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:railway_casing",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "create:track",
+      "count": 16,
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

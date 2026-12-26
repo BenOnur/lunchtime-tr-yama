@@ -1,0 +1,42 @@
+{
+  "title": "Sıkıştırma Yükseltmesi",
+  "description": [
+    "§6Sıkıştırma Yükseltmesi§r bir fıçıya girer ve öğeleri otomatik olarak sıkıştırıp açar; böylece külçeler, külçeler ve bloklar birlikte depolanabilir. Herkes bunu yapabilir."
+  ],
+  "icon": "sophisticatedstorage:compression_upgrade",
+  "x": 18,
+  "y": 8,
+  "deps": {
+    "all": [
+      "carpenter"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "sophisticatedstorage:compression_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:limited_barrel_1",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "carpenter"
+  ]
+}

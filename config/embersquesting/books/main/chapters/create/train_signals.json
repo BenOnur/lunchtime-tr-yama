@@ -1,0 +1,43 @@
+{
+  "title": "Tren Sinyalleri",
+  "description": [
+    "Train Signals split your tracks into sections to keep trains from crashing into each other.",
+    "",
+    "Yollarınız boyunca sinyaller yerleştirin. Otomatik trenlere ilerideki bölümün boş olup olmadığını veya başka bir trenin zaten orada olup olmadığını söylerler."
+  ],
+  "icon": "create:track_signal",
+  "x": 10.5,
+  "y": 26,
+  "deps": {
+    "all": [
+      "create/locomotives_and_trains"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:track_signal",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:electron_tube",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "create:nixie_tube",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

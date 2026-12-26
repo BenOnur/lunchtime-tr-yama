@@ -1,0 +1,54 @@
+{
+  "title": "Dreadbow ve Karanlığın Pelerini",
+  "description": [
+    "Gölge İpekini örmek için Saf Karanlık, Koyu Paçavralar ve Güve Tozu'nu birleştirin.",
+    "",
+    "Shadow Silk, Pure Darkness ve Vesper Wings, hedefe ok yağmuru yağdıran §5Dreadbow§r'u oluşturur. Gölge İpek ve Gizli Mücevher, Karanlığın Başlığını ve Pelerini'ni oluşturur. Her ikisini de giyin ve bir metreyi şarj etmek için karanlıkta kalın, ardından on saniye boyunca hızlı uçun."
+  ],
+  "icon": "alexscaves:dreadbow{Damage:0}",
+  "x": 6,
+  "y": 12,
+  "deps": {
+    "all": [
+      "alex_cave/the_forsaken"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "alexscaves:dreadbow",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "alexscaves:hood_of_darkness",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "alexscaves:cloak_of_darkness",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:seeking_arrow",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "alexscaves:dark_tatters",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 500
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}

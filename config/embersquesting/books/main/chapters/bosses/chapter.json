@@ -1,0 +1,19 @@
+{
+  "title": "§4Patronlar §c& §6Ödüller§r",
+  "icon": "minecraft:dragon_head",
+  "order": 13,
+  "scope": "team",
+  "tags": [
+    "combat",
+    "bosses",
+    "challenge"
+  ],
+  "world_reveal": false,
+  "world_toggle": true,
+  "group": "lunch_butt",
+  "defaults": {
+    "progression": "linear"
+  },
+  "world": "eqpack:lush",
+  "style": "world"
+}

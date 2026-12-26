@@ -1,0 +1,39 @@
+{
+  "title": "Şaftlar",
+  "description": [
+    "Şaftlar, dönüşü düz bir çizgide göndermenin en basit yoludur.",
+    "",
+    "Fabrikanız genelinde güç taşımak için Şaftları uçtan uca bağlayın. Ayrıca elektrik hatlarınızın düzgün görünmesi için üzerlerine muhafaza da takabilirsiniz."
+  ],
+  "icon": "create:shaft",
+  "x": 19,
+  "y": 14,
+  "deps": {
+    "all": [
+      "create/andesite_alloy"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:shaft",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:cogwheel",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "create:andesite_alloy",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

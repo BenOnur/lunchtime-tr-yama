@@ -1,0 +1,57 @@
+{
+  "title": "Giyinme ve Oyma",
+  "description": [
+    "Got a carcass? Here's how to butcher it:",
+    "",
+    "• §6Asın:§r Karkaslı bir Kancaya sağ tıklayın.",
+    "• §6Boşaltın:§r Kanı boşaltmak için satırınızla sağ tıklayın.",
+    "• §6Kasaplayın:§r Onu kesmek için satırı kullanmaya devam edin.",
+    "",
+    "Çoğu karkasın derisini çıkarmak için Deri Yüzme Bıçağı'na da ihtiyacı vardır. İsterseniz suyu süzülmüş bir karkası kırıp bunun yerine Kasap Masasında kesebilirsiniz."
+  ],
+  "icon": "butchery:oak_butchers_table",
+  "x": 7,
+  "y": 2,
+  "deps": {
+    "all": [
+      "farming_and_feasts/the_butcher_s_trade"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "butchery:iron_skinning_knife",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "item": "butchery:oak_butchers_table",
+      "type": "item"
+    },
+    {
+      "item": "butchery:cow_carcass",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "butchery:raw_ribeye_steak",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "butchery:animal_fat",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "farmersdelight:flint_knife",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 75
+    }
+  ],
+  "shape": "rsquare"
+}

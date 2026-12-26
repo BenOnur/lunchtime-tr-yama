@@ -1,0 +1,41 @@
+{
+  "title": "Elitra",
+  "description": [
+    "Grubunuz Grand Restaurant'ı açtığında kilidi açılır.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "minecraft:elytra",
+  "x": 12,
+  "y": 21.5,
+  "deps": {
+    "all": [
+      "grand_opening/tier_3_grand_restaurant"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:crown",
+      "count": 4,
+      "mode": "consume",
+      "title": "Pay 4 Crowns"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:elytra"
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Gölge Glaive",
+  "description": [
+    "Shadow Glaive'de 8 adet glaive yükü bulunur. Bunu kullanmak yakındaki hedefler arasında seken bir tane fırlatır.",
+    "",
+    "Kullanılmış yükler bir süre sonra kendiliğinden geri gelir. Başka bir yetenek, yakındaki çeteleri kesen bir testere çağırmak için 8 yeteneğin tamamını aynı anda kullanır."
+  ],
+  "icon": "relics:shadow_glaive",
+  "x": 1,
+  "y": 7,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:shadow_glaive",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    },
+    {
+      "table": "relic_cache",
+      "type": "table"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

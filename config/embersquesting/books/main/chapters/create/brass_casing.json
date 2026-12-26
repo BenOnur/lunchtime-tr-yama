@@ -1,0 +1,46 @@
+{
+  "title": "Pirinç Muhafaza",
+  "description": [
+    "Pirinç Muhafaza yapmak için soyulmuş bir kütüğe veya §6Pirinç Külçe ile soyulmuş tahtaya sağ tıklayın.",
+    "",
+    "Mekanik Kollar, Mekanik Ustalar, Sıralı Vites Değiştirmeler, Akıllı Gözlemciler ve Ekran Bağlantıları gibi gelişmiş parçalar için Pirinç Muhafazaya ihtiyacınız olacak.",
+    "",
+    "§7İşler: Mühendis 10.§r'ye ihtiyaç var"
+  ],
+  "icon": "create:brass_casing",
+  "x": 8.5,
+  "y": 5.5,
+  "deps": {
+    "all": [
+      "create/brass_alloying"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:brass_casing",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:brass_sheet",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "create:electron_tube",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "optional": true,
+  "size": 1.5,
+  "shape": "circle",
+  "tags": [
+    "optional"
+  ]
+}

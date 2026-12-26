@@ -1,0 +1,44 @@
+{
+  "title": "Mum Golemi",
+  "description": [
+    "Beekeeper 5'te mumların kilidi açılır.",
+    "",
+    "Arıcı, Golem Overhaul'dan §6Candle Golem Block§r ile §620§r'da zirveye çıkıyor. Sağ tıkladığınızda Mum Golemi olarak canlanır."
+  ],
+  "icon": "golemoverhaul:candle_golem_block",
+  "x": 6,
+  "y": 12,
+  "deps": {
+    "all": [
+      "beekeeper_hives"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "golemoverhaul:candle_golem_block"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:cog"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:honeycomb",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "diamond",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "beekeeper"
+  ]
+}

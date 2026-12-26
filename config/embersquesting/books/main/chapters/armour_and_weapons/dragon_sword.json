@@ -1,0 +1,35 @@
+{
+  "title": "Ejderha Kılıcı",
+  "description": [
+    "Bunu yapmak için Demirci Masasında Ejderha Pulu ile Netherite Kılıcını yükseltin. Ayrıca bir Netherite Yükseltme şablonuna da ihtiyacınız olacak.",
+    "",
+    "Ejderha Kılıcı Netherite Kılıcından biraz daha sert vurur ve daha uzun sürer."
+  ],
+  "icon": "dragonloot:dragon_sword{Damage:0}",
+  "x": 7,
+  "y": 14,
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "dragonloot:dragon_sword",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "dragonloot:dragon_scale",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:experience_bottle",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare"
+}

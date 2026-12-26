@@ -1,0 +1,36 @@
+{
+  "title": "Hiçlik Demirhanesi",
+  "description": [
+    "Tıpkı Infernal Forge gibi Void Forge da kazma görevi gören bir çekiç silahıdır. Bunun bir End teması var."
+  ],
+  "icon": "cataclysm:void_forge",
+  "x": 3,
+  "y": 8,
+  "deps": {
+    "all": [
+      "armour_and_weapons/infernal_forge"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "cataclysm:void_forge",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "cataclysm:void_core",
+      "type": "item"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:ender_pearl",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 350
+    }
+  ],
+  "shape": "rsquare"
+}

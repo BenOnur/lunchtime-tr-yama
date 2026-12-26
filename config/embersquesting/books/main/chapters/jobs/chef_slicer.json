@@ -1,0 +1,39 @@
+{
+  "title": "Otomatik Mutfak",
+  "description": [
+    "§6Chef 35§r'da Slice & Dice'tan §6Slicer§r'ı oluşturabilirsiniz. Bıçaklarınızı Create kurulumunda kullanır, böylece kesme tahtası hazırlığınız kendi başına gerçekleşir.",
+    "",
+    "Şef, tam bir şef kıyafeti yapabileceğiniz 45'e kadar çıkıyor."
+  ],
+  "icon": "sliceanddice:slicer",
+  "x": 4,
+  "y": 8,
+  "deps": {
+    "all": [
+      "chef_grill"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "sliceanddice:slicer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:cog"
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "diamond",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "chef"
+  ]
+}

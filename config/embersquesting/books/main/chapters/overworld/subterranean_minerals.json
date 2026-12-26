@@ -1,0 +1,45 @@
+{
+  "title": "Yeraltı Mineralleri",
+  "description": [
+    "Derin mağaraları keşfederken bu özel minerallere dikkat edin:",
+    "",
+    "• §bRaw Manyetit:§r Onu `Y = -58` ve `Y = 50` arasındaki kristal jeotların içinde bulacaksınız. Bunu Öğe Mıknatısları, Manyetik Pusulalar ve Mıknatıs Taşları üretmek için kullanabilirsiniz.",
+    "• §cKaba Cinnabar:§r Ana kaya yakınındaki derin damarlarda, `Y = -59` civarında bulacaksınız. Redstone Dust için bileytaşı üzerinde parlatın veya Create'in Kum Kağıdını kullanarak Item Magnets ve Mıknatıs Taşlarına giden Cinnabar'ı elde edin."
+  ],
+  "icon": "spelunkery:raw_magnetite",
+  "x": 5,
+  "y": 1,
+  "deps": {
+    "all": [
+      "overworld/into_the_depths"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "spelunkery:raw_magnetite",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "spelunkery:rough_cinnabar",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "spelunkery:magnetic_compass",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

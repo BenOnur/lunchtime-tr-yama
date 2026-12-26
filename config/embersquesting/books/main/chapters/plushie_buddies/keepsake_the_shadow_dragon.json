@@ -1,0 +1,35 @@
+{
+  "title": "§6Hatıra: Gölge Ejderha§r",
+  "description": [
+    "Bunu The End'de Ender Dragon'u yendiğiniz için alırsınız.",
+    "Sütunlar tırmandı, kristaller fırladı, ejderha düştü. Artık tamamen zararsız, cep boyutunda bir ejderhayı yatak odanızın rafında tutabilirsiniz.",
+    "",
+    "§dKeepsake Ödülü§r: Tek seferlik bölüm koleksiyonu."
+  ],
+  "icon": "plushie_buddies:plushie_enderdragon",
+  "x": 9,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "the_end/the_ender_dragon"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Claim Keepsake"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_enderdragon",
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}

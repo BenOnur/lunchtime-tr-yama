@@ -1,0 +1,42 @@
+{
+  "title": "Buhar Gücü",
+  "description": [
+    "Çıkış ağızları ve öğe tahliyeleri 10'da açılır. §6Engineer 15§r'da su çarklarından büyük bir adım olan §6Steam Engine§r'ı inşa edebilirsiniz."
+  ],
+  "icon": "create:steam_engine",
+  "x": 20,
+  "y": 2,
+  "deps": {
+    "all": [
+      "engineer_copper"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:steam_engine"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "create:fluid_pipe",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 150
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 3
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "engineer"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Mekanik Testereler",
+  "description": [
+    "§6Mekanik Testere, dönerken ağaçları keser ve taşları keser.",
+    "",
+    "Yukarıya doğru baktığında, kemerdeki kütükler gibi kendisine gönderilen öğeleri keser. Yan tarafa baktığında önündeki ağacı keser. Hareket halindeyken karşılaştığı her ağacı keser."
+  ],
+  "icon": "create:mechanical_saw",
+  "x": 4.5,
+  "y": 12.5,
+  "deps": {
+    "all": [
+      "create/andesite_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:mechanical_saw",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:andesite_alloy",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:oak_log",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

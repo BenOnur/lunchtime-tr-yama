@@ -1,0 +1,52 @@
+{
+  "title": "Sulama ve Hayvan Bakımı",
+  "description": [
+    "Sağlıklı çiftliklerin temiz suya ve çok fazla bakıma ihtiyacı vardır. İşte yardımcı olan şey:",
+    "",
+    "• §6Su Fıskiyesi:§r Bu, etrafındaki tarım arazilerinin sulanmasını sağlar, böylece sudan uzak tarım yapabilirsiniz.",
+    "• §6Besleme Teknesi:§r Yemle doldurun, yakındaki hayvanlar yemek için yürüyecektir.",
+    "• §6Tavuk Kümesi:§r Bu, tavuklarınıza bir yuva sağlar ve yumurtalarını saklar.",
+    "",
+    "İşler: Chicken Coop'un Rancher 5'e ihtiyacı var; Besleme Oluğunun Rancher 10'a ihtiyacı var; Su Fıskiyesinin Çiftçi 25'e ihtiyacı var."
+  ],
+  "icon": "farm_and_charm:water_sprinkler",
+  "x": 8,
+  "y": 12,
+  "deps": {
+    "all": [
+      "farming_and_feasts/farm_and_charm_countryside"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "farm_and_charm:water_sprinkler",
+      "type": "item"
+    },
+    {
+      "item": "farm_and_charm:feeding_trough",
+      "type": "item"
+    },
+    {
+      "item": "farm_and_charm:chicken_coop",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:bone_meal",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "minecraft:hay_block",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "circle",
+  "optional": true
+}

@@ -1,0 +1,200 @@
+{
+  "title": "Öğle Yemeği Efsanesi",
+  "description": [
+    {
+      "type": "label",
+      "text": "§6§lThe Final Course§r",
+      "align": "center",
+      "scale": 1.15
+    },
+    "Restoranınızı tüm dünya tanıyor. Her mutfaktan özel bir yemekle tam servisli bir yemek servis edin ve en zorlu patronları yendiğinizi kanıtlayın.",
+    "",
+    "İhtiyaçlar: Ender Muhafızı, Ignis, Netherite Canavarlığı ve İlkel Mağaralara bir gezi.",
+    "",
+    "İşler: Kırmızı şarabın Fermantasyon Fıçısı'na ihtiyacı var (Barmen 15)."
+  ],
+  "icon": "minecraft:golden_shovel",
+  "x": 12,
+  "y": 0,
+  "deps": {
+    "all": [
+      "grand_opening/tier_3_grand_restaurant",
+      "bosses/the_ender_guardian",
+      "bosses/ignis",
+      "bosses/the_netherite_monstrosity",
+      "alex_cave/the_primordial_caves"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:sun",
+      "count": 1,
+      "mode": "consume",
+      "title": "Pay 1 Sun"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "consume",
+      "title": "Farmer's Delight: Roast Chicken",
+      "item": "farmersdelight:roast_chicken"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "consume",
+      "title": "Kaleidoscope: Braised Beef Rice Bowl",
+      "item": "kaleidoscope_cookery:braised_beef_rice_bowl"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "consume",
+      "title": "Bakery: Strawberry Cake",
+      "item": "bakery:strawberry_cake"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "consume",
+      "title": "Pizza Delight: Pizza",
+      "item": "pizzadelight:pizza"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "consume",
+      "title": "Starcatcher: any rare dish",
+      "tag": "starcatcher_delight:rare_dishes"
+    },
+    {
+      "type": "item",
+      "count": 1,
+      "mode": "consume",
+      "title": "Vinery: red wine",
+      "tag": "vinery:red_wine"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:golden_shovel",
+      "components": "{display:{Name:'{\"text\":\"Lunchtime Legend\\'s Ladle\",\"color\":\"gold\",\"italic\":false}'},Enchantments:[{id:\"minecraft:unbreaking\",lvl:3s}]}"
+    },
+    {
+      "type": "item",
+      "item": "plushie_buddies:plushie_sniffer"
+    },
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:netherite_backpack"
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "type": "item",
+          "item": "relics:magic_mirror"
+        },
+        {
+          "type": "item",
+          "item": "relics:ice_skates"
+        },
+        {
+          "type": "item",
+          "item": "relics:roller_skates"
+        },
+        {
+          "type": "item",
+          "item": "relics:amphibian_boot"
+        },
+        {
+          "type": "item",
+          "item": "relics:aqua_walker"
+        },
+        {
+          "type": "item",
+          "item": "relics:magma_walker"
+        },
+        {
+          "type": "item",
+          "item": "relics:holy_locket"
+        },
+        {
+          "type": "item",
+          "item": "relics:bastion_ring"
+        },
+        {
+          "type": "item",
+          "item": "relics:enders_hand"
+        },
+        {
+          "type": "item",
+          "item": "relics:midnight_robe"
+        },
+        {
+          "type": "item",
+          "item": "relics:space_dissector"
+        },
+        {
+          "type": "item",
+          "item": "relics:shadow_glaive"
+        },
+        {
+          "type": "item",
+          "item": "relics:blazing_flask"
+        },
+        {
+          "type": "item",
+          "item": "relics:elytra_booster"
+        },
+        {
+          "type": "item",
+          "item": "relics:spore_sack"
+        },
+        {
+          "type": "item",
+          "item": "relics:hunter_belt"
+        },
+        {
+          "type": "item",
+          "item": "relics:drowned_belt"
+        },
+        {
+          "type": "item",
+          "item": "relics:arrow_quiver"
+        },
+        {
+          "type": "item",
+          "item": "relics:wool_mitten"
+        },
+        {
+          "type": "item",
+          "item": "relics:ice_breaker"
+        },
+        {
+          "type": "item",
+          "item": "relics:chorus_inhibitor"
+        },
+        {
+          "type": "item",
+          "item": "relics:spatial_sign"
+        },
+        {
+          "type": "item",
+          "item": "relics:leather_belt"
+        }
+      ]
+    },
+    {
+      "type": "xp",
+      "levels": 30
+    }
+  ],
+  "shape": "star",
+  "size": 2.5,
+  "tags": [
+    "challenge"
+  ]
+}

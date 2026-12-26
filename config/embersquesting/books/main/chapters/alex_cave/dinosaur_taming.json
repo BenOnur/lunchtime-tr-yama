@@ -1,0 +1,65 @@
+{
+  "title": "Dinozor Ehlileştirme",
+  "description": [
+    "İlkel Mağaralardaki yaban hayatını evcilleştirmek biraz sabır ve doğru beslenmeyi gerektirir.",
+    "",
+    "Grottoceratops, Kıvırcık Eğrelti Otu yedikten sonra Fiddlehead'ler yetiştirir. Sakin Salata yapmak için Ağaç Yıldızı, Çam Fıstığı ve bir kase ile Fiddleheads yapın.",
+    "",
+    "Bir Tremorsaurus'u evcilleştirmek için, onu İlkel Sopa ile sersemletin, ardından onu Sakin Salata ile besleyin. Sinirli bir şekilde uyanır, bu yüzden birkaç deneme gerekir.",
+    "",
+    "Bir Relicheirus Primordial Çorbası besleyin ve etrafındaki ağaçları devirir."
+  ],
+  "icon": "alexscaves:serene_salad",
+  "x": 7,
+  "y": 3,
+  "deps": {
+    "all": [
+      "alex_cave/the_primordial_caves"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "alexscaves:primitive_club",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:serene_salad",
+      "type": "item"
+    },
+    {
+      "advancement": "alexscaves:alexscaves/tame_tremorsaurus",
+      "type": "advancement",
+      "title": "Tame a Tremorsaurus",
+      "icon": "alexscaves:cave_painting_footprint"
+    },
+    {
+      "advancement": "alexscaves:alexscaves/feed_relicheirus",
+      "type": "advancement",
+      "title": "Feed Primordial Soup to a Relicheirus",
+      "icon": "alexscaves:primordial_soup"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:dinosaur_nugget",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:lead",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:saddle",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Kedi Terliği",
+  "description": [
+    "Creeper'lar kedilerden korkar ve Kitty Slippers sizin de onlardan biri olduğunuzu düşünmelerini sağlar.",
+    "",
+    "While you wear them, creepers stay away from you instead of running at you to explode."
+  ],
+  "icon": "artifacts:kitty_slippers",
+  "x": 14.5,
+  "y": 10.5,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:kitty_slippers",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "table",
+      "table": "relic_cache"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

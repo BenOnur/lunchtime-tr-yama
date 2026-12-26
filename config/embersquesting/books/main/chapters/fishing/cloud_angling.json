@@ -1,0 +1,47 @@
+{
+  "title": "Bulutta Balık Tutma",
+  "description": [
+    "Yes, you really can fish in the sky!",
+    "",
+    "Bulut yüzgeçleri, Overworld'de 'Y = 200'ün üzerinde açık havada ısırırlar. Cloud Bobber yer çekimini göz ardı eder, bu nedenle onu kullandığınız yerde kalır. Efsanevi Yem, Cloudfin'lerin ısırma olasılığını artırır."
+  ],
+  "icon": "starcatcher:cloudfin",
+  "x": 8,
+  "y": 6,
+  "deps": {
+    "all": [
+      "fishing/starcatcher_rod"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:cloudfin",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher:cloud_bobber",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:feather",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "numismatics:sprocket",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "optional": true,
+  "shape": "pentagon",
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "title": "§6Hatıra: Lav Gezgini§r",
+  "description": [
+    "Bunu Nether'da Magma Denizlerinde Sörf Yapmayı bitirdiğinizde alırsınız.",
+    "Lav denizleri sizi yavaşlatmadı! Yolgezer'leri lavların üzerinde sürmek için bir Eyer ve bir Sopanın Üzerindeki Çarpık Mantar'ı aldınız. İşte sıcağa aldırış etmeyen bir Yolgezer dostum.",
+    "",
+    "§dKeepsake Ödülü§r: Tek seferlik bölüm koleksiyonu."
+  ],
+  "icon": "plushie_buddies:plushie_strider",
+  "x": 7,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "the_nether/straddleboards_and_the_warped_mosco"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Claim Keepsake"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_strider",
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}

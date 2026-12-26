@@ -1,0 +1,41 @@
+{
+  "title": "Demir Zırh",
+  "description": [
+    "Demir zırh, canavarlara ve mağara tehlikelerine karşı ilk gerçek korumanızdır.",
+    "",
+    "Düzenli bir demir külçe kaynağına sahip olduğunuzda tam bir set yapın. Sizi öldürebilecek iskelet darbeleri küçük çizikler gibi hissedeceksiniz."
+  ],
+  "icon": "minecraft:iron_chestplate{Damage:0}",
+  "x": 1,
+  "y": 22,
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "minecraft:iron_chestplate",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:iron_nugget",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "minecraft:leather",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:chain",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

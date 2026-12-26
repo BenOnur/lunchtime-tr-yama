@@ -1,0 +1,48 @@
+{
+  "title": "Cep Pistonu",
+  "description": [
+    "Cep Pistonu, saldırılarınızın düşmanları daha da geriye savurmasını sağlar.",
+    "",
+    "Sürüngenleri ve zombileri vurarak onları geri püskürtün ve sizden uzak tutun."
+  ],
+  "icon": "artifacts:pocket_piston",
+  "x": 17,
+  "y": 2,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:pocket_piston",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "spelunkery:glowstick",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:coal",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

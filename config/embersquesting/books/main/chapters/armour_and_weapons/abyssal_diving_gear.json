@@ -1,0 +1,49 @@
+{
+  "title": "Abisal Dalış Takımı",
+  "description": [
+    "Dalış Donanımı nefes almanıza ve su altında hareket etmenize olanak tanır, böylece Abisal Uçurum çok daha az korkutucu olur.",
+    {
+      "items": [
+        "alexscaves:diving_helmet",
+        "alexscaves:diving_chestplate",
+        "alexscaves:diving_leggings",
+        "alexscaves:diving_boots"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "alexscaves:diving_chestplate{Damage:0}",
+  "x": 7,
+  "y": 26,
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "alexscaves:diving_chestplate",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:bioluminescent_torch",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "alexscaves:pearl",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:prismarine_crystals",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare"
+}

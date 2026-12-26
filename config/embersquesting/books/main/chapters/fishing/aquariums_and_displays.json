@@ -1,0 +1,50 @@
+{
+  "title": "Akvaryumlar ve Sergilemeler",
+  "description": [
+    "En iyi avlarınızı canlı tutmak ister misiniz? İşte nasıl:",
+    "",
+    "• §6Canlı balık:§r Ölü balık yerine bir kova balık yakalamak için yem olarak bir kova kullanın.",
+    "• §6Akvaryum:§r En sevdiğiniz balığı cam bir Akvaryumda sergileyin.",
+    "• §6Yıldız Avcısı Ekranı:§r Yıldız Avcısı Kılavuzunuzu ve yakaladığınız balıkları üzerine koyun."
+  ],
+  "icon": "starcatcher:aquarium",
+  "x": 3,
+  "y": 5,
+  "deps": {
+    "all": [
+      "fishing/tackle_boxes_and_angler_gear"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:aquarium",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:display",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:sand",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "minecraft:sea_pickle",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:kelp",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

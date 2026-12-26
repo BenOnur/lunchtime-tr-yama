@@ -1,0 +1,42 @@
+{
+  "title": "Şarapçı",
+  "description": [
+    "Bartender 10'da meyve preslerinin kilidi açılır. §6Bartender 15§r'de, preslenmiş meyve suyunu şaraba dönüştürmek için Vinery'nin §6Fermentasyon Fıçısını ve ayrıca kokteyl hazırlamak için bir Shaker'ı inşa edebilirsiniz."
+  ],
+  "icon": "vinery:fermentation_barrel",
+  "x": 6,
+  "y": 10,
+  "deps": {
+    "all": [
+      "bartender_keg"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "vinery:fermentation_barrel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "vinery:wine_bottle",
+      "count": 6
+    },
+    {
+      "type": "xp",
+      "points": 150
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 3
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "bartender"
+  ]
+}

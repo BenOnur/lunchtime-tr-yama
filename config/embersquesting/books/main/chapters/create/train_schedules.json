@@ -1,0 +1,42 @@
+{
+  "title": "Tren Seferleri",
+  "description": [
+    "§6Tren Takvimi§r, trenlerinizin bir oyuncunun aracını sürmesine gerek kalmadan rotalarını kendi başlarına yönetmesine olanak tanır.",
+    "",
+    "Durakları, ne kadar süre bekleneceğini ve hangi kargonun bekleneceğini ayarlayın, ardından programı sürücüye verin. Tren Kontrollerinin önünde oturan herhangi bir mafya veya Blaze Burner araba kullanabilir."
+  ],
+  "icon": "create:schedule",
+  "x": 11.5,
+  "y": 26,
+  "deps": {
+    "all": [
+      "create/locomotives_and_trains"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:schedule",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:display_board",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "create:display_link",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

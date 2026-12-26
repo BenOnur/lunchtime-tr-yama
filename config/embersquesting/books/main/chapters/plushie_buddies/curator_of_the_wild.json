@@ -1,0 +1,54 @@
+{
+  "title": "§a Wild§r'ın Küratörü",
+  "description": [
+    "15 Seçilmiş Koleksiyonluk takasın tümünü tamamlayın",
+    "15 başlangıç ​​peluş alışverişinin hepsi bu kadar!",
+    "",
+    "Rahat çiftlik koyunlarından plaj kaplumbağalarına kadar tüm ahır ekibini takas ettiniz. Artık temel bilgiler tamamlandığı için §bNadir Buluntular (Kademe 2)§r açıldı. Mağaralara gitme ve mafya eşyalarını takas etme zamanı."
+  ],
+  "icon": "minecraft:emerald",
+  "x": 2,
+  "y": 18,
+  "deps": {
+    "all": [
+      "plushie_buddies/buzzy_bee_exchange",
+      "plushie_buddies/clucky_chick_exchange",
+      "plushie_buddies/muddy_piglet_exchange",
+      "plushie_buddies/fluffy_lamb_exchange",
+      "plushie_buddies/hopping_hare_exchange",
+      "plushie_buddies/woodland_fox_exchange",
+      "plushie_buddies/swamp_croaker_exchange",
+      "plushie_buddies/tidepool_squid_exchange",
+      "plushie_buddies/bioluminescent_squid_exchange",
+      "plushie_buddies/sandy_shore_turtle_exchange",
+      "plushie_buddies/lush_cave_axolotl_exchange",
+      "plushie_buddies/wave_dancer_dolphin_exchange",
+      "plushie_buddies/jungle_macaw_exchange",
+      "plushie_buddies/lazy_panda_exchange",
+      "plushie_buddies/mountain_goat_exchange"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Tier 1 Mastery"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "gentleseasons:painting_fitzgerald_small"
+    },
+    {
+      "type": "item",
+      "item": "farmersdelight:apple_pie"
+    },
+    {
+      "type": "xp",
+      "levels": 3
+    }
+  ],
+  "lines_in": "hover",
+  "size": 1.5,
+  "shape": "rsquare"
+}

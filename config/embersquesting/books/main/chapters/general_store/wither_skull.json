@@ -1,0 +1,41 @@
+{
+  "title": "Solmuş İskelet Kafatası",
+  "description": [
+    "Grubunuz Grand Restaurant'ı açtığında kilidi açılır.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "minecraft:wither_skeleton_skull",
+  "x": 10,
+  "y": 23.5,
+  "deps": {
+    "all": [
+      "grand_opening/tier_3_grand_restaurant"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:crown",
+      "count": 1,
+      "mode": "consume",
+      "title": "Pay 1 Crown"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:wither_skeleton_skull"
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

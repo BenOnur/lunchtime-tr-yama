@@ -1,0 +1,64 @@
+{
+  "title": "İlk Sırt Çantanız",
+  "description": [
+    {
+      "align": "center",
+      "color": "#C19A6B",
+      "text": "§6§lSophisticated Backpacks — Wearable Utility",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    "Sırt çantası, erkenden oluşturabileceğiniz en kullanışlı şeylerden biridir. İşte yapabilecekleri:",
+    "",
+    "• §6Herhangi bir yerde açın:§r Antika yuvanıza takın ve açmak için §bB§r (varsayılan tuş ataması) tuşuna basın. Hotbar'ınıza koymanıza gerek yok.",
+    "• §6Bunu sandık olarak kullanın:§r Taşınabilir bir sandık olarak yere yerleştirmek için gizlice sağ tıklayın.",
+    "• §6Yükseltin:§r Daha fazla envanter alanı ve yükseltme yuvaları için Bakır, Demir, Altın ve Elmas katmanlarında yukarı taşıyın.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "sophisticatedbackpacks:backpack",
+        "sophisticatedbackpacks:iron_backpack",
+        "sophisticatedbackpacks:gold_backpack",
+        "sophisticatedbackpacks:diamond_backpack"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "sophisticatedbackpacks:backpack",
+  "x": 13,
+  "y": 1,
+  "tasks": [
+    {
+      "item": "sophisticatedbackpacks:backpack",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:leather",
+      "type": "item",
+      "count": 6
+    },
+    {
+      "item": "minecraft:string",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "sophisticatedbackpacks:upgrade_base",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "hexagon"
+}

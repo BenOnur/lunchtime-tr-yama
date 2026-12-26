@@ -1,0 +1,41 @@
+{
+  "title": "Sırt Çantası Yığını Yükseltmesi I",
+  "description": [
+    "Grubunuz Bistro'yu açtığında kilidi açılır.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "sophisticatedbackpacks:stack_upgrade_tier_1",
+  "x": 4,
+  "y": 12.5,
+  "deps": {
+    "all": [
+      "grand_opening/tier_2_bistro"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:cog",
+      "count": 4,
+      "mode": "consume",
+      "title": "Pay 4 Cogs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:stack_upgrade_tier_1"
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

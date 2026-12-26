@@ -1,0 +1,44 @@
+{
+  "title": "Peynirci",
+  "description": [
+    "§6Rancher 20§r'da Meadow'dan §6Peynir Presi§r'yi oluşturabilir ve sütünüzü peynire dönüştürebilirsiniz.",
+    "",
+    "Rancher 35, süslü peynirleri ekler: ametist, çarpık ve bufalo peyniri ve ayrıca fıçıda olgunlaştırılan peynirler."
+  ],
+  "icon": "meadow:cheese_form",
+  "x": 6,
+  "y": 4,
+  "deps": {
+    "all": [
+      "rancher_feeding_time"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "meadow:cheese_form"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "meadow:alpine_salt",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 150
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 3
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "rancher"
+  ]
+}

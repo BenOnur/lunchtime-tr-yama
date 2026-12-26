@@ -1,0 +1,58 @@
+{
+  "title": "Mekanik Arnavut Kaldırımı Jeneratörü",
+  "description": [
+    "§6Mekanik Arnavut Kaldırımı Jeneratörü§r bir su kovası ve bir lav kovasından oluşur. Bundan sonra tek ihtiyacı olan koşmak için rotasyondur.",
+    "",
+    "Ne yaptığını seçmek için bir taş türüyle tıklayın: arnavut kaldırımı, taş, bazalt, kireçtaşı veya cüruf.",
+    "",
+    "Ne kadar hızlı dönerse o kadar hızlı taş yapar. Depoya veya Kırma Çarklarına göndermek için taşı bir huni veya oluk ile dışarı çekin.",
+    "",
+    "Küçük bir uyarı: Bu makine, doğru kurulmadığı takdirde çok fazla gecikmeye neden olabilir. Tam hızda (256 devir/dakika) saniyede 640 taş üretir; bu, sıradan parke taşı jeneratörlerinden çok daha fazladır. Jeneratörün içinde yalnızca 256 taş bulunur, bu nedenle asla kendi kendine dökülmez. Sorun, Huni veya Kanalın taşı bir bant üzerine veya gidecek hiçbir yeri olmayan açık bir yere çekmesiyle başlar. Düşen her parça yerdeki bir eşyaya dönüşüyor ve bu da hızla binlerce eşyanın yığılmasına dönüşebiliyor.",
+    "",
+    "İşlerin sorunsuz ilerlemesini sağlamak için ihtiyacınız olan şeyler:",
+    "• Depolama: Taşı her zaman doğrudan Sandık veya Eşya Kasası gibi bir konteynere gönderin. Kayışın açıkta bitmesine asla izin vermeyin.",
+    "• Sınırlayıcı: Bu depolama birimine bir Eşik Anahtarı koyun. Dolduğunda, jeneratörü durdurmak için anahtarın bir Debriyaja güç vermesini sağlayın veya çekmeyi durduracak şekilde Huniye güç verin.",
+    "• Hız: Yalnızca ihtiyacınız olduğu kadar hızlı döndürün. Yavaş bir jeneratör bile bol miktarda taş üretir.",
+    "",
+    "İşler: Mekanik Jeneratörün Miner 20'ye ihtiyacı var. Bu işe sahip biri bunu sizin için yapabilir."
+  ],
+  "icon": "createcobblestone:mechanical_generator",
+  "x": 13,
+  "y": 19,
+  "deps": {
+    "all": [
+      "create/getting_started_with_create"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "createcobblestone:mechanical_generator",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:large_cogwheel",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "create:gearbox",
+      "type": "item"
+    },
+    {
+      "item": "create:speedometer",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "hexagon",
+  "size": 1.25
+}

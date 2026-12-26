@@ -1,0 +1,42 @@
+{
+  "title": "Quadrokopter",
+  "description": [
+    "§6Quadrocopter§r havada süzülen ve dik bir şekilde havalanan çevik bir uçaktır.",
+    "",
+    "Motor envanterine kömür veya diğer fırın yakıtını koyun ve havalanmak için §eSpace§r'ı basılı tutun. Yüksek binaları kontrol etmek veya fabrikanıza yukarıdan bakmak için mükemmeldir.",
+    "",
+    "İşler: Quadrocopter'in Explorer 30'a ihtiyacı var. Bu işi yapan biri bunu sizin için de yapabilir."
+  ],
+  "icon": "immersive_aircraft:quadrocopter",
+  "x": 1,
+  "deps": {
+    "all": [
+      "transportation/the_gyrodyne"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "immersive_aircraft:quadrocopter",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:iron_sheet",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:coal",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare",
+  "y": 0,
+  "optional": true
+}

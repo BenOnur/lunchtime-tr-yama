@@ -1,0 +1,51 @@
+{
+  "title": "Araştırma Masası",
+  "description": [
+    "Araştırma Masası, Kalıntılar modundan kaldırıldı. Bloğu artık adında öyle diyor.",
+    "",
+    "Bunun yerine, kalıntının kendisinden bir kalıntının seviyesini yükseltirsiniz. Araç ipucu, yetenekler için seviye atlama puanları harcadığınız araştırma ekranını açmak için hangi tuşa basmanız gerektiğini gösterir.",
+    "",
+    "§7Bir kalıntının araştırma ekranını açtıktan sonra bunu işaretleyin.§r"
+  ],
+  "icon": "relics:researching_table",
+  "x": 3.5,
+  "y": 8.5,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Open a relic's research screen"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:prismarine_crystals",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:sea_pickle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "size": 1.5,
+  "shape": "circle",
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "title": "Tremorzilla",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "alexscaves:tremorzilla",
+      "height": 130,
+      "scale": 18.0,
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "idle"
+    },
+    "Tektonik Parçalardan bir Tremorzilla Yumurtası, bir Ölümsüz Embriyo ve bir Tremorsaurus Yumurtası hazırlayın. Sadece nükleer bir patlamada yumurtadan çıkar. Tremorzilla'yı bol miktarda nükleer atıkla besleyerek evcilleştirin.",
+    "",
+    "Lütfen bunu kimsenin üssünden uzakta yapın.",
+    {
+      "type": "item",
+      "items": [
+        "alexscaves:uranium",
+        "alexscaves:uranium_shard"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "alexscaves:tremorzilla_egg",
+  "x": 4,
+  "y": 2,
+  "deps": {
+    "all": [
+      "alex_cave/the_hullbreaker",
+      "alex_cave/the_luxtructosaurus"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "alexscaves:tremorzilla_egg",
+      "type": "item"
+    },
+    {
+      "advancement": "alexscaves:alexscaves/hatch_tremorzilla_egg",
+      "type": "advancement",
+      "title": "Hatch a Tremorzilla Egg with a Nuclear Blast",
+      "icon": "alexscaves:tremorzilla_egg"
+    },
+    {
+      "advancement": "alexscaves:alexscaves/tame_tremorzilla",
+      "type": "advancement",
+      "title": "Tame a Tremorzilla with Waste Drums",
+      "icon": "alexscaves:waste_drum"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:waste_drum",
+      "type": "item",
+      "count": 6
+    },
+    {
+      "item": "alexscaves:uranium_rod",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 600
+    }
+  ],
+  "optional": true,
+  "shape": "star",
+  "tags": [
+    "boss",
+    "challenge",
+    "optional"
+  ]
+}

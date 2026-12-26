@@ -1,0 +1,116 @@
+{
+  "title": "Kırma Tekerlekleri",
+  "description": [
+    {
+      "type": "label",
+      "text": "§8§lIndustrial Crushing & Ore Processing",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#2C3E50"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "SSSSS",
+          "SSSSS",
+          "SSSSS"
+        ],
+        [
+          "     ",
+          "  D  ",
+          "     "
+        ],
+        [
+          "     ",
+          " W W ",
+          "     "
+        ],
+        [
+          "     ",
+          "  C  ",
+          "     "
+        ]
+      ],
+      "key": {
+        "S": "minecraft:stone_bricks",
+        "D": "create:depot",
+        "W": "create:crushing_wheel[axis=x]",
+        "C": "create:chute"
+      },
+      "height": 165,
+      "yaw": 225,
+      "pitch": -22,
+      "zoom": 1.0,
+      "interactive": true,
+      "materials": true,
+      "world_preview": true
+    },
+    "Kırma Taşları büyük öğütme taşlarıdır. Ham cevherler kırılmış cevher olarak çıkar ve bazen bir deneyim külçesi de elde edersiniz. Bunları nasıl ayarlayacağınız aşağıda açıklanmıştır:",
+    "",
+    "• İki tekerleği aralarında 1 blok boşluk olacak şekilde yerleştirin.",
+    "• Her iki tekerleğe de, birbirine bakan taraflar aşağı doğru boşluğa doğru dönecek şekilde güç verin.",
+    "• Yukarıdan eşya bırakın, kırılan eşyaları kemer veya Depo ile alttan yakalayın.",
+    "§e§lHazırlık:§r",
+    "Andezit alaşımı, kalaslar ve taş ile 21 yuva kullanan Mekanik Crafter ızgarasında Kırma Çarkları yaparsınız. Bir zanaat size her iki tekerleği de verir.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "create:crushing_wheel",
+        "create:crushed_raw_iron",
+        "minecraft:raw_iron",
+        "create:mechanical_crafter"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "create:crushing_wheel",
+  "x": 14.5,
+  "y": 6.5,
+  "deps": {
+    "all": [
+      "create/andesite_machinery"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:crushing_wheel",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:brass_casing",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "create:smart_chute",
+      "type": "item"
+    },
+    {
+      "item": "create:brass_tunnel",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

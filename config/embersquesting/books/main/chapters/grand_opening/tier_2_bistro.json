@@ -1,0 +1,92 @@
+{
+  "title": "2. Aşama: Bistro",
+  "description": [
+    "Söz ortalıkta dolaşıyor. Bir Bistro'nun yoğun saatler için daha süslü yiyeceklere, içecek bir şeylere ve bir Mekanik Zanaatkar'a ihtiyacı vardır.",
+    "",
+    "Açmadan önce Nether'ı ziyaret edin ve bir boss'u alt edin: Wither'ı veya herhangi bir Cataclysm boss'unu.",
+    "",
+    "Bistro'nun açılması, General Store'a büyülü kitaplar ve sırt çantası yükseltmeleri ekler.",
+    "",
+    "İşler: Kırmızı şarabın Fermentasyon Fıçısına (Barmen 15), bira Fıçısına (Barmen 5) veya Bira Üretim İstasyonuna (Barmen 25), Mekanik Zanaatkar Mühendisi 25'e ihtiyacı vardır. İşi olan bir parti üyesi yeterlidir.",
+    "",
+    "Helpful side quests: Arms & Armor (weapons and armour for the bosses), Bosses & Bounties, Farm & Feasts."
+  ],
+  "icon": "farmersdelight:roast_chicken",
+  "x": 6,
+  "y": 0,
+  "deps": {
+    "all": [
+      "grand_opening/tier_1_diner",
+      "the_nether/the_nether"
+    ],
+    "any": [
+      "the_nether/the_wither",
+      "bosses/ignited_revenant",
+      "bosses/ignited_berserker",
+      "bosses/the_coralssus",
+      "bosses/clawdian",
+      "bosses/aptrgangr",
+      "bosses/the_harbinger",
+      "bosses/the_netherite_monstrosity",
+      "bosses/the_warden"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:crown",
+      "count": 1,
+      "mode": "consume",
+      "title": "Pay 1 Crown"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "consume",
+      "title": "Serve 2 feasts",
+      "tag": "farmersdelight:feasts"
+    },
+    {
+      "type": "item",
+      "count": 16,
+      "mode": "consume",
+      "title": "Serve 16 meals",
+      "tag": "lunchtime:meals"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "consume",
+      "title": "Pour 2 bottles of red wine",
+      "tag": "vinery:red_wine"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "consume",
+      "title": "Pour 2 beers",
+      "tag": "lunchtime:beers"
+    },
+    {
+      "type": "item",
+      "item": "create:mechanical_crafter",
+      "title": "Own a Mechanical Crafter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:gold_backpack"
+    },
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:stack_upgrade_tier_1"
+    },
+    {
+      "type": "xp",
+      "levels": 15
+    }
+  ],
+  "shape": "gear",
+  "size": 2.0
+}

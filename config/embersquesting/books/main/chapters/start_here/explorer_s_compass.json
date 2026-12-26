@@ -1,0 +1,44 @@
+{
+  "title": "Kaşifin Pusulası",
+  "description": [
+    "Bir köy, ormanlık konak, kale veya antik kent mi bulmaya çalışıyorsunuz? §6Kaşif Pusulası§r size yolu gösterecektir.",
+    "",
+    "Elinizdeyken sağ tıklayın, istediğiniz yapıyı arayın ve başlat'a basın. İğne sizi doğrudan orayı işaret eder ve seyahat ederken mesafeyi ve koordinatları gösterir.",
+    "",
+    "§c§lDikkat:§r §6Alex'in Mağaraları§r biyomlarını bulamıyor. Bunlar yeraltı biyomları, yapılar değil, dolayısıyla arama asla bitmiyor. Bunun yerine Alex'in Mağaraları bölümündeki §6Cave Biyom Haritasını kullanın.",
+    "",
+    "§7İşler: Pusula üretimi Explorer 10.§r gerektirir"
+  ],
+  "icon": "explorerscompass:explorerscompass",
+  "x": 7,
+  "y": 5,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "explorerscompass:explorerscompass",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "waystones:return_scroll",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:bread",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare"
+}

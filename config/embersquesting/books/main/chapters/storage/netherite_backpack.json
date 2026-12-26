@@ -1,0 +1,42 @@
+{
+  "title": "Neterit Sırt Çantası",
+  "description": [
+    "§5Netherite Backpack§r, 120 envanter yuvası ve 7 yükseltme yuvasıyla alabileceğiniz en iyi sırt çantasıdır.",
+    "",
+    "Yanmaz ve aynı anda otomatik eritme, filtreleme, manyetik toplama ve işçilik için yeterli yükseltme odasına sahiptir."
+  ],
+  "icon": "sophisticatedbackpacks:netherite_backpack",
+  "x": 13,
+  "y": 3,
+  "deps": {
+    "all": [
+      "storage/your_first_backpack"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "sophisticatedbackpacks:netherite_backpack",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:netherite_scrap",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 250,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

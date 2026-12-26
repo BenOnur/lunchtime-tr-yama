@@ -1,0 +1,73 @@
+{
+  "title": "Kablolar ve Trimler",
+  "description": [
+    {
+      "align": "center",
+      "color": "#9E9E9E",
+      "text": "§7§lInventory Trims & Hidden Cabling",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    "§e§lExtending Your Storage Cleanly:§r",
+    "Depolama kablolarınızı gözden uzak tutmak mı istiyorsunuz? Her yerde borular görünmeden ayrı sandıkları birbirine bağlamak için Envanter Döşemelerini döşeme tahtalarınızın altına veya duvarların arkasına yerleştirin.",
+    "",
+    "• Trim bloğuna dokunan herhangi bir sandık doğrudan ağınıza bağlanır.",
+    "• Daha uzun mesafeler kat etmeniz gerektiğinde normal Envanter Kablolarını kullanın.",
+    "• Ahşap döşemeleriniz veya taş tuğlalarınızla uyum sağlayacak şekilde kaplamaları bir Boya Kiti ile bile boyayabilirsiniz.",
+    "",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "toms_storage:ts.trim",
+        "toms_storage:ts.inventory_cable",
+        "toms_storage:ts.paint_kit"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "toms_storage:ts.inventory_cable",
+  "x": 5,
+  "y": 5,
+  "deps": {
+    "all": [
+      "storage/storage_simplified"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "toms_storage:ts.inventory_cable",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "toms_storage:ts.trim",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "toms_storage:ts.inventory_cable",
+      "count": 16,
+      "type": "item"
+    },
+    {
+      "item": "toms_storage:ts.trim",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

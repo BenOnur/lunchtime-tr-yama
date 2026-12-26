@@ -1,0 +1,49 @@
+{
+  "title": "Karavan Tüccarı Lama Takası",
+  "description": [
+    "Nadir Tüccar Koleksiyonu",
+    "Gezgin Tüccarlar her zaman arkalarında tüküren lamalarla ortaya çıkarlar. Bu yakışıklı karavan Lamasını sahiplenmek için Mavi Halıyı, Kurşunları ve Zümrütleri verin.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_trader_lama",
+  "x": 25,
+  "y": 16.5,
+  "deps": {
+    "all": [
+      "plushie_buddies/curator_of_the_wild"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:blue_carpet",
+      "count": 8,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:lead",
+      "count": 2,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:emerald",
+      "count": 8,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_trader_lama",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

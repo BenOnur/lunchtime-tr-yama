@@ -1,0 +1,79 @@
+{
+  "title": "Bıçaklar ve Kesme Tahtaları",
+  "description": [
+    {
+      "align": "center",
+      "color": "#D84315",
+      "text": "§6§lThe Cutting Board & Chef's Knife",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    "Doğru mutfak hazırlığı için ihtiyaç duyacağınız ilk aletler bir Bıçak ve Kesme Tahtasıdır.",
+    "",
+    "Tahtayı yerleştirin, üzerine bir malzeme koyun ve ardından doğru araçla sağ tıklayın. Bir bıçak et ve sebzeleri dilimler ve bir balta size Ağaç Kabuğu vermek için kütükleri soyar.",
+    "",
+    "Knives also collect Straw when you cut grass, wheat or rice. You'll need it for canvas, rope and compost.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "farmersdelight:iron_knife",
+        "farmersdelight:cutting_board",
+        "farmersdelight:salmon_slice",
+        "farmersdelight:straw"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "farmersdelight:cutting_board",
+  "x": 7,
+  "y": 6,
+  "deps": {
+    "all": [
+      "farming_and_feasts/farming_and_feasts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "farmersdelight:cutting_board",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "farmersdelight:iron_knife",
+      "components": "{Damage:0}",
+      "type": "item",
+      "title": "Any Kitchen Knife"
+    },
+    {
+      "item": "farmersdelight:canvas",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:cutting_board",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:oak_cabinet",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:canvas",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ],
+  "shape": "circle"
+}

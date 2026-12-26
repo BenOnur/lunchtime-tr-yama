@@ -1,0 +1,47 @@
+{
+  "title": "Hisse Senedi Göstergesi",
+  "description": [
+    "§6Stock Ticker§r, Create deponuz için sipariş verdiğiniz yerdir. Bunu nasıl ayarlayacağınız aşağıda açıklanmıştır:",
+    "• §6Bind it:§r Hisse Senedi Bağlantısını ağa bağlamak için Hisse Senedi Ticker'ınızla sağ tıklayın.",
+    "• §6Yerleştirin:§r Yere koyun ve önüne bir mafya veya Blaze Burner oturtun. Bu sizin esnafınız olur.",
+    "• §6Order:§r Right-click your shopkeeper to search, browse and place orders across your linked storage.",
+    "",
+    "İşler: Stock Ticker'ın Mühendis 30'a ihtiyacı var. Bu işi yapan biri bunu sizin için de yapabilir."
+  ],
+  "icon": "create:stock_ticker",
+  "x": -1,
+  "y": 3,
+  "deps": {
+    "all": [
+      "storage/stock_links"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:stock_ticker",
+      "type": "item"
+    },
+    {
+      "tag": "create:seats",
+      "type": "item",
+      "title": "Any #create:seats"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:display_board",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "create:stock_link",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

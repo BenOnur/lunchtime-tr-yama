@@ -1,0 +1,69 @@
+{
+  "title": "Ele Geçirme Kartı: Nadir Mob",
+  "description": [
+    "Mafyanın zaten içinde olduğu, Kolay Mafya Çiftliği için hazır olan bir Mafya Yakalama Kartı. Birini seç.",
+    "",
+    "Grubunuz Bistro'yu açtığında kilidi açılır.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "easy_mob_farm:mob_capture_card",
+  "x": 12,
+  "y": 12.5,
+  "deps": {
+    "all": [
+      "grand_opening/tier_2_bistro"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:crown",
+      "count": 1,
+      "mode": "consume",
+      "title": "Pay 1 Crown"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "type": "item",
+          "item": "easy_mob_farm:mob_capture_card",
+          "components": "{CardDataVersion:2,MobCaptureData:{Data:{},Foil:0b,Name:\"entity.minecraft.blaze\",Rarity:\"RARE\",Type:\"minecraft:blaze\"}}"
+        },
+        {
+          "type": "item",
+          "item": "easy_mob_farm:mob_capture_card",
+          "components": "{CardDataVersion:2,MobCaptureData:{Data:{},Foil:0b,Name:\"entity.minecraft.magma_cube\",Rarity:\"RARE\",Type:\"minecraft:magma_cube\"}}"
+        },
+        {
+          "type": "item",
+          "item": "easy_mob_farm:mob_capture_card",
+          "components": "{CardDataVersion:2,MobCaptureData:{Data:{},Foil:0b,Name:\"entity.minecraft.guardian\",Rarity:\"RARE\",Type:\"minecraft:guardian\"}}"
+        },
+        {
+          "type": "item",
+          "item": "easy_mob_farm:mob_capture_card",
+          "components": "{CardDataVersion:2,MobCaptureData:{Data:{},Foil:0b,Name:\"entity.minecraft.ghast\",Rarity:\"RARE\",Type:\"minecraft:ghast\"}}"
+        },
+        {
+          "type": "item",
+          "item": "easy_mob_farm:mob_capture_card",
+          "components": "{CardDataVersion:2,MobCaptureData:{Data:{},Foil:0b,Name:\"entity.minecraft.wither_skeleton\",Rarity:\"EPIC\",Type:\"minecraft:wither_skeleton\"}}"
+        }
+      ]
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

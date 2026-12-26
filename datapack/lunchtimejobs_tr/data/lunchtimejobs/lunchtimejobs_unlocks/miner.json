@@ -1,0 +1,211 @@
+{
+  "profession": "lunchtimejobs:miner",
+  "exempt_recipes": [
+    "minecraft:netherite_ingot_from_netherite_block"
+  ],
+  "tiers": [
+    {
+      "level": 5,
+      "key": "stoneworking_tools",
+      "name": "Taş Ustası",
+      "description": "Taşı elle şekillendir.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "flint_chisel",
+          "name": "Çakmaktaşı Çekiç ve Keski",
+          "description": "Çakmaktaşı çekiç ve keski üret.",
+          "items": [
+            "spelunkery:flint_hammer_and_chisel"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "key": "headlamp",
+      "name": "Kafa Lambası",
+      "description": "Yer altında yolunu aydınlat.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "mining_helmet",
+          "name": "Madenci Kaskları",
+          "description": "Lambalı bir madenci kaskı üret, giy ve kuşan.",
+          "items": [
+            "miningutility:mining_helmet",
+            "miningutility:yellow_mining_helmet",
+            "miningutility:red_mining_helmet",
+            "miningutility:blue_mining_helmet"
+          ],
+          "permissions": [
+            "craft",
+            "produce",
+            "wear",
+            "equip"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "key": "cave_sense",
+      "name": "Damar Madencisi",
+      "description": "Kayaların içinden cevherleri duy ve tüm damarları kaz.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "tuning_fork",
+          "name": "Diyapazon",
+          "description": "Cevher bulmak için bir diyapazon üret.",
+          "items": [
+            "spelunkery:tuning_fork"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "echo_fork",
+          "name": "Yankı Çatalı",
+          "description": "Bir yankı çatalı üret.",
+          "items": [
+            "spelunkery:echo_fork"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        },
+        {
+          "type": "ability",
+          "key": "ore_vein_mining",
+          "name": "Damar Madenciliği",
+          "description": "Cevher kazarken eğilerek (Shift) damardan 16 bloğa kadar tek seferde kaz.",
+          "ability": "ore_vein_mining",
+          "icon": "minecraft:iron_ore"
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "key": "passive_production",
+      "name": "Pasif Üretim",
+      "description": "Kazmadan çakıl yıka ve taş üret.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "wooden_sluice",
+          "name": "Ahşap Savak",
+          "description": "Bir ahşap savak üret.",
+          "items": [
+            "spelunkery:wooden_sluice"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "mechanical_generator",
+          "name": "Kırıktaş Üreteci",
+          "description": "Mekanik bir kırıktaş üreteci üret.",
+          "items": [
+            "createcobblestone:mechanical_generator"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 25,
+      "key": "obsidian_chisel",
+      "name": "Sert Kaya",
+      "description": "Obsidyeni kes.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "obsidian_chisel",
+          "name": "Obsidyen Çekiç ve Keski",
+          "description": "Obsidyen çekiç ve keski üret.",
+          "items": [
+            "spelunkery:obsidian_hammer_and_chisel"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 30,
+      "key": "netherite",
+      "name": "Netherite Arıtma",
+      "description": "Antik kalıntıyı netherite'a dönüştür.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "netherite_ingot",
+          "name": "Netherite Külçesi",
+          "description": "Hurda ve altından netherite külçeleri üret.",
+          "items": [
+            "minecraft:netherite_ingot"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "stone_sluice",
+          "name": "Taş Savak",
+          "description": "Bir taş savak üret.",
+          "items": [
+            "spelunkery:stone_sluice"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 35,
+      "key": "advanced_extraction",
+      "name": "Patlatmalı Madencilik",
+      "description": "Kayayı patlatarak parçala.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "blast_miner",
+          "name": "Basınçlı Patlatma Madencisi",
+          "description": "Basınçlı patlatma madencisini üret.",
+          "items": [
+            "spelunkery:compression_blast_miner"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 40,
+      "key": "deep_veins",
+      "name": "Derin Damarlar",
+      "description": "Madenin ustası.",
+      "rewards": [
+        {
+          "type": "ability",
+          "key": "deep_veins",
+          "name": "Derin Damarlar",
+          "description": "Damar madenciliği 64 bloğa kadar kazar.",
+          "ability": "deep_veins",
+          "icon": "minecraft:deepslate_iron_ore"
+        }
+      ]
+    }
+  ]
+}

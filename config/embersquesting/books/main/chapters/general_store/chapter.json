@@ -1,0 +1,86 @@
+{
+  "title": "§6Genel Mağaza§r",
+  "icon": "numismatics:crown",
+  "order": 16,
+  "group": "market",
+  "scope": "solo",
+  "decorations": [
+    {
+      "content": {
+        "type": "label",
+        "text": "§aFarm & Pets§r",
+        "scale": 1.0,
+        "align": "left"
+      },
+      "x": 3,
+      "y": -1.15,
+      "width": 14
+    },
+    {
+      "content": {
+        "type": "label",
+        "text": "§aEveryday Supplies§r",
+        "scale": 1.0,
+        "align": "left"
+      },
+      "x": 3,
+      "y": 2.35,
+      "width": 14
+    },
+    {
+      "content": {
+        "type": "label",
+        "text": "§eDiner Stock§r  §7(opens with Tier 1: The Diner)§r",
+        "scale": 1.0,
+        "align": "left"
+      },
+      "x": 3,
+      "y": 7.85,
+      "width": 14
+    },
+    {
+      "content": {
+        "type": "label",
+        "text": "§6Bistro Stock§r  §7(opens with Tier 2: The Bistro)§r",
+        "scale": 1.0,
+        "align": "left"
+      },
+      "x": 3,
+      "y": 11.35,
+      "width": 14
+    },
+    {
+      "content": {
+        "type": "label",
+        "text": "§6Bistro Stock: Enchanted Books§r  §7(opens with Tier 2: The Bistro)§r",
+        "scale": 1.0,
+        "align": "left"
+      },
+      "x": 3,
+      "y": 14.85,
+      "width": 14
+    },
+    {
+      "content": {
+        "type": "label",
+        "text": "§dGrand Restaurant Stock§r  §7(opens with Tier 3: The Grand Restaurant)§r",
+        "scale": 1.0,
+        "align": "left"
+      },
+      "x": 3,
+      "y": 20.35,
+      "width": 14
+    },
+    {
+      "content": {
+        "type": "label",
+        "text": "§cLunchtime Legend Stock§r  §7(opens with Lunchtime Legend)§r",
+        "scale": 1.0,
+        "align": "left"
+      },
+      "x": 3,
+      "y": 25.85,
+      "width": 14
+    }
+  ]
+}

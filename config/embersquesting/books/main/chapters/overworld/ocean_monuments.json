@@ -1,0 +1,93 @@
+{
+  "title": "Okyanus Tapınakları",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "minecraft:elder_guardian",
+      "height": 110,
+      "scale": 32.0,
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "idle"
+    },
+    {
+      "type": "label",
+      "text": "§3§lThe Elder Guardian, Temple Sentinel",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#008B8B"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "Vanilya Okyanus Anıtları bu pakette kapalı. Moog'un §3Okyanus Tapınakları§r onların yerini alıyor. Bunlar deniz tabanındaki, Muhafızlar tarafından korunan, içinde bir Kıdemli Muhafız bulunan, prizmar gibi harabelerdir.",
+    "",
+    "Elder Guardian'a yaklaşırsanız Madencilik Yorgunluğu III verir. Bu, ölene kadar blokları kırmayı neredeyse imkansız hale getirir.",
+    "",
+    "§e§lGitmeden önce:§r",
+    "• Su Nefesi iksirleri hazırlayın ve Depth Strider botlarını veya Create'in dalış ekipmanını getirin.",
+    "• Hava cebi oluşturmak için bir kapı veya meşale yerleştirmeniz gerekiyorsa Madencilik Yorgunluğunu gidermek için süt için.",
+    "• Elder Guardian'ın §6Guardian Eye§r'ı düşürme şansı %30'dur, dolayısıyla birden fazla tapınağı ziyaret etmeniz gerekebilir.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "minecraft:sponge",
+        "minecraft:prismarine_shard",
+        "minecraft:prismarine_crystals"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "endrem:guardian_eye{Damage:0}",
+  "x": 11,
+  "y": 5,
+  "deps": {
+    "all": [
+      "overworld/charting_the_overworld"
+    ]
+  },
+  "tasks": [
+    {
+      "entity": "minecraft:elder_guardian",
+      "type": "kill",
+      "title": "Defeat the Elder Guardian",
+      "icon": "minecraft:sponge"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:guardian_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:sponge",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:prismarine_crystals",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:sea_lantern",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "octagon"
+}

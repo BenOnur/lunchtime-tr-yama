@@ -1,0 +1,39 @@
+{
+  "title": "Usta Kasap",
+  "description": [
+    "Jerky and kippers unlock in the keg at 20, and the Taxidermy Table at 25.",
+    "",
+    "§6Butcher 30§r netherite araçlarının kilidini açar. Bir elmas satırını Demirci Masasında §6Netherite Cleaver§r'a yükseltin. Warden, Wither, Elder Guardian ve Ender Dragon leşlerini kesebilen tek satırdır."
+  ],
+  "icon": "butchery:netherite_cleaver",
+  "x": 4,
+  "y": 6,
+  "deps": {
+    "all": [
+      "butcher_grinder"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "butchery:netherite_cleaver"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:cog"
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "diamond",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "butcher"
+  ]
+}

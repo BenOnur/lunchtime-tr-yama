@@ -1,0 +1,248 @@
+{
+  "profession": "lunchtimejobs:explorer",
+  "exempt_recipes": [
+    "naturescompass:repair_natures_compass",
+    "explorerscompass:repair_explorers_compass"
+  ],
+  "tiers": [
+    {
+      "level": 5,
+      "key": "field_naturalist",
+      "name": "Doğa Gözlemcisi",
+      "description": "Bulduğun bitki ve hayvanları incele.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "field_guide",
+          "name": "Saha Rehberi ve Mercek",
+          "description": "Saha Rehberini ve merceğini üret.",
+          "items": [
+            "fieldguide:field_guide",
+            "fieldguide:lens"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "key": "trail_scout",
+      "name": "Yol Bulucu",
+      "description": "Herhangi bir biyom veya yapı bul.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "compasses",
+          "name": "Doğa Pusulası ve Kaşif Pusulası",
+          "description": "Bir biyomu veya yapıyı gösteren pusulaları üret.",
+          "items": [
+            "naturescompass:naturescompass",
+            "explorerscompass:explorerscompass"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "key": "cave_expeditions",
+      "name": "Mağara Keşifleri",
+      "description": "Yer altındaki mağaraların haritasını çıkar.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "cave_map",
+          "name": "Mağara Haritası",
+          "description": "Bir mağara haritası üret.",
+          "items": [
+            "alexscaves:cave_map"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "key": "courier_scrolls",
+      "name": "Ulak Parşömenleri",
+      "description": "Seni eve götüren parşömenler.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "return_scrolls",
+          "name": "Dönüş ve Bağlı Parşömenler",
+          "description": "Dönüş ve bağlı parşömenler üret.",
+          "items": [
+            "waystones:return_scroll",
+            "waystones:bound_scroll"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 25,
+      "key": "waymaker",
+      "name": "Yol Açan",
+      "description": "Kendi waystone ağını kur.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "warp_network",
+          "name": "Waystone'lar ve Işınlanma Taşı",
+          "description": "Waystone, sharestone, portstone, ışınlanma plakaları ve ışınlanma taşı üret.",
+          "items": [
+            "waystones:waystone",
+            "waystones:mossy_waystone",
+            "waystones:sandy_waystone",
+            "waystones:deepslate_waystone",
+            "waystones:blackstone_waystone",
+            "waystones:end_stone_waystone",
+            "waystones:sharestone",
+            "waystones:white_sharestone",
+            "waystones:orange_sharestone",
+            "waystones:magenta_sharestone",
+            "waystones:light_blue_sharestone",
+            "waystones:yellow_sharestone",
+            "waystones:lime_sharestone",
+            "waystones:pink_sharestone",
+            "waystones:gray_sharestone",
+            "waystones:light_gray_sharestone",
+            "waystones:cyan_sharestone",
+            "waystones:purple_sharestone",
+            "waystones:blue_sharestone",
+            "waystones:brown_sharestone",
+            "waystones:green_sharestone",
+            "waystones:red_sharestone",
+            "waystones:black_sharestone",
+            "waystones:portstone",
+            "waystones:warp_plate",
+            "waystones:warp_stone"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 30,
+      "key": "long_distance_travel",
+      "name": "Uzun Mesafe Yolculuk",
+      "description": "Göklere ve denizlere açıl.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "first_aircraft",
+          "name": "İlk Hava Aracı",
+          "description": "Çift kanatlı uçak, jirodin, kuadrokopter veya bambu zıpzıp üret.",
+          "items": [
+            "immersive_aircraft:biplane",
+            "immersive_aircraft:gyrodyne",
+            "immersive_aircraft:quadrocopter",
+            "immersive_aircraft:bamboo_hopper"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "dockyard",
+          "name": "Tersane",
+          "description": "Gemi inşa etmek için bir tersane üret.",
+          "items": [
+            "smallships:dockyard"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 35,
+      "key": "personal_warp",
+      "name": "Kişisel Işınlanma",
+      "description": "Her yerden ışınlan.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "warp_stone_use",
+          "name": "Işınlanma Taşını Kullan",
+          "description": "Bir waystone'a ışınlanmak için ışınlanma taşı kullan.",
+          "items": [
+            "waystones:warp_stone"
+          ],
+          "permissions": [
+            "use"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "warp_scroll",
+          "name": "Işınlanma Parşömeni",
+          "description": "Işınlanma parşömenleri üret.",
+          "items": [
+            "waystones:warp_scroll"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 40,
+      "key": "skyfarer",
+      "name": "Gök Yolcusu",
+      "description": "Hava gemileri uçur.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "airships",
+          "name": "Hava Gemileri",
+          "description": "Bir hava gemisi veya kargo hava gemisi üret.",
+          "items": [
+            "immersive_aircraft:airship",
+            "immersive_aircraft:cargo_airship"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 45,
+      "key": "sky_captain",
+      "name": "Gök Kaptanı",
+      "description": "Bir savaş gemisine komuta et.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "warship",
+          "name": "Savaş Gemisi",
+          "description": "Bir savaş gemisi üret.",
+          "items": [
+            "immersive_aircraft:warship"
+          ]
+        }
+      ]
+    }
+  ],
+  "legacy": [
+    {
+      "key": "r3_compasses",
+      "level": 5,
+      "reward": "compasses",
+      "name": "Nature's Compass and Explorer's Compass",
+      "description": "You had this at level 5 before it moved to level 10, so you keep it."
+    }
+  ]
+}

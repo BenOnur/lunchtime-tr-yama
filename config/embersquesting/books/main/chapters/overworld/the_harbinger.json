@@ -1,0 +1,66 @@
+{
+  "title": "Antik Fabrika",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "cataclysm:the_harbinger",
+      "height": 120,
+      "scale": 28.0,
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "idle"
+    },
+    "Yeraltındaki bir Mech of Eye'ı takip ederek Antik Fabrika'ya gidin. Harbinger, birisi ona Cehennem Yıldızı verene kadar uykuda kalır, böylece huzur içinde keşfedebilirsiniz.",
+    {
+      "type": "item",
+      "items": [
+        "cataclysm:witherite_block",
+        "minecraft:nether_star",
+        "cataclysm:mech_eye"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "cataclysm:mech_eye",
+  "x": 10,
+  "y": 7,
+  "deps": {
+    "all": [
+      "overworld/charting_the_overworld"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "cataclysm:mech_eye"
+    },
+    {
+      "type": "location",
+      "structure": "cataclysm:ancient_factory",
+      "title": "Find The Ancient Factory",
+      "icon": "cataclysm:mech_eye"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "type": "item",
+      "item": "create:andesite_alloy",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "optional": true,
+  "shape": "octagon",
+  "tags": [
+    "optional"
+  ]
+}

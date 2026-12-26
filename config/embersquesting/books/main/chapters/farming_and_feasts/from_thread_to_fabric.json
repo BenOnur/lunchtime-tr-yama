@@ -1,0 +1,42 @@
+{
+  "id": "farming_and_feasts/from_thread_to_fabric",
+  "chapter": "farming_and_feasts",
+  "title": "İplikten Kumaşa",
+  "description": [
+    "Artık eğrilmiş pamuğunuzu ve yününüzü kumaş toplarına dönüştürmenin zamanı geldi.",
+    "",
+    "Makaraları kumaşa dönüştürmek için bir Kumaş Üretim İstasyonu kurun. Altı Pamuklu Makara bir Pamuklu Bez yapar ve boş makaraları geri alırsınız. Kısa bir mini oyun, kumaşın ne kadar iyi olduğuna karar verir ve daha iyi kumaş, kıyafetlerin daha dayanıklı olmasını sağlar."
+  ],
+  "icon": "weaversparadise:clothcrafting_station",
+  "x": 3.0,
+  "y": 14.0,
+  "shape": "rsquare",
+  "size": 1.0,
+  "deps": {
+    "all": [
+      "farming_and_feasts/spinning_a_yarn"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "weaversparadise:clothcrafting_station"
+    },
+    {
+      "type": "item",
+      "item": "weaversparadise:cotton_cloth",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "weaversparadise:cotton_spool",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ]
+}

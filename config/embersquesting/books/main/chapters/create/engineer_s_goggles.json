@@ -1,0 +1,68 @@
+{
+  "title": "Mühendis Gözlüğü",
+  "description": [
+    {
+      "type": "label",
+      "text": "§b§lKinetic Diagnostics & HUD Telemetry",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#2980B9"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "Mühendis Gözlüğü, baktığınız herhangi bir Oluşturma bloğu hakkında size yararlı bilgiler gösterir.",
+    "",
+    "Bunları kask yuvasına veya antika yuvasına takın. Hareketli parçalar ne kadar stres kullandıklarını veya ne kadarını kaldırabileceklerini gösterir. Stressometreler tüm ağı gösterir ve bazı bloklar içlerindeki öğeleri ve sıvıları gösterir.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "create:goggles",
+        "create:speedometer",
+        "create:stressometer",
+        "create:brass_casing"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "create:goggles",
+  "x": 9,
+  "y": 14.5,
+  "deps": {
+    "all": [
+      "create/engineer_s_toolkit"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:goggles",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:speedometer",
+      "type": "item"
+    },
+    {
+      "item": "create:stressometer",
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

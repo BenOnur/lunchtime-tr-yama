@@ -1,0 +1,64 @@
+{
+  "title": "Usta Mağaracı",
+  "description": [
+    "Mağaralarda yolunuzu öğrendikten sonra deneyebileceğiniz daha gelişmiş bazı numaralar vardır:",
+    "",
+    "• §6Alüvyon Savak:§r Akan suya bir Tahta Savak yerleştirin, ardından ızgaraları kesmek için yan duvarlarına bir baltayla sağ tıklayın. Eşyaları yavaş yavaş kendi başına yapıyor ve üste attığınız her şey yıkanıyor. Kil size güherçile (barut için) verebilir ve çakıl veya kum size metal külçeleri ve mücevher parçaları verebilir.",
+    "• §5Boyutsal Gözyaşları Şişesi:§r Yüklü bir Yeniden Doğma Çapasında boş bir Cam Şişe kullanın (obsidyeni ağlamak bu pakette işe yaramaz). Bunu içmek sizi doğma noktanıza geri gönderir, ya da eğer yoksa, dünyadaki yumurtlama noktasına geri gönderir, bu yüzden acil bir durumda kaçmanın harika bir yoludur.",
+    "",
+    "İşler: Wooden Sluice'ın Miner 20'ye ihtiyacı var."
+  ],
+  "icon": "spelunkery:portal_fluid_bottle",
+  "x": 1,
+  "y": 1,
+  "deps": {
+    "all": [
+      "overworld/cavern_explorer_s_toolkit",
+      "overworld/diamonds_in_the_rough",
+      "overworld/the_jade_sanctum"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "spelunkery:wooden_sluice",
+      "type": "item"
+    },
+    {
+      "item": "spelunkery:saltpeter",
+      "count": 4,
+      "type": "item",
+      "title": "Sift Saltpeter from Clay"
+    },
+    {
+      "item": "spelunkery:portal_fluid_bottle",
+      "type": "item",
+      "title": "Bottle o' Dimensional Tears"
+    },
+    {
+      "item": "spelunkery:item_magnet",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "spelunkery:rough_diamond_shard",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:heart_of_the_sea",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:golden_apple",
+      "type": "item"
+    },
+    {
+      "levels": 3,
+      "type": "xp"
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25,
+  "optional": true
+}

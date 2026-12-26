@@ -1,0 +1,18 @@
+{
+  "title": "§6İşler §e& §6Dönüm Noktaları§r",
+  "icon": "minecraft:writable_book",
+  "order": 7,
+  "scope": "solo",
+  "tags": [
+    "jobs",
+    "professions",
+    "progression"
+  ],
+  "world_reveal": false,
+  "world_toggle": true,
+  "group": "lunch_butt",
+  "defaults": {
+    "progression": "linear"
+  },
+  "world": "embersquesting:workshop"
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Kadırga",
+  "description": [
+    "§6 Kadırganın kürek çekmek için hem yelkeni hem de kürekleri vardır.",
+    "",
+    "Yelken açıkken rüzgar ne olursa olsun en yüksek hızda kürek çekebilirsiniz. Kendi gövdesine zarar vermeden diğer gemilere çarpabilir ve sıcak sularda daha hızlı seyreder.",
+    "",
+    "§7§lKüçük bir ipucu:§r§7 Bir tane inşa etmek için 96 Kalas, 24 Beyaz Yün, 12 İp ve 18 Demir Külçesine ihtiyacınız olacak. Sadece onlara sahip olmanız yeterli, böylece burada sizden hiçbir şey alınamaz.§r"
+  ],
+  "x": 6,
+  "y": 1,
+  "deps": {
+    "all": [
+      "transportation/the_cog"
+    ]
+  },
+  "tasks": [
+    {
+      "tag": "minecraft:planks",
+      "count": 96,
+      "type": "item",
+      "title": "96 Planks (any wood)"
+    },
+    {
+      "item": "minecraft:white_wool",
+      "count": 24,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:string",
+      "count": 12,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:iron_nugget",
+      "count": 18,
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "smallships:cannon_ball",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:gunpowder",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:oak_planks",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare",
+  "icon": "smallships:oak_galley"
+}

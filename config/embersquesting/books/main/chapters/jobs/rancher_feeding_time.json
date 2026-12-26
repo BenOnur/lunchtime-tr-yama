@@ -1,0 +1,47 @@
+{
+  "title": "Besleme Zamanı",
+  "description": [
+    "§6Rancher 10§r, Farm & Charm ve Quark'taki Besleme Yalaklarının kilidini açar, böylece hayvanlarınız sizin elleriniz yerine yalaklardan yemek yiyebilir."
+  ],
+  "icon": "farm_and_charm:feeding_trough",
+  "x": 8,
+  "y": 4,
+  "deps": {
+    "all": [
+      "rancher"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "items": [
+        "farm_and_charm:feeding_trough",
+        "quark:feeding_trough"
+      ],
+      "title": "Craft a Feeding Trough",
+      "icon": "farm_and_charm:feeding_trough"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:hay_block",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "rancher"
+  ]
+}

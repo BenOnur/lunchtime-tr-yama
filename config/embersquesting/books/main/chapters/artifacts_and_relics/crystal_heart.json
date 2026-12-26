@@ -1,0 +1,50 @@
+{
+  "title": "Kristal Kalp",
+  "description": [
+    "Kristal Kalp, onu taktığınız sürece size ekstra maksimum sağlık verir.",
+    {
+      "type": "item",
+      "items": [
+        "artifacts:crystal_heart",
+        "artifacts:antidote_vessel",
+        "artifacts:fire_gauntlet"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "artifacts:crystal_heart",
+  "x": 15,
+  "y": 1,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:crystal_heart",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "table",
+      "table": "relic_cache"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

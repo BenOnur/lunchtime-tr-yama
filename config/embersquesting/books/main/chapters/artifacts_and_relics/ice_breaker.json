@@ -1,0 +1,40 @@
+{
+  "title": "Buz Kırıcı",
+  "description": [
+    "Buz Kırıcı hızla düşmenizi ve bir şok dalgasıyla yere inmenizi sağlar."
+  ],
+  "icon": "relics:ice_breaker",
+  "x": 6,
+  "y": 5,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:ice_breaker",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    },
+    {
+      "table": "relic_cache",
+      "type": "table"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

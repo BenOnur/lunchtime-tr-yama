@@ -1,0 +1,17 @@
+{
+  "title": "§6§e& §6Akipmanları Oluşturun§r",
+  "icon": "create:large_cogwheel",
+  "order": 4,
+  "tags": [
+    "tech",
+    "automation",
+    "create"
+  ],
+  "world_reveal": false,
+  "world_toggle": true,
+  "group": "lunch_butt",
+  "defaults": {
+    "progression": "linear"
+  },
+  "world": "create"
+}

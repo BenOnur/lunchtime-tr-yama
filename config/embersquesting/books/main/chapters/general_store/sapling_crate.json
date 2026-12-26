@@ -1,0 +1,102 @@
+{
+  "title": "Fidan Sandığı",
+  "description": [
+    "Bir meyve veya fındık ağacının 2 fidanını seçin.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "croptopia:orange_sapling",
+  "x": 6,
+  "y": 0,
+  "deps": {
+    "all": [
+      "general_store/welcome_to_the_store"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2,
+      "mode": "consume",
+      "title": "Pay 2 Sprockets"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "type": "item",
+          "item": "croptopia:orange_sapling",
+          "count": 2
+        },
+        {
+          "type": "item",
+          "item": "croptopia:cherry_sapling",
+          "count": 2
+        },
+        {
+          "type": "item",
+          "item": "croptopia:almond_sapling",
+          "count": 2
+        },
+        {
+          "type": "item",
+          "item": "croptopia:lime_sapling",
+          "count": 2
+        },
+        {
+          "type": "item",
+          "item": "croptopia:pear_sapling",
+          "count": 2
+        },
+        {
+          "type": "item",
+          "item": "croptopia:cinnamon_sapling",
+          "count": 2
+        },
+        {
+          "type": "item",
+          "item": "croptopia:dragonfruit_sapling",
+          "count": 2
+        },
+        {
+          "type": "item",
+          "item": "vinery:dark_cherry_sapling",
+          "count": 2
+        },
+        {
+          "type": "item",
+          "item": "ecologics:walnut_sapling",
+          "count": 2
+        },
+        {
+          "type": "item",
+          "item": "regions_unexplored:apple_oak_sapling",
+          "count": 2
+        },
+        {
+          "type": "item",
+          "item": "minecraft:cherry_sapling",
+          "count": 2
+        },
+        {
+          "type": "item",
+          "item": "minecraft:jungle_sapling",
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

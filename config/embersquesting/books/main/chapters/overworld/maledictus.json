@@ -1,0 +1,67 @@
+{
+  "title": "Buzlu Hapishane",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "cataclysm:maledictus",
+      "height": 120,
+      "scale": 28.0,
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "fly"
+    },
+    "Lanetin Gözü, karlı ülkedeki Buzlu Hapishaneye giden yolu işaret ediyor. Aptrgangr ve Maledictus içeride bekliyor.",
+    "",
+    "Etrafınıza bir bakın ve kavga etmek istediğinizde Patronlar bölümüne göz atın.",
+    {
+      "type": "item",
+      "items": [
+        "cataclysm:cursium_ingot",
+        "cataclysm:cursed_bow"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "cataclysm:cursed_eye",
+  "x": 9,
+  "y": 7,
+  "deps": {
+    "all": [
+      "overworld/charting_the_overworld"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "cataclysm:cursed_eye"
+    },
+    {
+      "type": "location",
+      "structure": "cataclysm:frosted_prison",
+      "title": "Find The Frosted Prison",
+      "icon": "cataclysm:cursed_eye"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "type": "item",
+      "item": "farmersdelight:hot_cocoa",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "optional": true,
+  "shape": "octagon",
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "title": "Zengin Toprak ve Kompostlama",
+  "description": [
+    {
+      "align": "center",
+      "color": "#33691E",
+      "text": "§2§lRich Soil & Composting",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "world_preview": true,
+      "pitch": -30.0,
+      "zoom": 1.05,
+      "height": 155,
+      "yaw": 225.0,
+      "layers": [
+        [
+          "LLLLL",
+          "LRRRL",
+          "LRWRL",
+          "LRRRL",
+          "LLCOL"
+        ]
+      ],
+      "key": {
+        "W": "minecraft:water",
+        "R": "farmersdelight:rich_soil_farmland[moisture=7]",
+        "O": "farmersdelight:rich_soil",
+        "C": "farmersdelight:organic_compost",
+        "L": "minecraft:oak_log[axis=y]"
+      },
+      "type": "scene"
+    },
+    "Organik atıklarınızı kompostlamak size paketteki en iyi çiftçilik yükseltmelerinden biri olan §6Rich Soil§r'ı verir.",
+    "",
+    "Toprak, saman, kemik unu ve çürümüş et veya ağaç kabuğundan Organik Kompost üretin. Onu yere koyun ve yavaş yavaş Zengin Toprak'a dönüşür. Yakınlarda güneş, su ve mantarlar varken daha hızlı kompostlaşır.",
+    "",
+    "Zengin Topraktaki mahsuller bazen büyüdükçe bedava kemik unu takviyesi alır ve Zengin Toprak Tarım Arazileri çiğnenemez.",
+    "",
+    "Mushrooms planted on Rich Soil grow into Mushroom Colonies. Shear a grown colony to harvest it.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "farmersdelight:organic_compost",
+        "farmersdelight:rich_soil",
+        "farmersdelight:rich_soil_farmland"
+      ],
+      "size": 24,
+      "type": "item"
+    },
+    {
+      "style": "reveal",
+      "type": "divider"
+    },
+    {
+      "align": "center",
+      "color": "#2ECC71",
+      "text": "§a§l✔ Mastered: Permanent Growth Acceleration",
+      "scale": 1.05,
+      "type": "label"
+    },
+    "§7§lKüçük bir ipucu:§r§7 Zengin Toprak Tarım Arazileri bozulursa kir yerine Zengin Toprak haline döner.§r",
+    "",
+    "İşler: Organik Kompost için Çiftçi 5'e ihtiyaç vardır ve Zengin Toprak'ı tarım arazisine dönüştürmek için Çiftçi 10'a ihtiyaç vardır. Bu işi yapan biri bunu sizin için de yapabilir."
+  ],
+  "icon": "farmersdelight:rich_soil",
+  "x": 5,
+  "y": 8,
+  "deps": {
+    "all": [
+      "farming_and_feasts/wild_crops"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "farmersdelight:organic_compost",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:rich_soil",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:safety_net",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:organic_compost",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:bone_meal",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "farmersdelight:tomato_seeds",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 75
+    }
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Aeternium Zırhı",
+  "description": [
+    "Aeternium, BetterEnd'in en iyi zırh setidir ve Terminite'den bir adım öndedir.",
+    {
+      "items": [
+        "betterend:aeternium_helmet",
+        "betterend:aeternium_chestplate",
+        "betterend:aeternium_leggings",
+        "betterend:aeternium_boots"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "betterend:aeternium_chestplate{Damage:0}",
+  "x": 11,
+  "y": 22,
+  "deps": {
+    "all": [
+      "armour_and_weapons/terminite_armor"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "betterend:aeternium_chestplate",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "betterend:aeternium_ingot",
+      "type": "item"
+    },
+    {
+      "item": "betterend:crystal_shards",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare"
+}

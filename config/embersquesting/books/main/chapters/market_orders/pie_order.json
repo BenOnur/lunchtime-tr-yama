@@ -1,0 +1,41 @@
+{
+  "title": "Pasta Siparişi",
+  "description": [
+    "Kasaba fuarı için bütün elmalı turtalar.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "farmersdelight:apple_pie",
+  "x": 8,
+  "y": 3,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "consume",
+      "item": "farmersdelight:apple_pie"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:cog"
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ],
+  "repeat": {
+    "reset": "weekly",
+    "day": "monday",
+    "time": "06:00"
+  },
+  "optional": true,
+  "shape": "rsquare"
+}

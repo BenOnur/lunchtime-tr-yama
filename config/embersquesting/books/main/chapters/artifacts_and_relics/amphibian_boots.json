@@ -1,0 +1,48 @@
+{
+  "title": "Amfibi Çizme",
+  "description": [
+    "Suyu seviyor musun? Amfibi Botları yüzmeye devam ettikçe daha hızlı yüzmenizi sağlar ve yağmurda da hızınızı artırır. Solungaç yetenekleri, su altında hiç hava tüketmemeniz anlamına gelir.",
+    "",
+    "Okyanus anıtlarına, gemi enkazlarına veya batık kalıntılara gittiğinizde bunları ayaklarınızın antika yuvasına koyun."
+  ],
+  "icon": "relics:amphibian_boot",
+  "x": 2,
+  "y": 3,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:amphibian_boot",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:prismarine_crystals",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:sea_pickle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

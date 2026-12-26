@@ -1,0 +1,227 @@
+{
+  "profession": "lunchtimejobs:fisher",
+  "tiers": [
+    {
+      "level": 5,
+      "key": "starcatcher_rig",
+      "name": "Starcatcher Takımı",
+      "description": "Düzgün bir oltayla balık tut.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "rod",
+          "name": "Starcatcher Oltaları",
+          "description": "Starcatcher oltaları üret.",
+          "items": [
+            "#starcatcher:rods"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "key": "steady_tackle",
+      "name": "Dengeli Takım",
+      "description": "Ekipmanlarını düzenli tut.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "tackle",
+          "name": "Takım Kutusu, Ağır Kanca ve Sabit Şamandıra",
+          "description": "Takım kutuları, ağır kanca ve sabit şamandıra üret.",
+          "items": [
+            "starcatcher:tackle_box_*",
+            "starcatcher:heavy_hook",
+            "starcatcher:steady_bobber"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "key": "bait_specialist",
+      "name": "Yem Uzmanı",
+      "description": "Doğru balık için doğru yemi kullan.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "baits",
+          "name": "Yemler",
+          "description": "Biyom yemleri ve solucanlar üret: daha hızlı çekim ve balık seçme avantajı.",
+          "items": [
+            "starcatcher:cherry_bait",
+            "starcatcher:dripstone_bait",
+            "starcatcher:lush_bait",
+            "starcatcher:murkwater_bait",
+            "starcatcher:meteorological_bait",
+            "starcatcher:sculk_bait",
+            "starcatcher:gunpowder_bait",
+            "starcatcher:almighty_worm",
+            "starcatcher:seeking_worm"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "key": "rough_waters",
+      "name": "Hırçın Sular",
+      "description": "Balıkları bul ve tuzağa düşür.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "fish_radar",
+          "name": "Balık Radarı",
+          "description": "Balık radarını üret.",
+          "items": [
+            "starcatcher:fish_radar"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "fish_trap",
+          "name": "Balık Tuzağı",
+          "description": "Bir balık tuzağı üret.",
+          "items": [
+            "fishermens_trap:fishtrap"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 25,
+      "key": "golden_catches",
+      "name": "Altın Avlar",
+      "description": "Daha iyi avlar için altın olta takımı.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "golden",
+          "name": "Altın Kanca, Altın Şamandıra ve Bölünmüş Kanca",
+          "description": "Altın kanca, altın şamandıra ve bölünmüş kanca üret.",
+          "items": [
+            "starcatcher:gold_hook",
+            "starcatcher:golden_bobber",
+            "starcatcher:split_hook"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 30,
+      "key": "legendary_bait",
+      "name": "Efsanevi Yem",
+      "description": "En büyük balıklar için yem.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "legendary_bait",
+          "name": "Efsanevi Yem",
+          "description": "Efsanevi yem üret.",
+          "items": [
+            "starcatcher:legendary_bait"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 35,
+      "key": "no_escape",
+      "name": "Kaçış Yok",
+      "description": "Asla kaçırmayan şamandıralar.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "advanced_bobbers",
+          "name": "Balçıklı ve Şeffaf Şamandıralar",
+          "description": "Balçıklı şamandıra ve şeffaf şamandırayı üret.",
+          "items": [
+            "starcatcher:slimey_bobber",
+            "starcatcher:clear_bobber"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 40,
+      "key": "extreme_waters",
+      "name": "Zorlu Sular",
+      "description": "Lavda bile her yerde balık tut.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "extreme_hooks",
+          "name": "Ametist ve Yankı Kancaları",
+          "description": "Ametist kanca ve yankı kancasını üret.",
+          "items": [
+            "starcatcher:amethyst_hook",
+            "starcatcher:echoing_hook"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "starcatcher_netherite",
+          "name": "Netherite Olta Yükseltmesi",
+          "description": "Demirci masasında bir Starcatcher oltasını netherite'a yükselt.",
+          "items": [],
+          "permissions": [
+            "craft",
+            "produce"
+          ],
+          "locked_recipes": [
+            "starcatcher:netherite_upgrade"
+          ],
+          "icon": "starcatcher:starcatcher_rod"
+        }
+      ]
+    },
+    {
+      "level": 45,
+      "key": "treasure_hooks",
+      "name": "Hazine Kancaları",
+      "description": "Sadece balık değil, hazine de yakala.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "treasure_hooks",
+          "name": "Parlak ve Yosunlu Kancalar",
+          "description": "Parlak kanca ve yosunlu kancayı üret.",
+          "items": [
+            "starcatcher:shiny_hook",
+            "starcatcher:mossy_hook"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 50,
+      "key": "legendary_angler",
+      "name": "Efsanevi Olta Balıkçısı",
+      "description": "Gerçek bir olta balıkçısının şapkasını tak.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "hats",
+          "name": "Balıkçı Şapkaları",
+          "description": "Balıkçı şapkaları üret ve giy.",
+          "items": [
+            "starcatcher:fisherman_hat_*"
+          ],
+          "permissions": [
+            "craft",
+            "produce",
+            "wear"
+          ]
+        }
+      ]
+    }
+  ]
+}

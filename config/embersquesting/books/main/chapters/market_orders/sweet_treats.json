@@ -1,0 +1,47 @@
+{
+  "title": "Tatlı İkramlar",
+  "description": [
+    "Okul çocukları harçlıklarını biriktirdiler.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "create:sweet_roll",
+  "x": 10,
+  "y": 3,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "count": 8,
+      "mode": "consume",
+      "type": "item",
+      "item": "create:sweet_roll"
+    },
+    {
+      "count": 8,
+      "mode": "consume",
+      "type": "item",
+      "item": "create:bar_of_chocolate"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:sprocket",
+      "type": "item",
+      "count": 3
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

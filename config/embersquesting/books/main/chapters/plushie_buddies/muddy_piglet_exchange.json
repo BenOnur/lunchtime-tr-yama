@@ -1,0 +1,49 @@
+{
+  "title": "Çamurlu Domuz Yavrusu Takası",
+  "description": [
+    "Seçilmiş Çiftlik Bahçesi Koleksiyonu",
+    "Domuzlar kök sebzeleri ve çamurda yuvarlanmayı severler. Bu mutlu çamurlu Domuzcuğu çiftliğinize davet etmek için Havuç, Patates ve Çamur blokları toplayın.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_pig",
+  "x": 4,
+  "y": 9,
+  "deps": {
+    "all": [
+      "plushie_buddies/welcome_to_plushie_buddies"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:carrot",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:potato",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:mud",
+      "count": 4,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_pig",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

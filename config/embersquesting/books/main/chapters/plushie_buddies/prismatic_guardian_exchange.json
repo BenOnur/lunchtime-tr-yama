@@ -1,0 +1,44 @@
+{
+  "title": "Prizmatik Muhafız Değişimi",
+  "description": [
+    "Koleksiyoncu Rezervi: Okyanus Anıtı",
+    "Muhafızlar Okyanus Anıtları'nın sular altında kalmış koridorlarında yüzüyor. Bu dikenli deniz dostunu sahiplenmek için parlayan Deniz Fenerlerini ve Prismarine Tuğlalarını takas edin.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_guardian",
+  "x": 14,
+  "y": 11.2,
+  "deps": {
+    "all": [
+      "plushie_buddies/seeker_of_the_rare",
+      "plushie_buddies/the_grand_plushie_collector"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:sea_lantern",
+      "count": 4,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:prismarine_bricks",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_guardian",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

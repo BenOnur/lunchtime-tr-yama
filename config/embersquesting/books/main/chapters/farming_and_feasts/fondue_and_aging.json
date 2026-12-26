@@ -1,0 +1,57 @@
+{
+  "title": "Fondü ve Yaşlandırma",
+  "description": [
+    "Sıcak peynirli sos ve çıtır ekmeğin eşi benzeri yok!",
+    "",
+    "Bir Fondü Kabını peynir çarkıyla doldurun, ardından Peynir Çubukları yapmak için ekmeği içine daldırın.",
+    "",
+    "Ayrıca bir Oduncuya da ihtiyacınız olacak. İçine bir balta koyarsanız kütükleri kalaslara dönüştürür."
+  ],
+  "icon": "meadow:fondue",
+  "x": 7,
+  "y": 12,
+  "deps": {
+    "all": [
+      "farming_and_feasts/alpine_dairy"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "meadow:fondue",
+      "type": "item"
+    },
+    {
+      "item": "meadow:cheese_rack",
+      "type": "item"
+    },
+    {
+      "item": "meadow:woodcutter",
+      "type": "item"
+    },
+    {
+      "item": "meadow:cheese_stick",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:bread",
+      "count": 4
+    },
+    {
+      "item": "meadow:wooden_milk_bucket",
+      "type": "item"
+    },
+    {
+      "item": "meadow:alpine_salt",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "hexagon"
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Kasap",
+  "description": [
+    "Çiftlik hayvanlarını kesmek ve vahşi hayvanları avlamak size Kasap XP'si kazandırır ve elinizde bir satır veya bıçak varken biraz daha fazlasını elde edersiniz. Bir kasaplık istasyonunda etle çalışmak da XP kazandırır.",
+    "",
+    "Eve biraz sığır eti getir."
+  ],
+  "icon": "butchery:iron_cleaver",
+  "x": 10,
+  "y": 6,
+  "deps": {
+    "all": [
+      "lunchtime_jobs"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "kill",
+      "entity": "minecraft:cow",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:leather",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 75
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "butcher"
+  ],
+  "lines_in": "hover"
+}

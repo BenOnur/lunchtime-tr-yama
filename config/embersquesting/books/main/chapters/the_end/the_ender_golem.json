@@ -1,0 +1,52 @@
+{
+  "title": "Yıkılmış Kale",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "cataclysm:ender_golem",
+      "height": 120,
+      "scale": 25.0,
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "idle"
+    },
+    "Ender'in Gözü, shulker kabukları, purpur ve uç taş tuğlalardan bir Boşluk Gözü yapın. End Highlands ve Midlands'deki Yıkık Kale'ye gidiyor. Ender Golemi ve Ender Muhafızı orada."
+  ],
+  "icon": "cataclysm:void_eye",
+  "x": 2,
+  "deps": {
+    "all": [
+      "the_end/the_ender_dragon"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "cataclysm:void_eye"
+    },
+    {
+      "type": "location",
+      "structure": "cataclysm:ruined_citadel",
+      "title": "Find The Ruined Citadel",
+      "icon": "cataclysm:void_eye"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:ender_pearl",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "circle",
+  "optional": true
+}

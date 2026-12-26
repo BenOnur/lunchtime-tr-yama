@@ -1,0 +1,41 @@
+{
+  "title": "Üç dişli mızrak",
+  "description": [
+    "Grubunuz Bistro'yu açtığında kilidi açılır.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "minecraft:trident",
+  "x": 8,
+  "y": 12.5,
+  "deps": {
+    "all": [
+      "grand_opening/tier_2_bistro"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:cog",
+      "count": 4,
+      "mode": "consume",
+      "title": "Pay 4 Cogs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:trident"
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

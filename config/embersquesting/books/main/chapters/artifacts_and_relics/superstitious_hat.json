@@ -1,0 +1,42 @@
+{
+  "title": "Batıl inançlı şapka",
+  "description": [
+    "Batıl İnançlı Şapka, öldürdüğünüz çetelere karşı size ekstra bir Yağma seviyesi kazandırır.",
+    "",
+    "Canavarlarla savaşırken onlardan ekstra düşme elde etmek için bunu giyin."
+  ],
+  "icon": "artifacts:superstitious_hat",
+  "x": 18.5,
+  "y": 6,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:superstitious_hat",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "table",
+      "table": "relic_cache"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

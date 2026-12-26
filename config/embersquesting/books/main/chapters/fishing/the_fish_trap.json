@@ -1,0 +1,72 @@
+{
+  "title": "Balık Tuzağı",
+  "description": [
+    "Bütün gün bir oltayı tutarak iskelede durmanıza gerek yok. Ekinlerle ilgilenirken veya kulübenizi inşa ederken deniz ürünleri istiyorsanız, bir §6Balık Tuzağı§r yapın. İşte nasıl çalışıyor:",
+    "",
+    "• §6Yerleştirme:§r Tuzağı okyanus, nehir, plaj veya bataklık biyomunda bulunan suya koyun.",
+    "• §6Yem Türleri:§r Yemi yuvasına koymak için tuzağa sağ tıklayın. Her yem farklı avların peşinden gider:",
+    "  - §eEkmek:§r Bu, her türlü standart balığı (morina, somon, tropikal balık veya kirpi balığı) yakalar.",
+    "  - §cTatlı Meyveler:§r Bunlar Somonu cezbeder.",
+    "  - §4Beetroot:§r Bu Cod'u cezbeder.",
+    "  - §aMelon Dilim:§r Tropikal Balıkların ilgisini çeker.",
+    "  - §6Altın Havuç:§r Bu, nadir Kirpi Balığını cezbeder.",
+    "  - §7Yem Yok:§r Okyanus kalıntılarını, zambak yapraklarını, ipi, deriyi ve sürüklenen eşyaları kaldıracaksınız.",
+    "",
+    "§7§lKüçük bir ipucu:§r§7 Balık Tuzakları su altında halatlara bile asılabilir, bu da size gerçek bir balıkçı iskelesi görünümü verir!§r",
+    "",
+    "İşler: Balık Tuzağı'nın Balıkçı 20'ye ihtiyacı var. Bu işi yapan biri bunu sizin için de yapabilir.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "fishermens_trap:fishtrap",
+        "minecraft:bread",
+        "minecraft:sweet_berries",
+        "minecraft:cod",
+        "minecraft:salmon"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "fishermens_trap:fishtrap",
+  "x": 1,
+  "y": 5,
+  "deps": {
+    "all": [
+      "fishing/aquariums_and_displays"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "fishermens_trap:fishtrap",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:canvas",
+      "type": "item",
+      "count": 5
+    },
+    {
+      "item": "minecraft:bread",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:sweet_berries",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

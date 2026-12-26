@@ -1,0 +1,43 @@
+{
+  "title": "Biyolüminesans Kalamar Değişimi",
+  "description": [
+    "Seçilmiş Derin Deniz Koleksiyonu",
+    "Want a little glowing friend for your bedside table? Trade in Glow Ink Sacs and Prismarine Shards to adopt this Glow Squid buddy.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_glow_squid",
+  "x": 4,
+  "y": 12,
+  "deps": {
+    "all": [
+      "plushie_buddies/welcome_to_plushie_buddies"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:glow_ink_sac",
+      "count": 12,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:prismarine_shard",
+      "count": 8,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_glow_squid",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

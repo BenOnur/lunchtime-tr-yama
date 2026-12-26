@@ -1,0 +1,76 @@
+{
+  "profession": "lunchtimejobs:beekeeper",
+  "tiers": [
+    {
+      "level": 5,
+      "key": "hive_builder",
+      "name": "Kovan Ustası",
+      "description": "Arıların için kovanlar yap.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "beehive",
+          "name": "Arı Kovanı",
+          "description": "Bir arı kovanı üret.",
+          "items": [
+            "minecraft:beehive"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "candle",
+          "name": "Mumlar",
+          "description": "Bal peteği ve ipten mumlar üret.",
+          "items": [],
+          "permissions": [
+            "craft",
+            "produce"
+          ],
+          "locked_recipes": [
+            "minecraft:candle"
+          ],
+          "icon": "minecraft:candle"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "key": "honey_block",
+      "name": "Seviye 10",
+      "description": "Burada henüz ödül yok (dekorasyon ve depolama 2026-11-20'de serbest bırakıldı).",
+      "rewards": []
+    },
+    {
+      "level": 15,
+      "key": "honey_blocks",
+      "name": "Seviye 15",
+      "description": "Burada henüz ödül yok (dekorasyon ve depolama 2026-11-20'de serbest bırakıldı).",
+      "rewards": []
+    },
+    {
+      "level": 20,
+      "key": "candle_golem",
+      "name": "Mum Golem",
+      "description": "Küçük bir balmumu yardımcısı.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "candle_golem",
+          "name": "Mum Golem",
+          "description": "Mum golem bloğunu üret.",
+          "items": [
+            "golemoverhaul:candle_golem_block"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    }
+  ]
+}

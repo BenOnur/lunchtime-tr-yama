@@ -1,0 +1,45 @@
+{
+  "title": "Açık Yol",
+  "description": [
+    "Tren inşa etmeden veya çift kanatlı uçak uçurmadan önce yolculuğunuz at sırtında başlar.",
+    "",
+    "Öğle yemeğinde atlar, kendi istatistikleri, cinsleri ve özellikleriyle uzun vadeli arkadaşlardır. İşte bilmeniz gerekenler:",
+    "",
+    "• §6Ehlileştirme:§r Bir atı evcilleştirirseniz sizin olur.",
+    "• §6Bağ:§r Atınızın yanında vakit geçirmek bağ oluşturur. Düdüğüne cevap vermeden önce biraz bağa ihtiyacı var.",
+    "• §6Cruising:§r Double-tap W while riding to let it cruise.",
+    "",
+    "Farklı at ırkları ve onlara nasıl bakılacağı hakkında bilgi edinmek için §6Stable Handbook§r'a göz atın."
+  ],
+  "icon": "minecraft:saddle",
+  "x": 3,
+  "y": 7,
+  "deps": {
+    "all": [
+      "transportation/waystones"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:saddle",
+      "type": "item"
+    },
+    {
+      "type": "advancement",
+      "title": "Mount and Tame a Horse",
+      "advancement": "icys-better-horses:hold_your_horses"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:apple",
+      "count": 16,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

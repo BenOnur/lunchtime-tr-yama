@@ -1,0 +1,53 @@
+{
+  "title": "Tuzlu Su Olta Balıkçılığı",
+  "description": [
+    "Head out to the ocean and the beach to fish in salt water. Here's what you can catch:",
+    "",
+    "• §6Deepjaw Herring:§r Okyanuslarda ısırırlar.",
+    "• §6Kırmızı Ton Balığı:§r Geceleri okyanuslarda ısırırlar.",
+    "• §6İstiridye:§r Bunlar sahilleri ısırır. Bir deniz tarağını kumun üzerine koyun ve yavaşça inciye dönüşsün. İnciyi almak için açıldığında tıklayın."
+  ],
+  "icon": "starcatcher:deepjaw_herring",
+  "x": 3,
+  "y": 7,
+  "deps": {
+    "all": [
+      "fishing/freshwater_angling"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:deepjaw_herring",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:redscaled_tuna",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:clam",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher:pearl",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:prismarine_shard",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:sea_pickle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare"
+}

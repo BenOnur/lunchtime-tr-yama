@@ -1,0 +1,46 @@
+{
+  "title": "Netherit Yükseltmeleri",
+  "description": [
+    "Elmas teçhizatı Netherite'e yükseltmek için bir Netherite Yükseltme Demircilik Şablonuna ihtiyacınız olacak.",
+    "",
+    "Şablonu piglin burçlarına baskın yaparak bulabilirsiniz. 7 elmas ve netherrack içeren bir işçilik masasında kopyalayın, böylece asla tükenmezsiniz.",
+    "",
+    "İşler: Netherite Külçelerinin Miner 30'a ihtiyacı var. Bu işe sahip biri bunu sizin için yapabilir."
+  ],
+  "icon": "simplyswords:netherite_longsword{Damage:0}",
+  "x": 8.5,
+  "y": 4,
+  "deps": {
+    "all": [
+      "armour_and_weapons/diamond_blades"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "simplyswords:netherite_longsword",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:netherite_scrap",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

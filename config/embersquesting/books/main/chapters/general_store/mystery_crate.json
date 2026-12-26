@@ -1,0 +1,43 @@
+{
+  "title": "Gizemli Sandık",
+  "description": [
+    "Rastgele bir hazine.",
+    "",
+    "Grubunuz Lokantayı açtığında kilidi açılır.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "minecraft:chest",
+  "x": 12,
+  "y": 9.0,
+  "deps": {
+    "all": [
+      "grand_opening/tier_1_diner"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:cog",
+      "count": 2,
+      "mode": "consume",
+      "title": "Pay 2 Cogs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "table",
+      "table": "mystery_crate"
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

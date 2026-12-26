@@ -1,0 +1,47 @@
+{
+  "title": "Arıcı",
+  "description": [
+    "Dolu bir kovandan bal şişeleyerek, petek kırkarak veya arı yetiştirerek Arıcının seviyesini yükseltirsiniz. Kovanın altında kamp ateşi tutmak size biraz ekstra fayda sağlar.",
+    "",
+    "Vahşi bir yuva bulun ve biraz bal şişeleyin. Kendi kovanlarınızı oluşturmak için Beekeeper 5'e ihtiyacınız olacak."
+  ],
+  "icon": "minecraft:honey_bottle",
+  "x": 10,
+  "y": 12,
+  "deps": {
+    "all": [
+      "lunchtime_jobs"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "minecraft:honey_bottle",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:glass_bottle",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 75
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "beekeeper"
+  ],
+  "lines_in": "hover"
+}

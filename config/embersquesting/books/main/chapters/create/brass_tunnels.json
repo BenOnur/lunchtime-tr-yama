@@ -1,0 +1,45 @@
+{
+  "title": "Pirinç Tüneller",
+  "description": [
+    "§6Pirinç Tünelleri, eşyaların kemerlerinizde nereye takılacağı konusunda size çok daha fazla kontrol sağlar.",
+    "",
+    "Bunları yan yana oturan kemerlerin üzerine yerleştirin. Öğeleri şeritler arasında bölebilir, filtreleyebilir, sırayla her şeride gönderebilir veya birkaç şeridin senkronize olarak hareket etmesini sağlayabilirler.",
+    "",
+    "§7İşler: Mühendise ihtiyaç var 20.§r"
+  ],
+  "icon": "create:brass_tunnel",
+  "x": 9.5,
+  "y": 0.5,
+  "deps": {
+    "all": [
+      "create/brass_funnels"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:brass_tunnel",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:brass_casing",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "create:belt_connector",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

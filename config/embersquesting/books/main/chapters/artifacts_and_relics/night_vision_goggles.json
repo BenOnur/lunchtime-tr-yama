@@ -1,0 +1,48 @@
+{
+  "title": "Gece Görüş Gözlüğü",
+  "description": [
+    "Bu gözlükleri taktığınızda kalıcı gece görüşüne sahip olursunuz.",
+    "",
+    "Zifiri karanlık mağaralar ve karanlık Nether atıkları bile tamamen aydınlatılmış gibi görünür, böylece her yere meşale yerleştirmeden keşfedebilirsiniz."
+  ],
+  "icon": "artifacts:night_vision_goggles",
+  "x": 18.5,
+  "y": 5,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:night_vision_goggles",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "spelunkery:glowstick",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:coal",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

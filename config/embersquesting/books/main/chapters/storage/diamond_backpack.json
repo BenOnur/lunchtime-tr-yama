@@ -1,0 +1,38 @@
+{
+  "title": "Elmas Sırt Çantası",
+  "description": [
+    "§bDiamond Backpack§r'a yükseltme size 108 yuva ve 5 yükseltme yuvası sağlar.",
+    "",
+    "Bu, sırtınızda hem ganimet hem de yükseltmeler için bolca alana sahip iki adet çift sandık alanı anlamına gelir."
+  ],
+  "icon": "sophisticatedbackpacks:diamond_backpack",
+  "x": 15,
+  "y": 1,
+  "deps": {
+    "all": [
+      "storage/your_first_backpack"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "sophisticatedbackpacks:diamond_backpack",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "sophisticatedbackpacks:magnet_upgrade",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:diamond",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Relics'e hoş geldiniz",
+  "description": [
+    "Kalıntılar, kendi yetenek ağaçlarıyla birlikte gelen antikalardır. Bunları yapı sandıklarında nadir ganimet olarak bulacaksınız.",
+    "",
+    "Bir kalıntının ipucu, onu araştırmak için hangi tuşa basılması gerektiğini gösterir. Kalıntı deneyimi kazanmak ve yükseltmelerin kilidini açmak için yeteneklerini kullanın."
+  ],
+  "icon": "relics:relic_experience_bottle",
+  "x": 3.5,
+  "y": 6,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Discovering Relics",
+      "icon": "relics:relic_experience_bottle"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "table",
+      "table": "relic_cache"
+    }
+  ],
+  "optional": true,
+  "size": 1.5,
+  "shape": "octagon",
+  "tags": [
+    "optional"
+  ]
+}

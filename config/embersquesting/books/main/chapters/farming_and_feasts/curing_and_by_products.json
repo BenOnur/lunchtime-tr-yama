@@ -1,0 +1,55 @@
+{
+  "title": "Kürleme ve Yan Ürünler",
+  "description": [
+    "İyi bir kasap hayvanın her parçasını kullanır. Bundan en iyi şekilde nasıl yararlanabileceğiniz aşağıda açıklanmıştır:",
+    "",
+    "• §6Deri:§r Deriyi Cilt Rafına koyun, tuzlayın ve ıslak bir süngerle, bir bez parçasıyla veya bir şişe suyla ıslatın. Biraz zaman verin ve deriye sertleşir.",
+    "• §6Tuz:§r Havzalardan, su altındaki tuz disklerinden veya okyanuslardaki tuz oluşumlarından elde edebilirsiniz.",
+    "• §6Hayvan Yağı:§r Kasaplık yaparken bu düşer. Mumlar için veya zayıf fırın yakıtı olarak kullanın.",
+    "",
+    "Jobs: the Skin Rack needs Butcher 5. If it's not your job, a friend or a shop can sell you one."
+  ],
+  "icon": "butchery:skin_rack",
+  "x": 7,
+  "deps": {
+    "all": [
+      "farming_and_feasts/dressing_and_carving"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "butchery:skin_rack",
+      "type": "item"
+    },
+    {
+      "item": "butchery:salt",
+      "type": "item"
+    },
+    {
+      "item": "butchery:animal_fat",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:leather",
+      "type": "item",
+      "count": 6
+    },
+    {
+      "item": "butchery:salt",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:bone_meal",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ],
+  "shape": "circle"
+}

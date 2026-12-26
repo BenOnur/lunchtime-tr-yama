@@ -1,0 +1,67 @@
+{
+  "title": "Uzaktan Erişim",
+  "description": [
+    {
+      "align": "center",
+      "color": "#BA68C8",
+      "text": "§d§lWireless Warehouse Remote",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    "Sadece üç sopa ve bir parça demir almak için her zaman deponuza koşmak istemezsiniz.",
+    "",
+    "• Bir §6Kablosuz Terminal§r oluşturun.",
+    "• 16 blok ötedeki Depolama veya Üretim Terminaline bakın ve o terminali açmak için sağ tıklayın.",
+    "",
+    "Artık terminale kadar yürümeden eşyaları alabilirsiniz.",
+    "",
+    "İşler: Kablosuz Terminalin Builder 20'ye ihtiyacı var. Bu sizin işiniz değilse, bir arkadaşınız veya bir mağaza size bir tane satabilir.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "toms_storage:ts.wireless_terminal",
+        "toms_storage:ts.adv_wireless_terminal"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "toms_storage:ts.wireless_terminal",
+  "x": 9,
+  "y": 5,
+  "deps": {
+    "all": [
+      "storage/storage_simplified"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "toms_storage:ts.wireless_terminal",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:ender_pearl",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:glowstone_dust",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

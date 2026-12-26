@@ -1,0 +1,42 @@
+{
+  "title": "Cincinnasite Postası",
+  "description": [
+    "Cincinnasite zırhı, Nether'deki Cincinnasite Cevherinden çıkardığınız Cincinnasite'den yapılır.",
+    "",
+    "Sizi demirden biraz daha iyi korur, ancak daha hızlı aşınır. Büyüleri de iyi alır ama elmas kadar güçlü değildir.",
+    "",
+    "İşler: Cincinnasite Chestplate'in Demirci 10'a ihtiyacı var. Bu işi yapan biri bunu sizin için de yapabilir."
+  ],
+  "icon": "betternether:cincinnasite_chestplate{Damage:0}",
+  "x": 3,
+  "y": 24,
+  "deps": {
+    "all": [
+      "armour_and_weapons/diamond_armor"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "betternether:cincinnasite_chestplate",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "betternether:cincinnasite_ingot",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "betternether:nether_ruby",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

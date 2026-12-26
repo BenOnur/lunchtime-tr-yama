@@ -1,0 +1,42 @@
+{
+  "title": "Öğe Dönüşüm Hunileri",
+  "description": [
+    "Öğe hunileri kaplarınızı taşıma bantlarınıza bağlar.",
+    "",
+    "Eşyaları kemerlere göndermek veya altından geçen eşyaları almak için sandığın üzerine Andezit veya Pirinç Huni yerleştirin."
+  ],
+  "icon": "create:andesite_funnel",
+  "x": 11.5,
+  "y": 2.5,
+  "deps": {
+    "all": [
+      "create/brass_alloying"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:andesite_funnel",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:depot",
+      "type": "item"
+    },
+    {
+      "item": "create:chute",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

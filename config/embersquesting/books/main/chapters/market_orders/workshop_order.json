@@ -1,0 +1,46 @@
+{
+  "title": "Atölye Siparişi",
+  "description": [
+    "Demiryolu ekibinin parçalara ihtiyacı var. Andezit alaşımı ve dişli çarklar lütfen.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "create:cogwheel",
+  "x": 4,
+  "y": 5,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:andesite_alloy",
+      "count": 32,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "create:cogwheel",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:cog",
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

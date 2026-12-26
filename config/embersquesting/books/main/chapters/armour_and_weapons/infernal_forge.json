@@ -1,0 +1,31 @@
+{
+  "title": "Cehennem Demirhanesi",
+  "description": [
+    "Adında \"Forge\" olmasına rağmen Cehennem Demirhanesi bir üretim istasyonu değildir. Cataclysm'in ağır çekiç silahlarından biridir ve kazma gibi kazma da yapabilir."
+  ],
+  "icon": "cataclysm:infernal_forge",
+  "x": 1,
+  "y": 8,
+  "tasks": [
+    {
+      "item": "cataclysm:infernal_forge",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "cataclysm:ignitium_ingot",
+      "type": "item"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:magma_cream",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "rsquare"
+}

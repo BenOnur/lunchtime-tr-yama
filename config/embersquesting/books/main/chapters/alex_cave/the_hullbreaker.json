@@ -1,0 +1,76 @@
+{
+  "title": "Gövdekıran",
+  "description": [
+    {
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "idle",
+      "entity": "alexscaves:hullbreaker",
+      "height": 115,
+      "type": "entity",
+      "scale": 20.0
+    },
+    "Hullbreaker, Abisal Uçurum'da parlayan her şeyi avlayan dev bir balıktır. Öldüğünde yediği şeyleri tükürür; bunlar arasında Enigmatik Motor ve Ölümsüz Embriyo da olabilir.",
+    "",
+    "Su nefesini getirin. Sizi bulmasını istemiyorsanız ışıkları ve parlak efektleri kapatın.",
+    {
+      "items": [
+        "alexscaves:immortal_embryo",
+        "alexscaves:enigmatic_engine",
+        "alexscaves:scrap_metal"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "alexscaves:enigmatic_engine",
+  "x": 4,
+  "y": 4,
+  "deps": {
+    "all": [
+      "alex_cave/the_abyssal_chasm"
+    ]
+  },
+  "tasks": [
+    {
+      "entity": "alexscaves:hullbreaker",
+      "type": "kill",
+      "title": "Slay a Hullbreaker",
+      "icon": "alexscaves:enigmatic_engine"
+    },
+    {
+      "item": "alexscaves:enigmatic_engine",
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:immortal_embryo",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:heart_of_the_sea",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:prismarine_crystals",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "type": "xp",
+      "points": 400
+    }
+  ],
+  "optional": true,
+  "size": 1.25,
+  "shape": "octagon",
+  "tags": [
+    "optional"
+  ]
+}

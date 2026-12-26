@@ -1,0 +1,42 @@
+{
+  "title": "Koro Totemi",
+  "description": [
+    "Koro Totemi sizi öldürebilecek bir darbeden kurtarır.",
+    "",
+    "Ölmek yerine başka bir yere ışınlanırsınız ve biraz sağlığınıza kavuşursunuz. Bu olduğunda totem tükenir."
+  ],
+  "icon": "artifacts:chorus_totem",
+  "x": 13.5,
+  "y": 7,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:chorus_totem",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "table",
+      "table": "relic_cache"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

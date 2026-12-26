@@ -1,0 +1,260 @@
+{
+  "profession": "lunchtimejobs:blacksmith",
+  "tiers": [
+    {
+      "level": 5,
+      "key": "weapon_forms",
+      "name": "Silah Kalıpları",
+      "description": "Yeni tür silahlar döv.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "iron_forms",
+          "name": "Demir Silah Kalıpları",
+          "description": "Demir Simply Swords silahları döv.",
+          "items": [
+            "simplyswords:iron_*"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "gold_forms",
+          "name": "Altın Silah Kalıpları",
+          "description": "Altın Simply Swords silahları döv.",
+          "items": [
+            "simplyswords:gold_*"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "key": "cincinnasite",
+      "name": "Elmas ve Nether Demircisi",
+      "description": "Nether'dan elmas silahlar ve sinsinasit.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "forms",
+          "name": "Elmas Silah Kalıpları",
+          "description": "Elmas Simply Swords silahları döv.",
+          "items": [
+            "simplyswords:diamond_*"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "cincinnasite_gear",
+          "name": "Sinsinasit Ekipmanı",
+          "description": "Sinsinasit aletler, makaslar, zırhlar, ocak ve örs döv.",
+          "items": [
+            "betternether:cincinnasite_sword",
+            "betternether:cincinnasite_pickaxe",
+            "betternether:cincinnasite_axe",
+            "betternether:cincinnasite_shovel",
+            "betternether:cincinnasite_hoe",
+            "betternether:cincinnasite_helmet",
+            "betternether:cincinnasite_chestplate",
+            "betternether:cincinnasite_leggings",
+            "betternether:cincinnasite_boots",
+            "betternether:cincinnasite_shears",
+            "betternether:cincinnasite_forge",
+            "betternether:cincinnasite_anvil"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "key": "weaponsmith",
+      "name": "Elmas Keskinlik",
+      "description": "Sinsinasit aletleri elmasla keskinleştir.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "cincinnasite_diamond",
+          "name": "Elmas Sinsinasit Aletler",
+          "description": "Sinsinasit aletleri elmasla yükselt.",
+          "items": [
+            "betternether:cincinnasite_sword_diamond",
+            "betternether:cincinnasite_pickaxe_diamond",
+            "betternether:cincinnasite_axe_diamond",
+            "betternether:cincinnasite_shovel_diamond",
+            "betternether:cincinnasite_hoe_diamond"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "key": "nether_ruby",
+      "name": "Yakut Demircisi",
+      "description": "Nether yakut ekipmanı döv.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "nether_ruby_gear",
+          "name": "Nether Yakut Ekipmanı",
+          "description": "Nether yakut aletler ve zırhlar döv.",
+          "items": [
+            "betternether:nether_ruby_sword",
+            "betternether:nether_ruby_pickaxe",
+            "betternether:nether_ruby_axe",
+            "betternether:nether_ruby_shovel",
+            "betternether:nether_ruby_hoe",
+            "betternether:nether_ruby_helmet",
+            "betternether:nether_ruby_chestplate",
+            "betternether:nether_ruby_leggings",
+            "betternether:nether_ruby_boots"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 25,
+      "key": "netherite_smithing",
+      "name": "Netherite Demirciliği",
+      "description": "Ekipmanları netherite'a yükselt.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "netherite_gear",
+          "name": "Netherite Aletler ve Zırhlar",
+          "description": "Elmas alet ve zırhları netherite'a yükselt ve yükseltme şablonunu kopyala.",
+          "items": [
+            "minecraft:netherite_sword",
+            "minecraft:netherite_pickaxe",
+            "minecraft:netherite_axe",
+            "minecraft:netherite_shovel",
+            "minecraft:netherite_hoe",
+            "minecraft:netherite_helmet",
+            "minecraft:netherite_chestplate",
+            "minecraft:netherite_leggings",
+            "minecraft:netherite_boots",
+            "minecraft:netherite_upgrade_smithing_template",
+            "betterend:netherite_hammer",
+            "crittersandcompanions:netherite_dragonfly_armor"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "netherite_forms",
+          "name": "Netherite Silah Kalıpları",
+          "description": "Simply Swords silahlarını netherite'a yükselt.",
+          "items": [
+            "simplyswords:netherite_*"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 30,
+      "key": "runic_forms",
+      "name": "Rünlü ve Alevli Yakut",
+      "description": "Rünlü silahlar ve alevli yakut ekipmanı.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "runic_forms",
+          "name": "Rünlü Silah Kalıpları",
+          "description": "Rünlü Simply Swords silahları döv.",
+          "items": [
+            "simplyswords:runic_rapier",
+            "simplyswords:runic_cutlass",
+            "simplyswords:runic_katana",
+            "simplyswords:runic_sai",
+            "simplyswords:runic_claymore",
+            "simplyswords:runic_longsword",
+            "simplyswords:runic_twinblade",
+            "simplyswords:runic_glaive",
+            "simplyswords:runic_spear",
+            "simplyswords:runic_chakram",
+            "simplyswords:runic_scythe",
+            "simplyswords:runic_greataxe",
+            "simplyswords:runic_greathammer",
+            "simplyswords:runic_halberd",
+            "simplyswords:runic_warglaive"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "flaming_ruby_gear",
+          "name": "Alevli Yakut Ekipmanı",
+          "description": "Nether yakut ekipmanı alevli yakuta yükselt ve şablonunu kopyala.",
+          "items": [
+            "betternether:flaming_ruby_sword",
+            "betternether:flaming_ruby_pickaxe",
+            "betternether:flaming_ruby_axe",
+            "betternether:flaming_ruby_shovel",
+            "betternether:flaming_ruby_hoe",
+            "betternether:flaming_ruby_helmet",
+            "betternether:flaming_ruby_chestplate",
+            "betternether:flaming_ruby_leggings",
+            "betternether:flaming_ruby_boots",
+            "betternether:flaming_ruby_upgrade_smithing_template"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 35,
+      "key": "runesmith",
+      "name": "Rün Demircisi",
+      "description": "Silahlarına rünler işle.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "runic_forge",
+          "name": "Rün Ocağı",
+          "description": "Rün ocağını üret.",
+          "items": [
+            "simplyswords:runic_forge"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "socket_gems",
+          "name": "Mücevher Yuvası",
+          "description": "Rünlü ve netherlı mücevherler üret.",
+          "items": [
+            "simplyswords:runefused_gem",
+            "simplyswords:netherfused_gem"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    }
+  ],
+  "legacy": [
+    {
+      "key": "r3_netherite_forms",
+      "level": 20,
+      "reward": "netherite_forms",
+      "name": "Netherite Weapon Forms",
+      "description": "You had this at level 20 before it moved to level 25, so you keep it."
+    }
+  ]
+}

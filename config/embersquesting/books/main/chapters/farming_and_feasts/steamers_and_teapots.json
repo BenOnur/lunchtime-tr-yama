@@ -1,0 +1,52 @@
+{
+  "title": "Vapurlar ve Çaydanlıklar",
+  "description": [
+    "Bazı çörekler ve köfteleri buharda pişirmek veya bir demlik çay demlemek mi istiyorsunuz? İşte nasıl:",
+    "",
+    "• §6Buharlı Pişiriciler:§r Sekiz adete kadar Buharlı Pişiriciyi üst üste koyun, ardından gizlice çörekler ve köfteleri buharda pişirmeye başlamak için sağ tıklayın.",
+    "• §6Çaydanlık:§r Çay demlemek için bir ısı kaynağına, en az 1000 mB çay sıvısına ve çay bazına ihtiyaç duyar.",
+    "",
+    "İşler: Steamer'ın Chef 5'e ihtiyacı var. Bu sizin işiniz değilse, bir arkadaşınız veya bir mağaza size bir tane satabilir."
+  ],
+  "icon": "kaleidoscope_cookery:steamer",
+  "x": 14,
+  "y": 10,
+  "deps": {
+    "all": [
+      "farming_and_feasts/prep_and_roasting"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "kaleidoscope_cookery:steamer",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_cookery:baozi",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_cookery:teapot",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "kaleidoscope_cookery:barley_tea",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_cookery:teapot",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_cookery:steamer",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Çiftlik sahibi",
+  "description": [
+    "Hayvanlara baktığınız için Rancher XP kazanırsınız: üreme, sağma, kırkma, yumurta toplama, bebek yetiştirme ve atları evcilleştirme.",
+    "",
+    "Başlamak için birkaç hayvan yetiştirin."
+  ],
+  "icon": "minecraft:lead",
+  "x": 10,
+  "y": 4,
+  "deps": {
+    "all": [
+      "lunchtime_jobs"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "stat",
+      "stat": "minecraft:animals_bred",
+      "min": 5,
+      "since_start": true,
+      "title": "Breed 5 animals",
+      "icon": "minecraft:wheat"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:wheat",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 75
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "rancher"
+  ],
+  "lines_in": "hover"
+}

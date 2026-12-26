@@ -1,0 +1,55 @@
+{
+  "title": "Gizli Gözler",
+  "description": [
+    "Öğle Yemeğinde End Portal'ı açmak için, Eyes of Ender yerine §6End Remastered§r'dan 12 farklı özel göze ihtiyacınız olacak.",
+    "",
+    "Bu nadir gözleri toplamak için sahillerdeki gömülü hazine sandıklarını, Usta Rahip köylülerinin ticaretini ve karlı eskimo kulübelerindeki bodrum sandıklarını kontrol edin."
+  ],
+  "icon": "endrem:black_eye{Damage:0}",
+  "x": 12.5,
+  "y": 5,
+  "deps": {
+    "any": [
+      "overworld/surface_temples",
+      "overworld/illager_strongholds",
+      "overworld/ocean_monuments"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "endrem:black_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:cold_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:evil_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:ender_pearl",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:blaze_powder",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare"
+}

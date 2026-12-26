@@ -1,0 +1,43 @@
+{
+  "title": "Engineer's Toolkit",
+  "description": [
+    "Şaftlarınızı, Dişli Çarklarınızı, kayışlarınızı ve mahfazalarınızı tek bir yerde tutmak için bir §6Alet Kutusu§r oluşturun. Çok sayıda 8 farklı türde eşya tutabilir.",
+    "",
+    "Place it down, then hold §6O§r (the toolbox key) while you're nearby to pull its items into your hotbar. If you break it or pick it up, it keeps everything inside."
+  ],
+  "icon": "create:white_toolbox",
+  "x": 10.5,
+  "y": 13.5,
+  "deps": {
+    "all": [
+      "create/getting_started_with_create"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "title": "Craft a Toolbox (any colour)",
+      "tag": "create:toolboxes"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:clipboard",
+      "type": "item"
+    },
+    {
+      "item": "create:speedometer",
+      "type": "item"
+    },
+    {
+      "item": "create:stressometer",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "size": 1.5,
+  "shape": "circle"
+}

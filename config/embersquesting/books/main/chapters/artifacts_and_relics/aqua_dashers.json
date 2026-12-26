@@ -1,0 +1,48 @@
+{
+  "title": "Aqua Dashers",
+  "description": [
+    "Su üzerinde koşmak ister misin? Aqua-Dashers, koşarken suyun üstünde koşmanıza olanak tanır.",
+    "",
+    "Sadece koşmaya devam et. Durursanız doğrudan suya düşersiniz."
+  ],
+  "icon": "artifacts:aqua_dashers",
+  "x": 15.5,
+  "y": 11.5,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:aqua_dashers",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:prismarine_crystals",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:sea_pickle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Korku Yayı",
+  "description": [
+    "Bu yay, Forlorn Hollows'taki Forsaken'dan gelen Pure Darkness ile yapılmıştır. Ateş ettiğinizde hedefinizin üzerine ok yağmuru yağar."
+  ],
+  "icon": "alexscaves:dreadbow{Damage:0}",
+  "x": 3,
+  "y": 19,
+  "deps": {
+    "all": [
+      "armour_and_weapons/hunting_bow"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "alexscaves:dreadbow",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:seeking_arrow",
+      "type": "item",
+      "count": 12
+    },
+    {
+      "item": "alexscaves:dark_tatters",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Yıldız Avcısı Suşi",
+  "description": [
+    "Ödül yakalayıcıları lezzetli suşi ruloları yapar. Bunları nasıl yapacağınız aşağıda açıklanmıştır:",
+    "",
+    "• §6Nigiri:§r Bir Tencerede Yıldız Yakalanmış Filetoyu iki pirinçle pişirin.",
+    "• §6Hosomaki:§r Filetoya ve iki pirince yosun ekleyin."
+  ],
+  "icon": "starcatcher_delight:nigiri_common",
+  "x": 11,
+  "y": 7,
+  "deps": {
+    "all": [
+      "fishing/fish_and_chips"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher_delight:nigiri_common",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher_delight:hosomaki_common",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher_delight:uramaki_rare",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "farmersdelight:rice",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:dried_kelp",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare"
+}

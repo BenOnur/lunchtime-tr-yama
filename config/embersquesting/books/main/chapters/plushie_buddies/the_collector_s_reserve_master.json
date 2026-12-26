@@ -1,0 +1,58 @@
+{
+  "title": "§6Koleksiyoncunun Yedeği Ustası§r",
+  "description": [
+    "18 Koleksiyoncu Yedeği ticaretinin tümünü tamamlayın",
+    "Her üst düzey kale, anıt ve konak ticareti yapılır!",
+    "",
+    "Wither Skeleton Skull ve Totem gibi nadir ödüllerden vazgeçmek ucuz değildi, ancak peluş dizilişiniz muhteşem görünüyor. §5Gizli Sırlar (Kademe 4)§r'nin kilidi artık tamamen açıldı."
+  ],
+  "icon": "minecraft:nether_star",
+  "x": 13,
+  "y": 16.2,
+  "deps": {
+    "all": [
+      "plushie_buddies/infernal_blaze_exchange",
+      "plushie_buddies/weeping_ghast_exchange",
+      "plushie_buddies/charred_wither_guard_exchange",
+      "plushie_buddies/bartering_piglin_exchange",
+      "plushie_buddies/brutal_bastion_champion_exchange",
+      "plushie_buddies/undead_swarm_piglin_exchange",
+      "plushie_buddies/crimson_hoglin_exchange",
+      "plushie_buddies/rabid_zoglin_exchange",
+      "plushie_buddies/purpur_shulker_exchange",
+      "plushie_buddies/prismatic_guardian_exchange",
+      "plushie_buddies/elder_leviathan_exchange",
+      "plushie_buddies/outpost_pillager_exchange",
+      "plushie_buddies/woodland_vindicator_exchange",
+      "plushie_buddies/dark_arcanist_evoker_exchange",
+      "plushie_buddies/spectral_vex_exchange",
+      "plushie_buddies/war_beast_ravager_exchange",
+      "plushie_buddies/cured_villager_exchange",
+      "plushie_buddies/whirlwind_breeze_exchange"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Tier 3 Mastery"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "numismatics:cog"
+    },
+    {
+      "type": "xp",
+      "levels": 5
+    }
+  ],
+  "lines_in": "hover",
+  "size": 1.5,
+  "shape": "rsquare"
+}

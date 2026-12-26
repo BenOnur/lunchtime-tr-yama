@@ -1,0 +1,40 @@
+{
+  "title": "Petek",
+  "description": [
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "minecraft:honeycomb",
+  "x": 12,
+  "y": 3.5,
+  "deps": {
+    "all": [
+      "general_store/welcome_to_the_store"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1,
+      "mode": "consume",
+      "title": "Pay 1 Sprocket"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:honeycomb",
+      "count": 4
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

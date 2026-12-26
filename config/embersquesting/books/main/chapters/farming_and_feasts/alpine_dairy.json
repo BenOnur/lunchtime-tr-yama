@@ -1,0 +1,64 @@
+{
+  "title": "Alp Süt Ürünleri",
+  "description": [
+    "Yayla çayırları peynir yapmak için harika yerlerdir. İşte nasıl çalışıyor:",
+    "",
+    "• §6Rennet:§r Çerçeveli bir Pişirme Kazanı kurun ve suyla doldurun. Rennet yapmak için yumurtayı, tuzu ve bir cam şişeyi pişirin.",
+    "• §6Peynir Çarkı:§r Peynir Presine bir kova süt ve Rennet koyun.",
+    "• §6Atıştırmalıklar:§r Atıştırmalık istediğinizde bir Peynir Çarkını dört Parça Peynire dönüştürün.",
+    "",
+    "İşler: Cheese Press'in Rancher 20'ye ihtiyacı var. Bu sizin işiniz değilse, bir arkadaşınız veya bir mağaza size bir tane satabilir."
+  ],
+  "icon": "meadow:cheese_form",
+  "x": 7,
+  "y": 10,
+  "deps": {
+    "all": [
+      "farming_and_feasts/farming_and_feasts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "meadow:cooking_cauldron",
+      "type": "item"
+    },
+    {
+      "item": "meadow:frame",
+      "type": "item"
+    },
+    {
+      "item": "meadow:rennet",
+      "type": "item"
+    },
+    {
+      "item": "meadow:cheese_form",
+      "type": "item"
+    },
+    {
+      "item": "meadow:cheese_block",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "meadow:alpine_salt",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "meadow:cheese_stick",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:bucket",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

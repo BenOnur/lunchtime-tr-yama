@@ -1,0 +1,42 @@
+{
+  "title": "Radyal Şasi",
+  "description": [
+    "Radyal Şasi aynı katman üzerinde çevrelerindeki blokları daire şeklinde tutar. İlk olarak, yapışkan hale getirmek için slime içeren bir yan yüze sağ tıklayın.",
+    "",
+    "Bu dairenin ne kadar büyük olduğunu ayarlamak için bir İngiliz anahtarı kullanın. Büyük yuvarlak yel değirmenleri, et lokantaları veya yuvarlak çiftlik süpürücüleri inşa etmek için kullanışlıdır."
+  ],
+  "icon": "create:radial_chassis",
+  "x": 19,
+  "y": 19,
+  "deps": {
+    "all": [
+      "create/andesite_alloy"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:radial_chassis",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:super_glue",
+      "type": "item"
+    },
+    {
+      "item": "create:linear_chassis",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Mechanical Belts",
+  "description": [
+    "Mekanik Kayışlar eşyaları düz zeminde ve yokuş yukarı veya aşağı doğru taşır.",
+    "",
+    "Bir Mekanik Kayışla aynı yöne bakan iki Şaftı birbirine bağlamak için sağ tıklayın. Kemerler eşyaları düz veya eğimli olarak taşıyabilir ve tüm uzunlukları boyunca dönüş yapabilirler."
+  ],
+  "icon": "create:belt_connector",
+  "x": 20,
+  "y": 14,
+  "deps": {
+    "all": [
+      "create/andesite_alloy"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:belt_connector",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:shaft",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "create:andesite_casing",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

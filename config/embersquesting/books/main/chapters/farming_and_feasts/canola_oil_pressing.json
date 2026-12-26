@@ -1,0 +1,62 @@
+{
+  "title": "Kanola Yağı Presleme",
+  "description": [
+    "Yemeklik yağ, kızartmalarınızı ve kızartmalarınızı çok daha zengin hale getirir. İşte kendinizinkini nasıl yapacağınız:",
+    "",
+    "• §6Kanola Tozu:§r Kanola Tohumlarını Değirmen Taşında veya Create kırma çarklarıyla öğütün.",
+    "• §6Yağlı Kek:§r Bir buğdayın etrafında sekiz Kanola Tozu hazırlayın.",
+    "• §6Presleme:§r Yağlı Kekleri Ahşap Yağ Presine yükleyin ve yağ, yakındaki Büyük Kazan'a aksın.",
+    "• §6Buckets:§r Create Spout, bir kovayı kanola yağıyla doldurabilir.",
+    "",
+    "İşler: Ahşap Yağ Presi ve Büyük Kazan'ın Şef 10'a ihtiyacı var."
+  ],
+  "icon": "kaleidoscope_grilling:oil_press",
+  "x": 16,
+  "y": 8,
+  "deps": {
+    "all": [
+      "farming_and_feasts/prep_and_roasting"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "kaleidoscope_grilling:oil_press",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_grilling:big_vat",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_grilling:oil_cake",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_grilling:canola_oil_bucket",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "kaleidoscope_grilling:canola_seeds",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "kaleidoscope_cookery:oil",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:glass_bottle",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

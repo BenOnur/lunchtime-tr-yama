@@ -1,0 +1,43 @@
+{
+  "id": "farming_and_feasts/a_finishing_touch",
+  "chapter": "farming_and_feasts",
+  "title": "A Finishing Touch",
+  "description": [
+    "Kıyafetinize bu son detayı eklemek ister misiniz? İşte nasıl:",
+    "",
+    "• §6 Kalıp: §r Tahtalardan ve çubuklardan bir tane yapın, ardından yıldızlar, patiler, çiçekler veya dama gibi bir desen seçmek için onu bir taş kesme makinesine koyun. Şablon, Boyama Fıçısındaki bir öğeye iki boya koymanıza olanak tanır.",
+    "• §6Gerdanlık:§r Bir taş kesme makinesinde deriyi Deri Şeritler halinde kesin, ardından dört şeridi bir Gerdanlık haline getirin. Attığınız her adımda bir Yaka Çanı cazibesi çınlıyor."
+  ],
+  "icon": "weaversparadise:base_stencil",
+  "x": 3.0,
+  "y": 16.0,
+  "shape": "rsquare",
+  "size": 1.1,
+  "deps": {
+    "all": [
+      "farming_and_feasts/wear_your_creativity",
+      "farming_and_feasts/the_cozy_collection"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "weaversparadise:base_stencil"
+    },
+    {
+      "type": "item",
+      "item": "weaversparadise:choker"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "weaversparadise:bell"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true
+}

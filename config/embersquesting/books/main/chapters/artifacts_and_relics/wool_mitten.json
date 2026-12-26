@@ -1,0 +1,40 @@
+{
+  "title": "Yün Eldiven",
+  "description": [
+    "Yün Eldivenler, donmuş kartopu yapmak için boş elinizle karı toplamanıza olanak tanır. Vurdukları her şeye hasar verip sersemletirler ve yakındaki hedefleri dondururlar."
+  ],
+  "icon": "relics:wool_mitten",
+  "x": 7,
+  "y": 7,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:wool_mitten",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    },
+    {
+      "table": "relic_cache",
+      "type": "table"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

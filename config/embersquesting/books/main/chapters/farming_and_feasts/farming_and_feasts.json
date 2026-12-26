@@ -1,0 +1,75 @@
+{
+  "title": "Çiftçilik ve Bayramlar",
+  "description": [
+    {
+      "type": "label",
+      "text": "§2§lFarming & Feasts — The Culinary Heart of Lunchtime",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#558B2F"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "Yemek öğle yemeğinin kalbidir. Çok sayıda farklı yemek pişirmek sizi tok tutar, size bir süre süren bufflar verir ve Spice of Life aracılığıyla maksimum kalplerinizi sonsuza dek artırır. İşte nasıl başlayacağınız:",
+    "",
+    "• §6Çiftçilik:§r Yabani bitkileri tatlı suya yakın işlenmiş topraklara ekin.",
+    "• §6Hazırlık:§r Malzemeleri kesme tahtası üzerinde çakmaktaşı veya demir bıçakla doğrayın.",
+    "• §6Yemek Pişirme:§r Tencerelerde, Tavalarda ve Tavalarda doyurucu yemekler pişirin.",
+    "• §6Satış:§r Satış Kutusundaki ekstra hasadınızı madeni para karşılığında satın.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "farmersdelight:cooking_pot",
+        "farmersdelight:skillet",
+        "farmersdelight:cutting_board",
+        "farmersdelight:roast_chicken_block"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "farmersdelight:cooking_pot",
+  "x": 9,
+  "y": 6,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Welcome, Chef!",
+      "icon": "farmersdelight:cooking_pot"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:tomato_seeds",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "farmersdelight:cabbage_seeds",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "farmersdelight:onion",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "farmersdelight:apple_cider",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ],
+  "size": 1.5,
+  "shape": "gear"
+}

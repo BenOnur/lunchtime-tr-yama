@@ -1,0 +1,34 @@
+{
+  "title": "Raygun",
+  "description": [
+    "Bölünebilir Çekirdek, Uranyum Çubuklar ve Polimer Plakalardan yapın. Yakıt olarak Uranyum Çubuklarını kullanır.",
+    "",
+    "Raygun, yolundaki her şeye hızla çarpan ve hedefleri Işınlanmış halde bırakan bir radyoaktif enerji ışınını fırlatır."
+  ],
+  "icon": "alexscaves:raygun",
+  "x": 5,
+  "y": 16,
+  "tasks": [
+    {
+      "item": "alexscaves:raygun",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:uranium_rod",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "alexscaves:polymer_plate",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Plastik İçme Şapkası",
+  "description": [
+    "Plastik İçme Şapkası, Yenilik İçme Şapkası gibi çalışır. Çok daha hızlı içersiniz ve biraz daha hızlı yersiniz.",
+    "",
+    "Buff iksirlerinizi ve iyileştirme iksirlerinizi hızlıca için, böylece zihninizi dövüşe odaklayabilirsiniz."
+  ],
+  "icon": "artifacts:plastic_drinking_hat",
+  "x": 20.5,
+  "y": 7,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:plastic_drinking_hat",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "table",
+      "table": "relic_cache"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

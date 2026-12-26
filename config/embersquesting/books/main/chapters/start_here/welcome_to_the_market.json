@@ -1,0 +1,52 @@
+{
+  "title": "Piyasaya hoş geldiniz",
+  "description": [
+    {
+      "align": "center",
+      "color": "#F39C12",
+      "text": "§e§lThe Lunchtime Coin Economy §6✦",
+      "scale": 1.2,
+      "type": "label"
+    },
+    "Bu paketteki para Create: Numismatics'ten alınan gerçek paralardır. İşte nasıl toplandıkları:",
+    "• 8 Spurs 1 Eğim yapar.",
+    "• 2 Eğim 1 Dişli yapar.",
+    "• 4 Dişli 1 Dişli yapar.",
+    "• 8 Çark 1 Taç eder.",
+    "• 8 Taç 1 Güneş eder.",
+    "",
+    "Bazı görevlerden, Satış Kutusundan ve en iyisi de diğer oyunculara bir şeyler satarak para kazanabilirsiniz. Banka Terminali onları güvende tutar, böylece yanınızda büyük bir yığın taşımanıza gerek kalmaz."
+  ],
+  "icon": "numismatics:cog",
+  "x": 6,
+  "y": 6,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Explore the Economy"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:sprocket",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:item_frame",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "points": 75,
+      "type": "xp"
+    }
+  ],
+  "size": 1.2,
+  "shape": "circle"
+}

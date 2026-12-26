@@ -1,0 +1,61 @@
+{
+  "title": "Ateşlenmiş İntikam",
+  "description": [
+    {
+      "pitch": -5.0,
+      "pose": "idle",
+      "entity": "cataclysm:ignited_revenant",
+      "height": 115,
+      "type": "entity",
+      "scale": 30.0,
+      "yaw": 215.0,
+      "spin": true
+    },
+    "Ateşlenmiş Hayaletler Burning Arena'yı koruyor. Ignis'i çağırmak için ihtiyaç duyduğunuz Yanan Külleri düşürürler veya dört Ölen Közden Yanan Küller üretebilirsiniz.",
+    "",
+    "Uzaktan size ateş edip kül nefesiyle, kemik fırtınasıyla saldırıyorlar.",
+    {
+      "items": [
+        "cataclysm:burning_ashes",
+        "minecraft:blaze_rod"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "cataclysm:burning_ashes",
+  "x": 3,
+  "y": 5,
+  "deps": {
+    "all": [
+      "bosses/expeditions_and_bosses"
+    ]
+  },
+  "tasks": [
+    {
+      "entity": "cataclysm:ignited_revenant",
+      "type": "kill",
+      "icon": "cataclysm:burning_ashes"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:golden_apple",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:blaze_powder",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "levels": 2
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

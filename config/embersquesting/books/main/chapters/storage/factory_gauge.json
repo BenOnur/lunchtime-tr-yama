@@ -1,0 +1,36 @@
+{
+  "title": "Fabrika Göstergesi",
+  "description": [
+    "§6Factory Gauge§r, Create lojistik ağınızda bir öğenin ne kadarına sahip olduğunuzu takip eder. Bunu nasıl ayarlayacağınız aşağıda açıklanmıştır:",
+    "",
+    "• §6Link it:§r Bir Hisse Senedi Bağlantısını yerleştirmeden önce sağ tıklayın.",
+    "• §6Yerleştirin:§r Paketleyicide o envanteri izler. Başka bir yere yerleştirildiğinde bağlantılı tüm envanterleri izler.",
+    "• §6Öğeyi seçin:§r İzlemek istediğiniz öğenin bulunduğu öğeye sağ tıklayın, ardından hedef tutarı belirlemek için sağ tıklamayı basılı tutun.",
+    "",
+    "Stok bu miktarın altına düştüğünde daha fazlasını ister veya malzemeleri işlenmek üzere gönderir.",
+    "",
+    "İşler: Factory Gauge'un Mühendis 35'e ihtiyacı var. Bu sizin işiniz değilse, bir arkadaşınız veya bir mağaza size bir tane satabilir."
+  ],
+  "icon": "create:factory_gauge",
+  "x": 3,
+  "y": 3,
+  "tasks": [
+    {
+      "item": "create:factory_gauge",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:brass_casing",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

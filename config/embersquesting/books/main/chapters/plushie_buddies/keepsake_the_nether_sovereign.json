@@ -1,0 +1,35 @@
+{
+  "title": "§6Hatıra: Cehennemin Hükümdarı§r",
+  "description": [
+    "Bunu Nether'da Wither'ı yendiğin için alıyorsun.",
+    "Uçan Wither Skull'lardan kaçtınız, patlamaların içinden geçmeyi başardınız ve bir Nether Star'la uzaklaştınız. Kazandığınızı hatırlamak için bu şaşırtıcı derecede yumuşak Wither peluşunu rafınızda tutun.",
+    "",
+    "§dKeepsake Ödülü§r: Tek seferlik bölüm koleksiyonu."
+  ],
+  "icon": "plushie_buddies:plushie_wither",
+  "x": 13,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "the_nether/the_wither"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Claim Keepsake"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_wither",
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}

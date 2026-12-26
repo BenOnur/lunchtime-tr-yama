@@ -1,0 +1,45 @@
+{
+  "title": "Mekanik Silahlar",
+  "description": [
+    "§6Mekanik Arm§r öğeleri bantlar, Depolar, zanaatkarlar ve diğer makineler arasında taşır.",
+    "",
+    "Kolu yerleştirmeden önce eşya alması gereken yerlere sağ tıklayın ve onu tutarken eşyaları bırakın. Aşağı indiğinde, büyük, yoğun fabrikalarda bile öğeleri taşımak için sorunsuz bir şekilde sallanır.",
+    "",
+    "§7İşler: Mühendise ihtiyaç var 35.§r"
+  ],
+  "icon": "create:mechanical_arm",
+  "x": 8.5,
+  "y": 7.5,
+  "deps": {
+    "all": [
+      "create/brass_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:mechanical_arm",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:brass_casing",
+      "count": 6,
+      "type": "item"
+    },
+    {
+      "item": "create:brass_ingot",
+      "count": 6,
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Oluklar",
+  "description": [
+    "§6Oluklar, öğeleri doğrudan aşağı doğru, bir envanterden diğerine taşır.",
+    "",
+    "Bunun yerine öğelerin yukarı çıkmasını istiyorsanız, oluk hattınızın üstüne veya altına bir Muhafazalı Fan yerleştirin."
+  ],
+  "icon": "create:chute",
+  "x": 7.5,
+  "y": 11,
+  "deps": {
+    "all": [
+      "create/mechanical_press"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:chute",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:smart_chute",
+      "type": "item"
+    },
+    {
+      "item": "create:depot",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

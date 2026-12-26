@@ -1,0 +1,71 @@
+{
+  "title": "Habercisi",
+  "description": [
+    {
+      "pitch": -5.0,
+      "pose": "idle",
+      "entity": "cataclysm:the_harbinger",
+      "height": 120,
+      "type": "entity",
+      "scale": 28.0,
+      "yaw": 215.0,
+      "spin": true
+    },
+    "Harbinger, üzerinde Cehennem Yıldızı kullanılana kadar Kadim Fabrikada bekler. Daha sonra lazerlerle, Wither füzeleriyle ve Wither etkisiyle karşılık verir.",
+    "",
+    "Soldurma etkisini ortadan kaldırmak için süt getirin.",
+    {
+      "items": [
+        "cataclysm:witherite_block",
+        "minecraft:nether_star",
+        "cataclysm:mech_eye"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "cataclysm:witherite_ingot",
+  "x": 1,
+  "y": 3,
+  "deps": {
+    "all": [
+      "bosses/expeditions_and_bosses"
+    ]
+  },
+  "tasks": [
+    {
+      "entity": "cataclysm:the_harbinger",
+      "type": "kill",
+      "title": "Defeat the Harbinger",
+      "icon": "cataclysm:witherite_ingot"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:netherite_scrap",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "create:precision_mechanism",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "numismatics:cog",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "levels": 4,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "star",
+  "tags": [
+    "boss",
+    "challenge",
+    "optional"
+  ]
+}

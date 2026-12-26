@@ -1,0 +1,46 @@
+{
+  "title": "Neterit Zırhı",
+  "description": [
+    "Netherite Armor, vanilyada alabileceğiniz en iyi korumadır.",
+    "",
+    "Her parça zırhın sağlamlığını ve bir miktar geri itilme direncini artırır. Netherite eşyaları lav veya ateşte de yanmaz.",
+    "",
+    "İşler: Netherite zırhının Demirci 25'e ihtiyacı var ve Netherite Külçelerinin Madenci 30'a ihtiyacı var. Bu işe sahip biri bunu sizin için yapabilir."
+  ],
+  "icon": "minecraft:netherite_chestplate{Damage:0}",
+  "x": 5,
+  "y": 22,
+  "deps": {
+    "all": [
+      "armour_and_weapons/diamond_armor"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "minecraft:netherite_chestplate",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:crying_obsidian",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:gold_block",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

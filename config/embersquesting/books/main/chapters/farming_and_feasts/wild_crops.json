@@ -1,0 +1,66 @@
+{
+  "title": "Yabani Bitkiler",
+  "description": [
+    "Overworld'ü keşfederken yabani bitkilere dikkat edin. Bunları nerede bulacağınız aşağıda açıklanmıştır:",
+    "",
+    "• §6Lahanalar:§r Bunlar sahillerde yetişir.",
+    "• §6Domates:§r Savanalar gibi sıcak, kuru biyomlara bakın.",
+    "• §6Soğan:§r Ovalar, ormanlar ve çayırlar gibi ılıman biyomlara bakın.",
+    "• §6Pirinç:§r Bataklık gibi ıslak biyomlara bakın.",
+    "",
+    "Onları kırın ve düşenleri bahçe yataklarınıza geri getirin. Yakında çiftliğiniz için düzenli bir yiyecek kaynağınız olacak."
+  ],
+  "icon": "farmersdelight:tomato_seeds",
+  "x": 7,
+  "y": 8,
+  "deps": {
+    "all": [
+      "farming_and_feasts/farming_and_feasts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "farmersdelight:cabbage_seeds",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:tomato_seeds",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:onion",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:rice",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:rope",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:rich_soil",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:bone_meal",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "farmersdelight:straw",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ],
+  "shape": "circle"
+}

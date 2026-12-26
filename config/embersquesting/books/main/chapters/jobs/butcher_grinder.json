@@ -1,0 +1,42 @@
+{
+  "title": "Taze Kıyma",
+  "description": [
+    "§6Butcher 10§r'da §6Meat Grinder§r ve Blood Grate'i inşa edebilirsiniz. Öğütücü sığır ve koyun etini kıyma haline getirir. Bir Sosis Ataşmanı ve biraz bağırsak ekleyin ve domuz etini sosislere dönüştürür."
+  ],
+  "icon": "butchery:meat_grinder",
+  "x": 6,
+  "y": 6,
+  "deps": {
+    "all": [
+      "butcher_hides"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "butchery:meat_grinder"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:porkchop",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 150
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 3
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "butcher"
+  ]
+}

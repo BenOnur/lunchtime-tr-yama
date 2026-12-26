@@ -1,0 +1,66 @@
+{
+  "title": "Müzik Diski",
+  "description": [
+    "Restoranınızda oynayacak bir şey.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "minecraft:music_disc_cat",
+  "x": 12,
+  "y": 5.5,
+  "deps": {
+    "all": [
+      "general_store/welcome_to_the_store"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:cog",
+      "count": 2,
+      "mode": "consume",
+      "title": "Pay 2 Cogs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "type": "item",
+          "item": "minecraft:music_disc_cat"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:music_disc_pigstep"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:music_disc_otherside"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:music_disc_mellohi"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:music_disc_wait"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:music_disc_relic"
+        }
+      ]
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

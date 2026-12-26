@@ -1,0 +1,41 @@
+{
+  "title": "Bob Ross Modu",
+  "description": [
+    "Dışarı çıkan kablolar ve süslemeler, rahat bir kır evi yapısında her zaman doğru görünmüyor.",
+    "",
+    "Bunları nasıl gizleyeceğiniz aşağıda açıklanmıştır: Bir §6Paint Kit§r alın ve dokusunu kopyalamak için tam, sağlam bir bloğa gizlice sağ tıklayın. Ardından kaplamalarınızı veya çerçeveli kablolarınızı boyamak için sağ tıklayın. Kablolarınız tamamen gizlendiğinden duvarlarınız ve zeminleriniz temiz görünür."
+  ],
+  "icon": "toms_storage:ts.paint_kit{Damage:0}",
+  "x": 7,
+  "y": 9,
+  "deps": {
+    "all": [
+      "storage/craft_as_you_go"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "toms_storage:ts.paint_kit",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "toms_storage:ts.inventory_cable_framed",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "toms_storage:ts.trim",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

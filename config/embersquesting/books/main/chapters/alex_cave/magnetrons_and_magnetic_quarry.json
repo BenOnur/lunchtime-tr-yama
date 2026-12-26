@@ -1,0 +1,83 @@
+{
+  "title": "Magnetronlar ve Manyetik Taş Ocağı",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "alexscaves:magnetron",
+      "height": 115,
+      "scale": 30.0,
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "idle"
+    },
+    "Magnetronlar Manyetik Mağaraların etrafında yuvarlanır. Sizi fark ettiklerinde yakındaki bloklardan kendilerine bir ceset inşa ediyorlar. Manyetik Ocağına giden Demir Kalbini almak için birini yen.",
+    "",
+    "Taş Ocağı Parçalayıcı'nın bir Boundroid'den bir Ağır Sıklet'e ihtiyacı var. Notor Gizmo ve demir külçe Manyetik Işıklar üretiyor.",
+    {
+      "type": "item",
+      "items": [
+        "alexscaves:heart_of_iron",
+        "alexscaves:magnetic_light"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "alexscaves:quarry",
+  "x": 4,
+  "y": 10,
+  "deps": {
+    "all": [
+      "alex_cave/the_magnetic_caves"
+    ]
+  },
+  "tasks": [
+    {
+      "advancement": "alexscaves:alexscaves/defeat_magnetron",
+      "type": "advancement",
+      "title": "Defeat a Magnetron",
+      "icon": "alexscaves:heart_of_iron"
+    },
+    {
+      "item": "alexscaves:heart_of_iron",
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:quarry",
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:quarry_smasher",
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:magnetic_light",
+      "count": 4,
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:magnetic_light",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "create:track",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "alexscaves:galena",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 350
+    }
+  ],
+  "size": 1.25,
+  "shape": "octagon"
+}

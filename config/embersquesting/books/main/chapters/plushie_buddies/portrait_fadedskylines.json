@@ -1,0 +1,61 @@
+{
+  "title": "Portre: Soluk siluetler",
+  "description": [
+    {
+      "align": "center",
+      "color": "#2980B9",
+      "text": "§b§lSupporter: Fadedskylines§r",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "type": "divider"
+    },
+    "Lunchtime'ı desteklediğiniz için çok teşekkür ederiz, Fadedskylines!",
+    "",
+    "§61 Cog§r karşılığında küçük bir 1×1 çerçeve veya büyük bir 4×4 tuval satın alın. Dilediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "gentleseasons:painting_fadedskylines_small",
+  "x": 9,
+  "y": -4,
+  "deps": {
+    "all": [
+      "plushie_buddies/welcome_to_plushie_buddies"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "numismatics:cog",
+      "count": 1,
+      "mode": "consume",
+      "type": "item",
+      "title": "Pay 1 Cog"
+    }
+  ],
+  "rewards": [
+    {
+      "options": [
+        {
+          "item": "gentleseasons:painting_fadedskylines_small",
+          "type": "item"
+        },
+        {
+          "item": "gentleseasons:painting_fadedskylines_large",
+          "type": "item"
+        }
+      ],
+      "type": "choice"
+    }
+  ],
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "optional": true
+}

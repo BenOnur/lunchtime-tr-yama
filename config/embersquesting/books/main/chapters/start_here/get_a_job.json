@@ -1,0 +1,31 @@
+{
+  "title": "İş Bul",
+  "description": [
+    "Öğle yemeğinin çiftçilik, yemek pişirme, madencilik, balıkçılık, inşaat ve daha fazlası gibi halihazırda yaptığınız şeylere dayalı kendi iş sistemi vardır.",
+    "",
+    "Her iş, oynadıkça XP kazandırır. Sizinkini görmek için §bJ§r tuşuna basın, ardından §6İşler ve Kilometre Taşları§r bölümüne göz atın."
+  ],
+  "icon": "minecraft:writable_book",
+  "x": 7,
+  "y": 1,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark"
+    }
+  ],
+  "rewards": [
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "tags": [
+    "jobs"
+  ],
+  "shape": "rsquare"
+}

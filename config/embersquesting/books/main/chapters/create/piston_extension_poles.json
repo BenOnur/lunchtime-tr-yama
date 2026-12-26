@@ -1,0 +1,42 @@
+{
+  "title": "Piston Uzatma Direkleri",
+  "description": [
+    "Piston Uzatma Direkleri Mekanik Pistonların arkasına takılır ve pistonun ne kadar uzağa ulaşabileceğine karar verir.",
+    "",
+    "Pistonun hareket etmesini istediğiniz her blok için bir kutup ekleyin. Bunları asansörler, taş ocağı başlıkları veya sürgülü patlama kapıları için kullanın."
+  ],
+  "icon": "create:piston_extension_pole",
+  "y": 18,
+  "deps": {
+    "all": [
+      "create/andesite_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:piston_extension_pole",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:super_glue",
+      "type": "item"
+    },
+    {
+      "item": "create:redstone_contact",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "x": 0,
+  "tags": [
+    "optional"
+  ]
+}

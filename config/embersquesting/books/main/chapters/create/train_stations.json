@@ -1,0 +1,73 @@
+{
+  "title": "Tren İstasyonları",
+  "description": [
+    {
+      "type": "label",
+      "text": "§8§lSteam Locomotives & Railway Networks",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#37474F"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "Tren İstasyonları, trenlerinizi topladığınız ve rotalarını ayarladığınız yerdir. İlk treninizi nasıl inşa edeceğiniz aşağıda açıklanmıştır:",
+    "",
+    "1. Düzgün kavisli §6Tren Raylarını§r döşeyin.",
+    "2. Parçayı seçin, yanına §6Tren İstasyonu§r yerleştirin ve menüsünde Montaj Moduna geçin.",
+    "3. Pistte Tren Muhafazasını kullanarak umacılar yapın, Süper Yapıştırıcı ile arabalarınızı oluşturun ve Tren Kontrolleri ekleyin.",
+    "4. İstasyon menüsünde montajı onaylayın. Daha sonra kontrollere sağ tıklayın ve sürün!",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "create:track",
+        "create:track_station",
+        "create:controls",
+        "create:schedule"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "create:track_station",
+  "x": 7.5,
+  "y": 23,
+  "deps": {
+    "all": [
+      "create/locomotives_and_trains"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:track_station",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:track_signal",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "create:schedule",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

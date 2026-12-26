@@ -1,0 +1,43 @@
+{
+  "title": "Bakır Parçaları",
+  "description": [
+    "You need §6Engineer 5§r to apply §6Copper Casing§r, and also for hose pulleys and portable fluid interfaces. Copper is where fluids start in Create."
+  ],
+  "icon": "create:copper_casing",
+  "x": 18,
+  "y": 2,
+  "deps": {
+    "all": [
+      "engineer"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "create:copper_casing",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:copper_ingot",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "engineer"
+  ]
+}

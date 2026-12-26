@@ -1,0 +1,60 @@
+{
+  "title": "Şeker Boşluğu",
+  "description": [
+    "Candy Cavity, akide şekeri yolları ve Purple Soda nehirleri ile çikolata ve kek katmanlarından oluşan bir yeraltı biyomudur.",
+    "",
+    "Caniac'lar, şeker kamışı kancasının en önemli parçası olan Keskinleştirilmiş Şeker Kamışı'nı, pasta kayalıklarında boğuşmak için bırakabilirler. Jelatin ve Güneş Damlaları, düşme hasarı almak yerine sizi yerden sıçratan Rainbounce Boots'u oluşturur.",
+    "",
+    "Zencefilli Kurabiye Adamlara ve oyuk açan Sakız Solucanlarına dikkat edin."
+  ],
+  "icon": "alexscaves:candy_cane_hook{Damage:0}",
+  "x": 8,
+  "y": 7,
+  "deps": {
+    "all": [
+      "alex_cave/cave_biome_maps"
+    ]
+  },
+  "tasks": [
+    {
+      "advancement": "alexscaves:alexscaves/discover_candy_cavity",
+      "type": "advancement",
+      "title": "Discover the Candy Cavity",
+      "icon": "alexscaves:candy_cane"
+    },
+    {
+      "match_components": "none",
+      "item": "alexscaves:candy_cane_hook",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "alexscaves:rainbounce_boots",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:sundae",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "alexscaves:caramel_apple",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:sugar",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

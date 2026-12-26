@@ -1,0 +1,77 @@
+{
+  "title": "Mekanik Zanaatkarlar",
+  "description": [
+    {
+      "type": "label",
+      "text": "§6§lMultiblock Grid Assembly & Shaped Crafting",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#D35400"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "Mekanik Zanaatkarlar büyük bir ızgara halinde birbirine bağlanır, böylece Create'in Ezme Çarkları gibi 3x3'ten daha büyük tarifler hazırlayabilirsiniz.",
+    "",
+    "Oklarını bir çıkış yuvasına doğrultmak için zanaatkarların üzerinde bir İngiliz anahtarı kullanın. Onlara Şaftlarla güç verin, ardından eşyaları her yuvaya yerleştirin. Zanaatkarlar tarifi oluşturur ve bitmiş ürünü dışarı çıkarırlar.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "create:mechanical_crafter",
+        "create:crafter_slot_cover",
+        "create:wrench",
+        "create:crushing_wheel"
+      ],
+      "size": 24,
+      "align": "center"
+    },
+    "",
+    "§7İşler: Mühendise ihtiyaç var 25.§r"
+  ],
+  "icon": "create:mechanical_crafter",
+  "x": 8.5,
+  "y": 3.5,
+  "deps": {
+    "all": [
+      "create/brass_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:mechanical_crafter",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:crafter_slot_cover",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "create:brass_casing",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "create:electron_tube",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

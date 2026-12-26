@@ -1,0 +1,46 @@
+{
+  "title": "Demirci",
+  "description": [
+    "Demir, elmas ve neterit teçhizatının dövülmesi Demirci seviyelerini yükseltir. Bir örs üzerinde yapılan demircilik yükseltmeleri, düzeltmeler ve onarımlar da aynı şekildedir.",
+    "",
+    "Kendinize yeni bir demir göğüs zırhı yapın."
+  ],
+  "icon": "minecraft:anvil",
+  "x": 16,
+  "y": 6,
+  "deps": {
+    "all": [
+      "lunchtime_jobs"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "minecraft:iron_chestplate"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:iron_ingot",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 75
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "blacksmith"
+  ],
+  "lines_in": "hover"
+}

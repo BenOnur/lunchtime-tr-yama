@@ -1,0 +1,61 @@
+{
+  "title": "Gyrodyne",
+  "description": [
+    {
+      "type": "label",
+      "text": "§7§lThe Gyrodyne — Vertical Takeoff",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#546E7A"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "§6Gyrodyne§r, kendi kaslarınızla çalıştırdığınız bir helikopterdir. Yakıt yuvası yoktur. Onu uçurmak açlığınızı giderir, o yüzden yiyecek getirin.",
+    "",
+    "Rotor minimum hıza ulaşana kadar itmeye devam edin, ardından kaldırın. Pist gerekmeden dik dağ çıkıntılarına veya orman açıklıklarına inebilirsiniz.",
+    "",
+    "İşler: Gyrodyne'in Explorer 30'a ihtiyacı var.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "immersive_aircraft:gyrodyne",
+        "immersive_aircraft:propeller"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "immersive_aircraft:gyrodyne",
+  "x": 1,
+  "y": 1,
+  "tasks": [
+    {
+      "item": "immersive_aircraft:gyrodyne",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:propeller",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:cooked_beef",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "hexagon",
+  "optional": true
+}

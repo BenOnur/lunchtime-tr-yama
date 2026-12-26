@@ -1,0 +1,41 @@
+{
+  "title": "Azure Deniz Kalkanı",
+  "description": [
+    "Azure Deniz Kalkanı Lacrima ve altından yapılmıştır. Lacrima'yı Clawdian ve Scylla'dan alabilirsiniz.",
+    "",
+    "Bir darbeyi yükselttikten hemen sonra bloklarsanız, saldırıyı savuşturursunuz. 3 saniye boyunca Güç II alırsınız ve saldırgan geri savrulup yavaşlar."
+  ],
+  "icon": "cataclysm:azure_sea_shield{Damage:0}",
+  "x": 3,
+  "y": 10,
+  "deps": {
+    "all": [
+      "armour_and_weapons/the_sturdy_shield"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "cataclysm:azure_sea_shield",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:prismarine_crystals",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "minecraft:nautilus_shell",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare"
+}

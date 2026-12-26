@@ -1,0 +1,43 @@
+{
+  "title": "Depolar",
+  "description": [
+    "§6Depot§r, makineler üzerinde çalışırken öğelerin hareketsiz durabileceği bir yerdir.",
+    "",
+    "Depodaki öğeler kaybolmaz. Mekanik Presler, Püskürtme Uçları ve Dağıtıcıların tümü Depoda duran öğeler üzerinde çalışabilir, dolayısıyla hareketli bir kayışa ihtiyacınız yoktur."
+  ],
+  "icon": "create:depot",
+  "x": 2.5,
+  "y": 13.5,
+  "deps": {
+    "all": [
+      "create/andesite_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:depot",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:iron_sheet",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "create:andesite_alloy",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

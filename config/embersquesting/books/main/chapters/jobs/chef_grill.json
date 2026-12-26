@@ -1,0 +1,42 @@
+{
+  "title": "Izgara Ustası",
+  "description": [
+    "Turşu kavanozlarının kilidi 20'de açılır. §6Chef 25§r'da Kaleidscope Grilling'den §6Grill§r'ı ve baharat şişelerini alırsınız."
+  ],
+  "icon": "kaleidoscope_grilling:grill",
+  "x": 6,
+  "y": 8,
+  "deps": {
+    "all": [
+      "chef_steamer"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "kaleidoscope_grilling:grill"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:charcoal",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 150
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 3
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "chef"
+  ]
+}

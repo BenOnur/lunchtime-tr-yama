@@ -1,0 +1,46 @@
+{
+  "title": "Koşu Ayakkabısı",
+  "description": [
+    "Koşu Ayakkabıları daha hızlı koşmanızı sağlar ve koşarken tüm blokları doğrudan adımlamanıza olanak tanır."
+  ],
+  "icon": "artifacts:running_shoes",
+  "x": 15.5,
+  "y": 10.5,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:running_shoes",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:feather",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:leather",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

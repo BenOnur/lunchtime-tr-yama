@@ -1,0 +1,66 @@
+{
+  "title": "Yokoluş Mızrağı ve Atlatitan",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "alexscaves:atlatitan",
+      "height": 130,
+      "scale": 16.0,
+      "yaw": 215.0,
+      "pitch": -8.0,
+      "spin": true,
+      "pose": "idle"
+    },
+    "Yokoluş Mızrağı bir Tektonik Parça, bir Kireçtaşı Mızrağı, bir Kehribar Merakı ve bir Ağır Kemikten yapılmıştır.",
+    "",
+    "Atlatitanlar ancak Luxtructosaurus yenildikten sonra ortaya çıkarlar. Evcilleştirilemezler, ancak birini Sakin Salata ile beslerseniz, bir süre ona binebilir ve yere düz basabilirsiniz.",
+    {
+      "type": "item",
+      "items": [
+        "alexscaves:extinction_spear",
+        "alexscaves:heavy_bone"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "alexscaves:extinction_spear{Damage:0}",
+  "x": 6,
+  "deps": {
+    "all": [
+      "alex_cave/the_luxtructosaurus"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "alexscaves:extinction_spear",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "advancement": "alexscaves:alexscaves/atlatitan_stomp",
+      "type": "advancement",
+      "title": "Stomp Terrain While Riding an Atlatitan",
+      "icon": "alexscaves:serene_salad"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:serene_salad",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "alexscaves:amber",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 350
+    }
+  ],
+  "shape": "hexagon",
+  "y": 0
+}

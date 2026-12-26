@@ -1,0 +1,44 @@
+{
+  "title": "İlk Tohumları Ekme",
+  "description": [
+    "Dört blok suyun içindeki bir miktar toprağın üzerine bir çapa kullanın, ardından ilk tohumlarınızı ekin.",
+    "",
+    "Overworld'ün her yerinde yetişen domates, lahana, soğan ve pirinç gibi yabani bitkileri bulabilirsiniz. Keşfederken bunları alın. Farmer's Delight'taki hemen hemen her iyi tarif onlarla başlar."
+  ],
+  "icon": "farmersdelight:tomato_seeds",
+  "x": 6,
+  "y": 8,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "advancement": "minecraft:husbandry/plant_seed",
+      "type": "advancement"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:rich_soil",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "farmersdelight:cabbage_seeds",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "farmersdelight:tomato_seeds",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ],
+  "shape": "rsquare"
+}

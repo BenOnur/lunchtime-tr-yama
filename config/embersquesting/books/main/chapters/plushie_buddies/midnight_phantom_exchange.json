@@ -1,0 +1,43 @@
+{
+  "title": "Gece Yarısı Hayalet Değişimi",
+  "description": [
+    "Nadir Gece Koleksiyonu",
+    "Bu pakette Phantom'lar kapalı olduğundan bu peluş oyuncak, göreceğiniz tek Phantom'dur. Bunu elde etmek için Tüyleri ve Cam Şişeleri takas edin.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_phantom",
+  "x": 26,
+  "y": 13.5,
+  "deps": {
+    "all": [
+      "plushie_buddies/curator_of_the_wild"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:feather",
+      "count": 6,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:glass_bottle",
+      "count": 3,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_phantom",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

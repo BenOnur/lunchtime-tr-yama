@@ -1,0 +1,39 @@
+{
+  "title": "Efsanevi Yem",
+  "description": [
+    "§6Fisherman 30§r'da, ödül balıklarını yakalamak için §6Legendary Bait§r'ı karıştırabilirsiniz.",
+    "",
+    "Balıkçı 50'ye kadar çıkıyor ve sonunda balıkçı şapkasını kazanıyorsunuz."
+  ],
+  "icon": "starcatcher:legendary_bait",
+  "x": 22,
+  "y": 12,
+  "deps": {
+    "all": [
+      "jobs/fisherman_radar"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:legendary_bait",
+      "type": "craft"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:cog",
+      "type": "item"
+    },
+    {
+      "points": 250,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "jobs",
+    "fisherman"
+  ],
+  "shape": "diamond",
+  "size": 1.25
+}

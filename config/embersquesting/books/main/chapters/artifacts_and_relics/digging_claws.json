@@ -1,0 +1,48 @@
+{
+  "title": "Kazma Pençeleri",
+  "description": [
+    "Kazma Pençeleri elinize geçer ve daha hızlı madencilik yapmanıza yardımcı olur.",
+    "",
+    "Ayrıca temel madencilik seviyenizi de yükseltirler, böylece çıplak elleriniz bile daha sert blokları kırabilir."
+  ],
+  "icon": "artifacts:digging_claws",
+  "x": 15,
+  "y": 3,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:digging_claws",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "spelunkery:glowstick",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:coal",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

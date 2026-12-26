@@ -1,0 +1,35 @@
+{
+  "title": "Eserler ve Kalıntılar",
+  "description": [
+    "Sandıkları, harabeleri ve kamp alanlarını yağmalarken giyebileceğiniz her türlü bibloyu bulacaksınız.",
+    "",
+    "Bunları donatmak için envanterinizi açın ve §eCurios§r düğmesine tıklayın. Sadece kemerler, takılar, yüzükler, botlar ve daha fazlası için yuvalarınız var.",
+    "",
+    "If you find a §6Relic§r, hold §6Left Shift§r over it in your inventory to see its abilities and level them up."
+  ],
+  "icon": "artifacts:crystal_heart",
+  "y": 2,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Artifacts and Relics"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 5,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

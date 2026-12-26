@@ -1,0 +1,65 @@
+{
+  "title": "§d§lThe Ultimate Plushie Uzmanı§r",
+  "description": [
+    "Öğle vaktinde 77 peluşun tamamını topla",
+    "§6§lEn İyi Peluş Uzmanı!§r",
+    "",
+    "Paketteki diğer tüm peluşları topladın. Tüm çiftlik hayvanları, zindan canavarları, boss kupaları ve gizli geçiş arkadaşları artık sizin.",
+    "",
+    "Üssünüz muhtemelen şu anda bir oyuncak müzesine benziyor ve bu gerçekten harika. 77 parçalık koleksiyonun tamamını kutlamak için işte son dost, §fKutup Ayısı Peluş, artı bazı hak edilmiş parti ganimetleri.",
+    "",
+    "Harika bir çalışma, tam bir efsanesin."
+  ],
+  "icon": "plushie_buddies:plushie_polar_bear",
+  "x": 13,
+  "y": 22.5,
+  "deps": {
+    "all": [
+      "plushie_buddies/welcome_to_plushie_buddies",
+      "plushie_buddies/the_grand_plushie_collector",
+      "plushie_buddies/curator_of_the_wild",
+      "plushie_buddies/seeker_of_the_rare",
+      "plushie_buddies/the_collector_s_reserve_master",
+      "plushie_buddies/master_of_legends_and_secrets",
+      "plushie_buddies/keepsake_the_loyal_hound",
+      "plushie_buddies/keepsake_the_gentle_grazer",
+      "plushie_buddies/keepsake_the_fungal_bovine",
+      "plushie_buddies/keepsake_the_spiny_swimmer",
+      "plushie_buddies/keepsake_the_burden_bearer",
+      "plushie_buddies/keepsake_the_desert_voyager",
+      "plushie_buddies/keepsake_the_clockwork_guardian",
+      "plushie_buddies/keepsake_the_friendly_spirit",
+      "plushie_buddies/keepsake_the_lava_strider",
+      "plushie_buddies/keepsake_the_shadow_dragon",
+      "plushie_buddies/keepsake_the_ancient_sniffer",
+      "plushie_buddies/keepsake_the_nether_sovereign",
+      "plushie_buddies/keepsake_the_armored_scout",
+      "plushie_buddies/keepsake_the_cavern_flitter",
+      "plushie_buddies/keepsake_the_master_merchant"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "The Grand Collection Complete"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_polar_bear",
+      "type": "item"
+    },
+    {
+      "item": "numismatics:crown",
+      "type": "item",
+      "count": 1
+    },
+    {
+      "levels": 30,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "size": 2.5,
+  "shape": "octagon"
+}

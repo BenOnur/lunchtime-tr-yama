@@ -1,0 +1,32 @@
+{
+  "title": "Çantalarınızı Toplayın",
+  "description": [
+    "Toprak, taş ve ganimet yığınları ceplerinizi hızla dolduruyor. §dSophisticated Backpacks§r'ın deri sırt çantası, doğrudan arka yuvanızda taşıyabileceğiniz ekstra saklama alanı sağlar.",
+    "",
+    "Nerede olursanız olun açmak için §bB§r tuşuna basın. Daha sonra onu bakır, demir, altın, elmas ve netherite katmanları aracılığıyla yükseltebilir ve Mıknatıs, Besleme ve Sıkıştırma gibi yükseltmeler ekleyebilirsiniz."
+  ],
+  "icon": "sophisticatedbackpacks:backpack",
+  "x": 5,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "sophisticatedbackpacks:backpack",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "sophisticatedbackpacks:upgrade_base",
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

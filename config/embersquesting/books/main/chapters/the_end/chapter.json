@@ -1,0 +1,19 @@
+{
+  "title": "§5Son",
+  "icon": "minecraft:end_portal_frame",
+  "order": 3,
+  "scope": "solo",
+  "tags": [
+    "dimension",
+    "end",
+    "progression"
+  ],
+  "world_reveal": false,
+  "world_toggle": true,
+  "group": "dimensions",
+  "defaults": {
+    "progression": "linear"
+  },
+  "world": "end",
+  "style": "world"
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Açık Havada Izgara: Barbekü Keyfi",
+  "description": [
+    "Sıcak bir öğleden sonra açık havada ızgara yapmanın yerini hiçbir şey tutamaz. İşte nasıl çalışıyor:",
+    "",
+    "• §6Izgara:§r Izgarayı soba veya kamp ateşi gibi bir ısı kaynağının üzerine koyun.",
+    "• §6Şiş:§r İki çiğ dana eti ve iki lahana yaprağını bir sopanın üzerine geçirin, ardından şişi ızgarada pişirin ve çevirin.",
+    "• §6Kebap Sarma:§r Izgara şişi lahana ile ekmeğe sarın."
+  ],
+  "icon": "barbequesdelight:grill",
+  "x": 5,
+  "deps": {
+    "all": [
+      "farming_and_feasts/dressing_and_carving"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "barbequesdelight:grill",
+      "type": "item"
+    },
+    {
+      "item": "barbequesdelight:grilled_beef_skewer",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "barbequesdelight:kebab_wrap",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "barbequesdelight:barbeque_sauce",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "barbequesdelight:grilled_beef_skewer",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 75
+    }
+  ],
+  "shape": "rsquare"
+}

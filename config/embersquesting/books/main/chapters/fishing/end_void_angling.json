@@ -1,0 +1,48 @@
+{
+  "title": "Void Olta Balıkçılığına Son",
+  "description": [
+    "Sonuçta su yerine açık havada balık tutarsınız.",
+    "",
+    "• §6Chorus Minnows:§r Bunlar ana adadan uzakta, dış End adalarında ısırırlar.",
+    "• §6End Glows:§r Bunların 10 veya daha fazla bir ışık düzeyine ihtiyacı vardır."
+  ],
+  "icon": "starcatcher:end_glow",
+  "x": 13,
+  "y": 5,
+  "deps": {
+    "all": [
+      "fishing/amethyst_hook_and_lava_fishing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:end_glow",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:chorus_minnow",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher_delight:uramaki_legendary",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:ender_pearl",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:chorus_fruit",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Ignitium Elytra Göğüs Plakası",
+  "description": [
+    "Mekanik Füzyon Örsünde bir Ignitium Göğüs Plakasını bir Elytra ile birleştirin.",
+    "",
+    "Elytra gibi uçmanızı sağlar ve dayanıklılığını asla kaybetmez."
+  ],
+  "icon": "cataclysm:ignitium_elytra_chestplate",
+  "x": 5,
+  "y": 18,
+  "deps": {
+    "all": [
+      "armour_and_weapons/ignitium_armor"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "cataclysm:ignitium_elytra_chestplate",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "cataclysm:ignitium_ingot",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:firework_rocket",
+      "type": "item",
+      "count": 32
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "rsquare"
+}

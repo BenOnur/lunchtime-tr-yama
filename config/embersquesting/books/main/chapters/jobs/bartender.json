@@ -1,0 +1,47 @@
+{
+  "title": "Bartender",
+  "description": [
+    "Basit bir bira üretim standından tam bir bira fabrikasına kadar her seviyedeki Barmen, içecekleri biralama, fermente etme, dökme ve karıştırma.",
+    "",
+    "Küçük başlayın ve birkaç kavun suyu sıkın."
+  ],
+  "icon": "farmersdelight:melon_juice",
+  "x": 10,
+  "y": 10,
+  "deps": {
+    "all": [
+      "lunchtime_jobs"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "farmersdelight:melon_juice",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:glass_bottle",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 75
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "bartender"
+  ],
+  "lines_in": "hover"
+}

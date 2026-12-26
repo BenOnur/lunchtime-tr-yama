@@ -1,0 +1,53 @@
+{
+  "title": "Fırtına Olta Balıkçılığı",
+  "description": [
+    "Bazı göl balıkları yalnızca kötü havalarda ısırır. İşte aramanız gerekenler:",
+    "",
+    "• §6Yağmur Yüzgeçleri ve Dalgalı Yayın Balığı:§r Bunlar yağmur yağdığında gölleri ısırır.",
+    "• §6Thunder Bass:§r Bunlar fırtınaya ihtiyaç duyar.",
+    "",
+    "If the weather won't play along, Meteorological Bait ignores weather limits."
+  ],
+  "icon": "starcatcher:rainfin",
+  "x": 4,
+  "y": 6,
+  "deps": {
+    "all": [
+      "fishing/freshwater_angling"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:rainfin",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:ripple_catfish",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:thunder_bass",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher:treasure",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:lightning_rod",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:copper_ingot",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare"
+}

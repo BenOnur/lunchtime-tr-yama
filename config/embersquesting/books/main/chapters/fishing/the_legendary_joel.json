@@ -1,0 +1,49 @@
+{
+  "title": "Efsanevi Joel",
+  "description": [
+    "Efsanevi okyanus balığı Joel ile tanışın!",
+    "",
+    "'Y = 50'nin üzerinde okyanus suyuna dökülür. Efsanevi Yem, Joel'in ısırma olasılığını artırır.",
+    "",
+    "Joel'i indirdiğinizde, Köpekbalığı Dişi Çubuğu yapmak için onu Köpekbalığı Dişi Görünümü şablonu ve herhangi bir Starcatcher çubuğuyla birlikte bir demircilik masasına koyun.",
+    "",
+    "İşler: Efsanevi Yem'in Balıkçı 30'a ihtiyacı var."
+  ],
+  "icon": "starcatcher:joel",
+  "x": 1,
+  "y": 7,
+  "deps": {
+    "all": [
+      "fishing/saltwater_angling"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:joel",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher:sharktooth_skin_smithing_template",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:diamond",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:nautilus_shell",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "pentagon"
+}

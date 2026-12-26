@@ -1,0 +1,49 @@
+{
+  "title": "Ahırın Efendisi",
+  "description": [
+    "At yetiştirmeyi seviyorsanız bir kısrağa ve bir aygıra ihtiyacınız olacak. Tayların nasıl ortaya çıktığı aşağıda açıklanmıştır:",
+    "",
+    "• §6İstatistikler:§r Bir tayın sağlığı, hızı ve sıçraması daha iyi olan ebeveynin değerinden başlar, sonra biraz yukarı veya aşağı doğru gider. Bu, tayların her iki ebeveynden de daha iyi sonuçlanabileceği anlamına gelir.",
+    "• §6Ceket:§r Ebeveyn paltosunun yarısı kadardır. Diğer yarısı ise kendi türünden yeni bir tane alıyor.",
+    "",
+    "Hızlı Safkan İngilizlerden sert Araplardan Shires ve Clydesdales gibi taslak ırklara kadar farklı soylar yetiştirin.",
+    "",
+    "Ayrıca Eve Dönmek için Atın Komut Çarkı'nı da kullanabilirsiniz, böylece Eve Dönüş'ü kullandığınızda atınızın geri dönebileceği bir yer olur."
+  ],
+  "icon": "minecraft:golden_apple",
+  "x": 3,
+  "y": 10,
+  "tasks": [
+    {
+      "item": "minecraft:golden_apple",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "type": "advancement",
+      "title": "Set a Horse's Home",
+      "advancement": "icys-better-horses:home_is_where_the_hay_is"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:diamond_horse_armor",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:name_tag",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:golden_carrot",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "levels": 3,
+      "type": "xp"
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}

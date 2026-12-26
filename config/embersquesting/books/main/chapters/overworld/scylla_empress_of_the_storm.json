@@ -1,0 +1,66 @@
+{
+  "title": "Akropolis",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "cataclysm:scylla",
+      "height": 120,
+      "scale": 28.0,
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "idle"
+    },
+    "Bir Fırtına Gözü atın ve onu denize doğru takip ederek Akropolis'i bulun. Scylla ve Clawdian burayı evleri olarak görüyorlar.",
+    "",
+    "Suda nefes almak yolculuğu çok daha az stresli hale getirir.",
+    {
+      "type": "item",
+      "items": [
+        "cataclysm:essence_of_the_storm",
+        "cataclysm:lacrima"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "cataclysm:storm_eye",
+  "x": 8,
+  "y": 3,
+  "deps": {
+    "all": [
+      "overworld/charting_the_overworld"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "cataclysm:storm_eye"
+    },
+    {
+      "type": "location",
+      "structure": "cataclysm:acropolis",
+      "title": "Find The Acropolis",
+      "icon": "cataclysm:storm_eye"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:turtle_helmet"
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "optional": true,
+  "shape": "octagon",
+  "tags": [
+    "optional"
+  ]
+}

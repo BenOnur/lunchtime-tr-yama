@@ -1,0 +1,43 @@
+{
+  "title": "Büyük Dişli Çarklar",
+  "description": [
+    "Büyük Dişli Çarklar işlerin daha hızlı veya daha yavaş dönmesini sağlar.",
+    "",
+    "Büyük Dişli Çarkını küçük Dişli Çarkına bağlayarak işlerin iki kat veya yarı yarıya hızlı dönmesini sağlayın. Bu, makinelerinizin ne kadar hızlı çalıştığını kontrol etmenizi sağlar."
+  ],
+  "icon": "create:large_cogwheel",
+  "x": 23.5,
+  "y": 16.5,
+  "deps": {
+    "all": [
+      "create/cogwheels",
+      "create/getting_started_with_create"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:large_cogwheel",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:gearbox",
+      "type": "item"
+    },
+    {
+      "item": "create:shaft",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

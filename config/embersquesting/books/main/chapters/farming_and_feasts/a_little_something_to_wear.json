@@ -1,0 +1,52 @@
+{
+  "id": "farming_and_feasts/a_little_something_to_wear",
+  "chapter": "farming_and_feasts",
+  "title": "Giyilecek Küçük Bir Şey",
+  "description": [
+    "İyi görünmek rahat bir çiftliğin eğlencesinin yarısıdır, o yüzden hadi biraz kıyafet hazırlayalım!",
+    "",
+    "Dünyada büyüyen §bWild Cotton§r'a dikkat edin. Pamuk Tohumları elde etmek için onu kırın ve ardından onları tarım arazisine ekin. Yetiştirilen bitkiler Pamuk Kozaları verir ve her kozayı üç Ham Pamuk haline getirebilirsiniz.",
+    "",
+    "Pamuklu bitkileri kırarken Deri Eldiven giyin, yoksa sizi biraz sokarlar.",
+    "",
+    "Daha sonra iplik koleksiyonunuza başlamak için bir çubuk ve iki ahşap düğmeden birkaç adet §6Boş Makara§r yapın."
+  ],
+  "icon": "weaversparadise:cotton_boll",
+  "x": 3.0,
+  "y": 10.0,
+  "shape": "rsquare",
+  "size": 1.0,
+  "deps": {
+    "all": [
+      "farming_and_feasts/wild_crops"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "weaversparadise:raw_cotton",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "weaversparadise:empty_spool",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "weaversparadise:cotton_seeds",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "minecraft:string",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ]
+}

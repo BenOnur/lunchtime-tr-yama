@@ -1,0 +1,40 @@
+{
+  "title": "Ziyafet Düzeni",
+  "description": [
+    "Bir düğünün iki tam ziyafete ihtiyacı vardır (herhangi bir Çiftçi Lokumu ziyafet bloğu).",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "farmersdelight:roast_chicken_block",
+  "x": 12,
+  "y": 1,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "count": 2,
+      "mode": "consume",
+      "type": "item",
+      "tag": "farmersdelight:feasts"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:cog",
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

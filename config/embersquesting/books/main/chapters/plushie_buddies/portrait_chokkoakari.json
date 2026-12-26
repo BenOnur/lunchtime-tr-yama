@@ -1,0 +1,61 @@
+{
+  "title": "Portre: Chokkoakari",
+  "description": [
+    {
+      "align": "center",
+      "color": "#16A085",
+      "text": "§3§lStaff Team: Chokkoakari§r",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "type": "divider"
+    },
+    "Chokkoakari Öğle Yemeği personeli ekibinin bir parçasıdır. İşlerin yolunda gitmesini sağlamak ve herkese yardım etmek için yaptığınız her şey için çok teşekkür ederiz!",
+    "",
+    "§61 Cog§r karşılığında küçük bir 1×1 çerçeve veya büyük bir 4×4 tuval satın alın. Dilediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "gentleseasons:painting_chokkoakari_small",
+  "x": 15,
+  "y": -8,
+  "deps": {
+    "all": [
+      "plushie_buddies/welcome_to_plushie_buddies"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "numismatics:cog",
+      "count": 1,
+      "mode": "consume",
+      "type": "item",
+      "title": "Pay 1 Cog"
+    }
+  ],
+  "rewards": [
+    {
+      "options": [
+        {
+          "item": "gentleseasons:painting_chokkoakari_small",
+          "type": "item"
+        },
+        {
+          "item": "gentleseasons:painting_chokkoakari_large",
+          "type": "item"
+        }
+      ],
+      "type": "choice"
+    }
+  ],
+  "shape": "rsquare",
+  "lines_in": "hover",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "optional": true
+}

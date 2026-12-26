@@ -1,0 +1,45 @@
+{
+  "title": "Galaksi Beyin Depolaması",
+  "description": [
+    "§6Gelişmiş Kablosuz Terminal§r, temel terminalden çok daha uzakta çalışır. İşte nasıl çalışıyor:",
+    "",
+    "• §6Bağla:§r Bağlamak için bir terminale gizlice sağ tıklayın. Daha sonra 64 blok öteden açabilirsiniz.",
+    "• §6Aynı boyut:§r Bağlı terminalin 8 bloğu içinde 1. düzey bir işaret oluşturun ve aynı boyuttaki herhangi bir yerde çalışır.",
+    "• §6Diğer boyutlar:§r 4. düzey işaret, boyutlar arasında çalışmasına olanak tanır.",
+    "",
+    "§7§lKüçük bir ipucu:§r§7 Bunların herhangi birinin çalışması için terminalin öbeğinin yüklenmesi gerekir.§r",
+    "",
+    "İşler: Gelişmiş Kablosuz Terminal, Builder 30'a ihtiyaç duyar."
+  ],
+  "icon": "toms_storage:ts.adv_wireless_terminal",
+  "x": 9,
+  "y": 7,
+  "deps": {
+    "all": [
+      "storage/remote_access"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "toms_storage:ts.adv_wireless_terminal",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:netherite_scrap",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:ender_pearl",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 250,
+      "type": "xp"
+    }
+  ],
+  "shape": "diamond",
+  "optional": true
+}

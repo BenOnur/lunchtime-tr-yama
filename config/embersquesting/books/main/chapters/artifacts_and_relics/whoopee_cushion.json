@@ -1,0 +1,48 @@
+{
+  "title": "Whoopee Yastık",
+  "description": [
+    "Whoopee Cushion bazen çömeldiğinizde yüksek bir osuruk sesi çıkaran aptalca bir şaka eseridir.",
+    "",
+    "Sizi boss savaşında kurtarmayacak ama sunucudaki arkadaşlarınızı güldüreceği kesin."
+  ],
+  "icon": "artifacts:whoopee_cushion",
+  "x": 19.5,
+  "y": 6,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:whoopee_cushion",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:feather",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:leather",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

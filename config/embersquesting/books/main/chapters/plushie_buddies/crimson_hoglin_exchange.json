@@ -1,0 +1,51 @@
+{
+  "title": "Kızıl Hoglin Borsası",
+  "description": [
+    "Koleksiyoncu Yedeği: Kızıl Orman",
+    "Hoglinler Cehennem'in Kızıl Ormanları'nda yürüyor. Bu zorlu Hoglin dostunu elde etmek için Kızıl Mantar, çiğ et ve Deri takası yap.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_hoglin",
+  "x": 8,
+  "y": 11.2,
+  "deps": {
+    "all": [
+      "plushie_buddies/seeker_of_the_rare",
+      "plushie_buddies/the_grand_plushie_collector"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:crimson_fungus",
+      "count": 8,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "tag": "forge:raw_meat",
+      "count": 8,
+      "mode": "consume",
+      "type": "item",
+      "title": "Any #forge:raw_meat"
+    },
+    {
+      "item": "minecraft:leather",
+      "count": 8,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_hoglin",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

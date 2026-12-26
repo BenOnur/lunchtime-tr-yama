@@ -1,0 +1,39 @@
+{
+  "title": "Bloom Taşlı Omuzluklar",
+  "description": [
+    "Bloom Stone Omuzluklar etrafınızdaki düşmanlara ametist kümeleri fırlatır."
+  ],
+  "icon": "cataclysm:bloom_stone_pauldrons{Damage:0}",
+  "x": 4,
+  "y": 21,
+  "deps": {
+    "all": [
+      "armour_and_weapons/netherite_armor"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "cataclysm:bloom_stone_pauldrons",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:golden_apple",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:amethyst_shard",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare"
+}

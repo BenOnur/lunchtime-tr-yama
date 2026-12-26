@@ -1,0 +1,40 @@
+{
+  "title": "Mjolnir",
+  "description": [
+    "Mjolnir, ganimet sandıklarında ve fıçılarda bulabileceğiniz eşsiz bir çekiçtir. Onu Runic Forge'da uyandırabilirsin.",
+    "",
+    "§6Fırtına:§r Vuruşlarınız düşmanları İletken hale getirir. Yakınındaki düşmanlara saldıran, ardından büyük bir gök gürültüsüyle sona eren hareketli bir fırtınayı çağırmak için sağ tıklayın. İletken düşmanlar vurulduğunda daha küçük bir gök gürültüsü çıkarırlar."
+  ],
+  "icon": "simplyswords:mjolnir{Damage:0}",
+  "x": 12.5,
+  "y": 4,
+  "deps": {
+    "all": [
+      "armour_and_weapons/the_runic_forge"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "simplyswords:mjolnir",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "minecraft:experience_bottle",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "rsquare"
+}

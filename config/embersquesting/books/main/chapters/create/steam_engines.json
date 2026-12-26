@@ -1,0 +1,136 @@
+{
+  "title": "Buhar Motorları",
+  "description": [
+    {
+      "type": "label",
+      "text": "§c§lPressurized Steam Boilers & Heavy Power",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#C0392B"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "SSSS",
+          "SSSS",
+          "SSSS",
+          "SSSS"
+        ],
+        [
+          "    ",
+          " BB ",
+          " BB ",
+          "    "
+        ],
+        [
+          "    ",
+          " TT ",
+          " TTE",
+          "    "
+        ],
+        [
+          "    ",
+          " TT ",
+          " TTP",
+          "    "
+        ]
+      ],
+      "key": {
+        "S": "minecraft:polished_andesite",
+        "B": "create:blaze_burner",
+        "T": "create:fluid_tank[shape=plain]",
+        "E": "create:steam_engine[face=wall,facing=east]",
+        "P": "create:mechanical_pump[facing=east]"
+      },
+      "height": 175,
+      "yaw": 220,
+      "pitch": -22,
+      "zoom": 0.9,
+      "interactive": true,
+      "materials": true,
+      "world_preview": true
+    },
+    "Steam engines are where things start getting serious in Create. If you want more power, here's what you'll need:",
+    "",
+    "• §6Kazan:§r En az 4 Sıvı Tankını birlikte istifleyin.",
+    "• §9Su:§r Kazanınıza suyun akmasını sağlamak için Mekanik Pompaları kullanın.",
+    "• §cHeat:§r Blaze Brülörlerini altına yerleştirin ve onlara yakıt verin. Blaze Cakes onların daha da sıcak yanmasını sağlayacaktır.",
+    "• §cDiğer ısı kaynakları:§r Kamp ateşleri, magma blokları ve lavlar da işe yarar, ancak onlar kadar güçlü değildirler.",
+    "• §fMotorlar:§r Buhar Motorlarını kazanınızın yanlarına takın ve bağlamak için her birine bir Şaft ile sağ tıklayın.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "create:steam_engine",
+        "create:fluid_tank",
+        "create:mechanical_pump",
+        "create:blaze_burner"
+      ],
+      "size": 24,
+      "align": "center"
+    },
+    {
+      "type": "divider",
+      "style": "reveal"
+    },
+    {
+      "type": "label",
+      "text": "§a§l✔ Mastered: Level 18 Boiler",
+      "scale": 1.05,
+      "align": "center",
+      "shadow": true,
+      "color": "#2ECC71"
+    },
+    "§7§lKüçük bir ipucu:§r§7 Kazanlar Seviye 18'e kadar ulaşabilir, ancak oraya ulaşmak biraz çalışma gerektirir. Yeterli ısıya, sabit bir su kaynağına, yeterince büyük bir tanka ve her seviye için bir Buhar Motoruna ihtiyacınız olacak.§r",
+    "",
+    "§7İşler: Mühendise ihtiyaç var 15.§r"
+  ],
+  "icon": "create:steam_engine",
+  "x": 18,
+  "y": 13.5,
+  "deps": {
+    "all": [
+      "create/andesite_alloy"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:steam_engine",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:steam_whistle",
+      "type": "item"
+    },
+    {
+      "item": "create:fluid_tank",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "create:copper_sheet",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

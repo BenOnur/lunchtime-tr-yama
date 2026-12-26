@@ -1,0 +1,41 @@
+{
+  "title": "Kızıltaş Muhbiri",
+  "description": [
+    "§6Seviye Verici§r, depolama ağınızda seçtiğiniz öğenin sayısına bağlı olarak bir redstone sinyali verir. Seçtiğiniz miktardan daha fazla veya daha az olduğunda açılacak şekilde ayarlayabilirsiniz.",
+    "",
+    "Yeterince yakıtınız olduğunda çiftliği kapatmak veya yakıt azaldığında alarm vermek için bunu kullanın.",
+    "",
+    "İşler: Seviye Yayıcının İnşaatçı 20'ye ihtiyacı vardır. Bu işe sahip biri bunu sizin için de yapabilir."
+  ],
+  "icon": "toms_storage:ts.level_emitter",
+  "x": 3,
+  "y": 7,
+  "deps": {
+    "all": [
+      "storage/inventory_hoppers"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "toms_storage:ts.level_emitter",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:comparator",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:redstone_block",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

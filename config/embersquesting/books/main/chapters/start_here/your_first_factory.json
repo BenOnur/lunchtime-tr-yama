@@ -1,0 +1,34 @@
+{
+  "title": "İlk Fabrikanız",
+  "description": [
+    "§6Create§r'a girmek korkutucu olmak zorunda değil. Hemen hemen her ilk makine, andeziti demir veya çinko külçeleriyle karıştırarak üretebileceğiniz §6Andezit Alaşımı§r ile başlar.",
+    "",
+    "Bir Create bloğunun ne yaptığından veya nasıl bağlanacağından emin değilseniz, envanterinizde veya tarif görüntüleyicinizde blokun üzerine gelin ve §6W§r ile §ePonder§r arasında basılı tutun. Bu, bloğun bir kurulumda tam olarak nasıl çalıştığını gösteren tam bir 3D etkileşimli demoyu açar."
+  ],
+  "icon": "create:cogwheel",
+  "x": 4,
+  "y": 1,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Your First Factory"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:andesite_alloy",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

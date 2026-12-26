@@ -1,0 +1,197 @@
+{
+  "profession": "lunchtimejobs:chef",
+  "exempt_recipes": [
+    "kaleidoscope_cookery:raw_dough_steamer",
+    "kaleidoscope_cookery:stuffed_dough_food_steamer",
+    "brewinandchewin:pizza_from_slices",
+    "brewinandchewin:quiche_from_slices",
+    "lunchtime:cooking_pot_fd_to_fac",
+    "lunchtime:cooking_pot_fac_to_fd",
+    "lunchtime:board_fd_to_kc",
+    "lunchtime:board_kc_to_fd"
+  ],
+  "tiers": [
+    {
+      "level": 5,
+      "key": "steamer",
+      "name": "Buharda Pişirme",
+      "description": "Buharda çörek ve mantı pişir.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "steamer",
+          "name": "Buharlı Pişirici",
+          "description": "Bir buharlı pişirici üret.",
+          "items": [
+            "kaleidoscope_cookery:steamer"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "key": "oil_works",
+      "name": "Yağ İşleri",
+      "description": "Kendi yemeklik yağını sık.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "oil_press",
+          "name": "Yağ Presi ve Büyük Fıçı",
+          "description": "Yağ presi ve büyük fıçıyı üret.",
+          "items": [
+            "kaleidoscope_grilling:oil_press",
+            "kaleidoscope_grilling:big_vat"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "key": "sweet_treats",
+      "name": "Tatlı İkramlar",
+      "description": "Dondurma yap.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "ice_cream_machine",
+          "name": "Dondurma Makinesi",
+          "description": "Dondurma makinesini üret.",
+          "items": [
+            "simple_cream:ice_cream_machine"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "key": "preserves",
+      "name": "Konserveler",
+      "description": "Sebzeleri sonrası için turşula.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "pickle_jar",
+          "name": "Turşu Kavanozu",
+          "description": "Bir turşu kavanozu üret.",
+          "items": [
+            "kaleidoscope_chinesefood:pickle_jar"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 25,
+      "key": "grill_master",
+      "name": "Izgara Ustası",
+      "description": "Profesyonel gibi ızgara yap ve baharatla.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "grill",
+          "name": "Izgara ve Baharat Şişesi",
+          "description": "Izgara ve baharat şişesini üret.",
+          "items": [
+            "kaleidoscope_grilling:grill",
+            "kaleidoscope_grilling:empty_seasoning_bottle"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 30,
+      "key": "rotisserie",
+      "name": "Döner Ocağı",
+      "description": "Eti şişte ağır ağır kızart.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "shawarma_spit",
+          "name": "Döner Şişi",
+          "description": "Bir döner şişi üret.",
+          "items": [
+            "kaleidoscope_cookery:shawarma_spit"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 35,
+      "key": "automated_kitchen",
+      "name": "Otomatik Mutfak",
+      "description": "Senin yerine Create doğrasın.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "slicer",
+          "name": "Doğrayıcı",
+          "description": "Slice & Dice doğrayıcısını üret.",
+          "items": [
+            "sliceanddice:slicer"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 40,
+      "key": "head_chef",
+      "name": "Baş Şef",
+      "description": "En iyi aletlerle bir mutfak yönet.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "cooking_guide",
+          "name": "Yemek Rehberi",
+          "description": "Create Central Kitchen yemek rehberini üret.",
+          "items": [
+            "create_central_kitchen:cooking_guide"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "netherite_kitchen_tools",
+          "name": "Netherite Mutfak Aletleri",
+          "description": "Bıçakları ve pizza küreğini netherite'a yükselt.",
+          "items": [
+            "farmersdelight:netherite_knife",
+            "kaleidoscope_cookery:netherite_kitchen_knife",
+            "pizzadelight:netherite_pizza_peel"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 45,
+      "key": "chefs_whites",
+      "name": "Şef Önlüğü",
+      "description": "İşine uygun giyin.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "chef_outfit",
+          "name": "Şef Kıyafeti",
+          "description": "Şef şapkası, gömleği, pantolonu ve botunu üretip giy.",
+          "items": [
+            "pizzadelight:chef_hat",
+            "pizzadelight:chef_shirt",
+            "pizzadelight:chef_leggings",
+            "pizzadelight:chef_boots"
+          ],
+          "permissions": [
+            "craft",
+            "produce",
+            "wear"
+          ]
+        }
+      ]
+    }
+  ]
+}

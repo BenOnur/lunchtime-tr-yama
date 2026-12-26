@@ -1,0 +1,34 @@
+{
+  "title": "§6Hatıra: Usta Tüccar§r",
+  "description": [
+    "Bunu kendi Pazar Tezgahınızı açtığınız için alırsınız. Her güzel kasabanın bir esnafa ihtiyacı vardır ve bu küçük Köylü peluşu da aynı fikirde."
+  ],
+  "icon": "plushie_buddies:plushie_villager",
+  "x": 19,
+  "y": 4.5,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Claim Keepsake"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_villager",
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "progression": "linear",
+  "shape": "hexagon",
+  "size": 1.25,
+  "deps": {
+    "all": [
+      "farming_and_feasts/passive_income_the_selling_bin",
+      "start_here/the_player_marketplace"
+    ]
+  }
+}

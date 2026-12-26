@@ -1,0 +1,68 @@
+{
+  "title": "Sakız Solucanı",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "alexscaves:gum_worm",
+      "height": 120,
+      "scale": 26.0,
+      "yaw": 215.0,
+      "pitch": -10.0,
+      "spin": true,
+      "pose": "idle"
+    },
+    "Gum Worms burrow through the Candy Cavity and leap out of the ground. They're neutral until you start a fight. Place a Gobthumper to draw nearby ones to the surface.",
+    "",
+    "Tatlı Dişi için birini yen. Yiyecekleri depolayan ve aç olduğunuzda sizi besleyen bir Doyma Çuvalı oluşturur.",
+    {
+      "type": "item",
+      "items": [
+        "alexscaves:sweetish_fish_red",
+        "alexscaves:caramel"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "alexscaves:gobthumper",
+  "x": 10,
+  "y": 7,
+  "deps": {
+    "all": [
+      "alex_cave/the_candy_cavity"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "alexscaves:gobthumper",
+      "type": "item"
+    },
+    {
+      "advancement": "alexscaves:alexscaves/defeat_gum_worm",
+      "type": "advancement",
+      "title": "Defeat a Gum Worm",
+      "icon": "alexscaves:sweet_tooth"
+    },
+    {
+      "item": "alexscaves:sack_of_sating",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:caramel_apple",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:slime_ball",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "circle"
+}

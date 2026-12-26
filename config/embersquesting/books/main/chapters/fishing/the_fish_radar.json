@@ -1,0 +1,42 @@
+{
+  "title": "Balık Radarı",
+  "description": [
+    "Yerel göletinizde neyin yüzdüğünden emin değil misiniz?",
+    "",
+    "Demir külçelerden, yankı parçasından ve herhangi bir efsanevi balıktan bir §6Fish Radar§r oluşturun. Size bölgenizdeki balıkları gösterir.",
+    "",
+    "İşler: Balık Radarının Fisherman 20'ye ihtiyacı var."
+  ],
+  "icon": "starcatcher:fish_radar",
+  "x": 7,
+  "y": -1,
+  "deps": {
+    "all": [
+      "fishing/deepslate_and_sculk_waters"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:fish_radar",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:amethyst_shard",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:copper_ingot",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "octagon",
+  "optional": true
+}

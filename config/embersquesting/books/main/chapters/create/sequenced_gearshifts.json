@@ -1,0 +1,45 @@
+{
+  "title": "Sıralı Vites Değiştirmeler",
+  "description": [
+    "§6Sıralı Vites Değiştirme§r, her redstone darbesi aldığında ayarladığınız hareketlerin bir listesini çalıştırır.",
+    "",
+    "90 derece dönme, bekleme ve geri dönme gibi adımları ayarlamak için sağ tıklayın. Kendi kendine açılan kapılar ve hareketli ekranlar için mükemmeldir.",
+    "",
+    "§7İşler: Mühendise ihtiyaç var 25.§r"
+  ],
+  "icon": "create:sequenced_gearshift",
+  "x": 7.5,
+  "y": 3.5,
+  "deps": {
+    "all": [
+      "create/brass_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:sequenced_gearshift",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:brass_casing",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "create:electron_tube",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

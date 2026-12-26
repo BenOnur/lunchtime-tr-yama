@@ -1,0 +1,44 @@
+{
+  "title": "Uzatılmış Kavrama",
+  "description": [
+    "§6Extendo Grip§r, hem blok yerleştirmek hem de düşmanlara saldırmak için birkaç bloğa daha uzağa ulaşmanızı sağlar.",
+    "",
+    "Madencilik yaparken, yüksek tavanlar inşa ederken veya çetelerle savaşırken onu uzak tutun, böylece güvenli bir mesafede kalabilirsiniz."
+  ],
+  "icon": "create:extendo_grip{Damage:0}",
+  "x": 9,
+  "y": 12.5,
+  "deps": {
+    "all": [
+      "create/engineer_s_toolkit"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "create:extendo_grip",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:brass_hand",
+      "type": "item"
+    },
+    {
+      "item": "create:brass_sheet",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

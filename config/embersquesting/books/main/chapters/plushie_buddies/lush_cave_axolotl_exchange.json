@@ -1,0 +1,36 @@
+{
+  "title": "Yemyeşil Mağara Axolotl Borsası",
+  "description": [
+    "Seçilmiş Yeraltı Koleksiyonu",
+    "Aksolotllar Yemyeşil Mağaralardaki havuzlarda mutlu bir şekilde yüzüyorlar. Su Kovasından Tropikal Balık alın ve onu bu tatlı pembe Axolotl peluşuyla değiştirin.",
+    "",
+    "§7Not: Teslim ettiğiniz öğeler takas yaptığınızda tükenir.§r"
+  ],
+  "icon": "plushie_buddies:plushie_axolotl",
+  "x": 2,
+  "y": 13.5,
+  "deps": {
+    "all": [
+      "plushie_buddies/welcome_to_plushie_buddies"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:tropical_fish_bucket",
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_axolotl",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "lines_in": "hover",
+  "shape": "rsquare"
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Licowitches ve Şekerleme Fırını",
+  "description": [
+    "Licowitch kuleleri, Candy Cavity'deki dev Licoroots dallarının yükseklerinde yer alır.",
+    "",
+    "Licowitches, Radiant Essence'ı düşürebilir. Zencefilli Kurabiye Kırıntıları, Baston Şekerler, tütsüleme ve kızıl taşla işleyerek §6Şekerleme Fırını'na dönüştürün. Redstone ile güçlendirin ve Zencefilli Kurabiye Adamların donma rengi olmayan her şeye saldırmasını sağlayın."
+  ],
+  "icon": "alexscaves:sugar_staff{Damage:0}",
+  "x": 8,
+  "y": 9,
+  "deps": {
+    "all": [
+      "alex_cave/the_candy_cavity"
+    ]
+  },
+  "tasks": [
+    {
+      "entity": "alexscaves:licowitch",
+      "type": "kill",
+      "title": "Defeat a Licowitch",
+      "icon": "alexscaves:radiant_essence"
+    },
+    {
+      "item": "alexscaves:radiant_essence",
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:confection_oven",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:radiant_essence",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:sugar",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 350
+    }
+  ],
+  "size": 1.25,
+  "shape": "octagon"
+}

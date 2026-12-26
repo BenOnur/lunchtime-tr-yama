@@ -1,0 +1,68 @@
+{
+  "title": "Dişli çarklar",
+  "description": [
+    {
+      "type": "label",
+      "text": "§6§lGear Ratios and Speed",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#D35400"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "Dişli çarklar dönüşü bir şafttan diğerine yanlara doğru geçirmenizi sağlar. İşte bilmeniz gerekenler:",
+    "",
+    "• Birbirine değen aynı büyüklükteki iki dişli zıt yönlerde dönecektir.",
+    "• Büyük Dişliden küçük çarka geçiş, nesnelerin iki kat daha hızlı dönmesini sağlar. Diğer tarafa gitmek onların yarı hızda dönmesine neden olur.",
+    "• Bunları her zaman köşelere güç göndermek ve makinelerinizin ne kadar hızlı çalışacağını ayarlamak için kullanacaksınız.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "create:cogwheel",
+        "create:large_cogwheel",
+        "create:speedometer",
+        "create:stressometer"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "create:cogwheel",
+  "x": 21,
+  "y": 16.5,
+  "deps": {
+    "all": [
+      "create/andesite_alloy"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:cogwheel",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:shaft",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "create:large_cogwheel",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

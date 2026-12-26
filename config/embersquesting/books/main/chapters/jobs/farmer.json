@@ -1,0 +1,58 @@
+{
+  "title": "Çiftçi",
+  "description": [
+    "Tamamen büyüdüğünde hasat ettiğiniz her şey Çiftçi için sayılır. Bu, mahsulleri kırmayı, onlara sağ tıklamayı ve kavun ve balkabağı toplamayı içerir.",
+    "",
+    "Yetiştirdiğiniz her şeyden iyi bir hasat getirin."
+  ],
+  "icon": "minecraft:wheat",
+  "x": 10,
+  "y": 2,
+  "deps": {
+    "all": [
+      "lunchtime_jobs"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "break_block",
+      "block": "minecraft:wheat[age=7]",
+      "count": 16
+    },
+    {
+      "type": "break_block",
+      "block": "minecraft:carrots[age=7]",
+      "count": 16
+    },
+    {
+      "type": "break_block",
+      "block": "minecraft:potatoes[age=7]",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:bone_meal",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 75
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "farmer"
+  ],
+  "complete": "any",
+  "lines_in": "hover"
+}

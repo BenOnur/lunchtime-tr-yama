@@ -1,0 +1,42 @@
+{
+  "title": "Hide Processor",
+  "description": [
+    "§6Butcher 5§r, derisini iyileştirdiğiniz ve deriye dönüştürdüğünüz §6Skin Rack§r'ın kilidini açar."
+  ],
+  "icon": "butchery:skin_rack",
+  "x": 8,
+  "y": 6,
+  "deps": {
+    "all": [
+      "butcher"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "butchery:skin_rack"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "butchery:animal_fat",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "butcher"
+  ]
+}

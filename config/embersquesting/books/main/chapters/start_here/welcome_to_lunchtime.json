@@ -1,0 +1,60 @@
+{
+  "title": "Öğle yemeğine hoş geldiniz!",
+  "description": [
+    {
+      "align": "center",
+      "color": "#FFA726",
+      "text": "§6§lWelcome to Lunchtime! ✨",
+      "scale": 1.3,
+      "type": "label"
+    },
+    {
+      "items": [
+        "minecraft:campfire",
+        "farmersdelight:cooking_pot",
+        "create:large_cogwheel",
+        "plushie_buddies:plushie_cat",
+        "gentleseasons:painting_fitzgerald_small"
+      ],
+      "size": 24,
+      "type": "item"
+    },
+    "Hoş geldin! Öğle yemeği zamanı, çiftçilik, yemek pişirme, inşa etme, keşfetme ve Create'i kurcalamayla ilgili rahat bir pakettir. Arkadaşlarla daha da güzel.",
+    "",
+    "Bu bölüm alışmanıza yardımcı olacaktır. Bundan sonra kulağa eğlenceli gelen her şeyi takip edin. Diğer bölümleri istediğiniz sırayla yapabilirsiniz.",
+    "",
+    "İşlerinizi açmak için §bJ§r tuşuna basın. Zindan sandıkları Lootr'u kullanır, böylece sunucudaki herkes kendi ganimetini alır."
+  ],
+  "icon": "minecraft:crafting_table",
+  "x": 6,
+  "y": 3,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Welcome to Lunchtime!"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:sweet_berry_cookie",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:bread",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:torch",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ],
+  "size": 1.5,
+  "shape": "hexagon"
+}

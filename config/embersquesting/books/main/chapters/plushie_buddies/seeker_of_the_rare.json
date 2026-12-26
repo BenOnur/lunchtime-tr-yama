@@ -1,0 +1,58 @@
+{
+  "title": "§bNadir Arayıcısı§r",
+  "description": [
+    "18 Nadir Buluntu ticaretinin tümünü tamamlayın",
+    "Tamamlanan 18 bataklık, mağara ve canavar takası bu kadar!",
+    "",
+    "Yeraltında bulduğunuz balçık yığınlarını, mafya damlalarını ve eşyaları takas ettiniz. §6The Grand Plushie Collector§r aşamasını tamamladığınızda, §e Collector's Reserve (Kademe 3)§r'nin kilidini açacaksınız."
+  ],
+  "icon": "minecraft:diamond",
+  "x": 24,
+  "y": 19,
+  "deps": {
+    "all": [
+      "plushie_buddies/rotting_zombie_exchange",
+      "plushie_buddies/rattling_skeleton_exchange",
+      "plushie_buddies/explosive_creeper_exchange",
+      "plushie_buddies/eight_legged_spider_exchange",
+      "plushie_buddies/mineshaft_weaver_exchange",
+      "plushie_buddies/void_stalker_enderman_exchange",
+      "plushie_buddies/bouncing_slime_exchange",
+      "plushie_buddies/searing_magma_cube_exchange",
+      "plushie_buddies/sunken_drowned_exchange",
+      "plushie_buddies/dune_wanderer_husk_exchange",
+      "plushie_buddies/frostbitten_stray_exchange",
+      "plushie_buddies/midnight_phantom_exchange",
+      "plushie_buddies/cackling_witch_exchange",
+      "plushie_buddies/thoroughbred_horse_exchange",
+      "plushie_buddies/pack_mule_exchange",
+      "plushie_buddies/highland_llama_exchange",
+      "plushie_buddies/caravan_trader_llama_exchange",
+      "plushie_buddies/nomad_trader_exchange"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Tier 2 Mastery"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:glow_item_frame",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "minecraft:cake"
+    },
+    {
+      "type": "xp",
+      "levels": 4
+    }
+  ],
+  "lines_in": "hover",
+  "size": 1.5,
+  "shape": "rsquare"
+}

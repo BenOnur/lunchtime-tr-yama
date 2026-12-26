@@ -1,0 +1,56 @@
+{
+  "title": "Ender Golem",
+  "description": [
+    {
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "idle",
+      "entity": "cataclysm:ender_golem",
+      "height": 120,
+      "scale": 25.0,
+      "type": "entity"
+    },
+    "Ender Golem, Dış Uç'taki Yıkık Kale'nin etrafında dolaşıyor. Yere çarpmalardan kaçabilmek için hareket etmeye devam edin.",
+    {
+      "items": [
+        "cataclysm:void_core",
+        "minecraft:end_stone"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "cataclysm:void_core",
+  "x": 5,
+  "y": 7,
+  "deps": {
+    "all": [
+      "the_end/the_ender_dragon"
+    ]
+  },
+  "tasks": [
+    {
+      "icon": "cataclysm:void_core",
+      "entity": "cataclysm:ender_golem",
+      "type": "kill",
+      "title": "Kill an Ender Golem"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "cataclysm:void_core",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:ender_pearl",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "levels": 3,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

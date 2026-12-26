@@ -1,0 +1,42 @@
+{
+  "title": "Cevher Siparişi",
+  "description": [
+    "Demircinin demire, hem de çok ihtiyacı var.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "minecraft:iron_ingot",
+  "x": 2,
+  "y": 5,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "tag": "forge:ingots/iron",
+      "count": 32,
+      "mode": "consume",
+      "type": "item",
+      "title": "Deliver 32 iron ingots"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:sprocket",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

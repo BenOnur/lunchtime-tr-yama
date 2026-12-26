@@ -1,0 +1,50 @@
+{
+  "id": "farming_and_feasts/spinning_a_yarn",
+  "chapter": "farming_and_feasts",
+  "title": "İplik Eğirmek",
+  "description": [
+    "Spinning Jenny, ham elyafları makaralara dönüştürüyor. İşte döndürebileceğiniz şeyler:",
+    "",
+    "• §6Pamuk Makarası:§r Boş bir Makarayı dört Ham Pamukla döndürün.",
+    "• §6Yün Mili:§r Boş bir Makarayı bir yün bloğuyla döndürün.",
+    "",
+    "Bu makaraları kıyafetleriniz için kumaşa öreceksiniz."
+  ],
+  "icon": "weaversparadise:spinning_jenny",
+  "x": 3.0,
+  "y": 12.0,
+  "shape": "circle",
+  "size": 1.0,
+  "deps": {
+    "all": [
+      "farming_and_feasts/a_little_something_to_wear"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "weaversparadise:spinning_jenny"
+    },
+    {
+      "type": "item",
+      "item": "weaversparadise:cotton_spool",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "weaversparadise:empty_spool",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "numismatics:spur",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 75
+    }
+  ]
+}

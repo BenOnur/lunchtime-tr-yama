@@ -1,0 +1,35 @@
+{
+  "title": "§6Hatıra: Zırhlı İzci§r",
+  "description": [
+    "Bunu Silah ve Zırh ile Kanatlı Ejderha Pulu Göğüs Plakasını işleyerek elde edersiniz.",
+    "Paketteki en zorlu malzemeleri buldunuz, oyunsonu zırhınızı yaptınız ve göklere çıktınız. İşte yükseğe uçmayı kutlamak için zırhlı bir izci peluşu.",
+    "",
+    "§dKeepsake Ödülü§r: Tek seferlik bölüm koleksiyonu."
+  ],
+  "icon": "plushie_buddies:plushie_armadillo",
+  "x": 15,
+  "y": 4.5,
+  "deps": {
+    "all": [
+      "armour_and_weapons/winged_dragon_scale_chestplate"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Claim Keepsake"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_armadillo",
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}

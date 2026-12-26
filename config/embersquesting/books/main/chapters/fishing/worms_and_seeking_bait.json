@@ -1,0 +1,48 @@
+{
+  "title": "Solucanlar ve Yem Arayanlar",
+  "description": [
+    "Hızlı yem mi ihtiyacınız var?",
+    "",
+    "Solucanları kazmak için tarım arazilerindeki kemik ununu kullanın. Bazen Yüce bir Solucan veya Arayan Solucan da bulacaksınız. İşte yaptıkları:",
+    "• §6Worms:§r Bunlar bir ısırıktan önce beklemeyi keser.",
+    "• §6 Yüce Solucanlar:§r Bunlardan dördünü Arayan Solucan haline getirin.",
+    "• §6Solucan Arayışı:§r Ayrıca henüz yakalamadığınız balıkların ısırılma ihtimalini artırır.",
+    "",
+    "İşler: Arayan Solucanın Balıkçıya ihtiyacı var 15. Eğer bu sizin işiniz değilse, bir arkadaşınız ya da bir mağaza size bir tane satabilir."
+  ],
+  "icon": "starcatcher:worm",
+  "x": 5,
+  "y": 3,
+  "deps": {
+    "all": [
+      "fishing/starcatcher_rod"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:worm",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:seeking_worm",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:organic_compost",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "starcatcher:worm",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

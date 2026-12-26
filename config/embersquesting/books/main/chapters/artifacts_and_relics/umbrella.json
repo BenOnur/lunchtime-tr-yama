@@ -1,0 +1,46 @@
+{
+  "title": "Şemsiye",
+  "description": [
+    "Şemsiye düşüşünüzü yavaşlatır ve aynı zamanda bir kalkan görevi de görür. Ancak tüm düşme hasarlarını durdurmayacaktır."
+  ],
+  "icon": "artifacts:umbrella",
+  "x": 15,
+  "y": 2,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:umbrella",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:feather",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:leather",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

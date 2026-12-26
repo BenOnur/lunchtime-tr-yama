@@ -1,0 +1,48 @@
+{
+  "title": "Kavramalar",
+  "description": [
+    "Bir §6Clutch§r, dönüş için bir açma ve kapama düğmesi gibi çalışır.",
+    "",
+    "Redstone sinyali aldığında, kendisinden sonraki her şeye dönüş aktarımını durdurur. Gücün geldiği taraf dönmeye devam ediyor. Fabrikanızın bazı kısımlarını açıp kapatmanın en kolay yolu."
+  ],
+  "icon": "create:clutch",
+  "x": 6.5,
+  "y": 20.5,
+  "deps": {
+    "all": [
+      "create/andesite_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:clutch",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:lever",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:redstone",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "create:shaft",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

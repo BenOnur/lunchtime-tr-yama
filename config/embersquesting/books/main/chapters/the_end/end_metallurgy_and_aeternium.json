@@ -1,0 +1,48 @@
+{
+  "title": "End Metallurgy and Aeternium",
+  "description": [
+    "BetterEnd metalleri End Stone İzabe Tesisinde üretilir. Talasyum Külçelerinden, Son Taş Tuğlalarından ve fırınlardan üretebilirsiniz.",
+    "",
+    "Terminit elde etmek için demir külçeyi Ender Tozu ile alaşımlayın. Daha sonra BetterEnd'in en zorlu aletleri ve zırhları için kullanılan Aeternium'u elde etmek için Netherite Külçesi ile Terminit alaşımı yapın.",
+    "",
+    "İşler: Netherite Ingot'un Miner 30'a ihtiyacı var."
+  ],
+  "icon": "betterend:aeternium_ingot",
+  "x": 6,
+  "tasks": [
+    {
+      "item": "betterend:end_stone_smelter",
+      "type": "item"
+    },
+    {
+      "item": "betterend:terminite_ingot",
+      "type": "item"
+    },
+    {
+      "item": "betterend:aeternium_ingot",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "betterend:terminite_ingot",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "betterend:ender_dust",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "rsquare",
+  "deps": {
+    "all": [
+      "the_end/the_end"
+    ]
+  }
+}

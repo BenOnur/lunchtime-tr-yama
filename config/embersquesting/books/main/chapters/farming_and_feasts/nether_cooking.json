@@ -1,0 +1,48 @@
+{
+  "title": "Nether Pişirme",
+  "description": [
+    "Yeterince cesursanız Nether'in bile lezzetli yemekleri var. Bunların ikisi de Wok'ta yemek pişiriyor:",
+    "",
+    "• §6Blazing Kabob:§r This is magma cream and blaze powder, served on a stick.",
+    "• §6Soul Return Rice:§r Bu, Soul Peppers, soul blokları ve Star Dust'ı alır. Onu yemek sizi en son öldüğünüz yere geri götürür."
+  ],
+  "icon": "kaleidoscope_nether:soul_return_rice",
+  "x": 11,
+  "y": 4,
+  "deps": {
+    "all": [
+      "farming_and_feasts/the_wok"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "kaleidoscope_nether:blazing_kabob",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_nether:soul_return_rice",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "kaleidoscope_nether:soul_pepper",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "kaleidoscope_nether:blaze_soup",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:nether_wart",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "hexagon"
+}

@@ -1,0 +1,55 @@
+{
+  "title": "İlkel Mağaralar",
+  "description": [
+    "İlkel Mağaralar, etrafta dolaşan dinozorlar ve antik bitkilerle dolu, yeşil, tarih öncesi bir yeraltı ormanıdır.",
+    "",
+    "Kehribar kırmak, Kehribar Merakını verebilir. Daha büyük dinozorlar, Primitive Club'ı oluşturan Heavy Bones'u ve Tough Hide ile Primordial zırhını düşürür."
+  ],
+  "icon": "alexscaves:amber_curiosity",
+  "x": 6,
+  "y": 4,
+  "deps": {
+    "all": [
+      "alex_cave/cave_biome_maps"
+    ]
+  },
+  "tasks": [
+    {
+      "advancement": "alexscaves:alexscaves/discover_primordial_caves",
+      "type": "advancement",
+      "title": "Discover the Primordial Caves",
+      "icon": "alexscaves:amber_curiosity"
+    },
+    {
+      "item": "alexscaves:amber_curiosity",
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:heavy_bone",
+      "count": 2,
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:amber",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "alexscaves:dinosaur_nugget",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "farmersdelight:rope",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

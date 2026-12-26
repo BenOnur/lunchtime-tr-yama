@@ -1,0 +1,57 @@
+{
+  "title": "Tatlı su olta balıkçılığı",
+  "description": [
+    "Y = 50'nin üzerindeki yüzeydeki nehirler ve göller, Starcatcher balıkçılığının nasıl çalıştığını öğrenmek için en iyi yerlerdir. İşte orada ısıran şey:",
+    "",
+    "• §6Obidontiee ve Silverveil Levrek:§r Göllerde ısırırlar.",
+    "• §6Alacakaranlık Koi:§r Geceleri göllerde ısırırlar.",
+    "• §6Silverfin Pike:§r Bunlar nehirlerde yaşar."
+  ],
+  "icon": "starcatcher:obidontiee",
+  "x": 5,
+  "y": 7,
+  "deps": {
+    "all": [
+      "fishing/starcatcher_rod"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:obidontiee",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:silverveil_perch",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:twilight_koi",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:silverfin_pike",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:flint_knife",
+      "type": "item"
+    },
+    {
+      "item": "butchery:salt",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "farmersdelight:onion",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

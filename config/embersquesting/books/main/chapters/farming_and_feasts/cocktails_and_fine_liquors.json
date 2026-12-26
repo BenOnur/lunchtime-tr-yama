@@ -1,0 +1,55 @@
+{
+  "title": "Kokteyller ve Kaliteli Likörler",
+  "description": [
+    "Arkadaşlarınız için özel bir şeyler mi karıştırmak istiyorsunuz? İhtiyacınız olan şey:",
+    "",
+    "• §6Shaker:§r Bu, içecekleri kokteyllere karıştırır. En az üç içeceğe ihtiyacınız var ve bunlar en az İnce demleme seviyesinde olmalıdır.",
+    "• §6Freezer:§r Bu sizin için işleri dondurur. Kapağı açın, bir kovaya su dökün ve ardından donmaya başlamak için kapatın.",
+    "• §6Feitian Moutai:§r Bir Taverna Fıçısında su, buğday ve pirinç salkımından demlenir.",
+    "",
+    "İşler: Shaker'ın Barmen'e ihtiyacı var 15. Bu işe sahip biri bunu sizin için de yapabilir."
+  ],
+  "icon": "kaleidoscope_tavern:shaker",
+  "x": 15,
+  "y": 4,
+  "deps": {
+    "all": [
+      "farming_and_feasts/tavern_cellars"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "kaleidoscope_tavern:shaker",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_world_liquor:freezer",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_world_liquor:maotai",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "kaleidoscope_tavern:empty_glassware",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "kaleidoscope_tavern:bloody_mary",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:sugar",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 125
+    }
+  ],
+  "shape": "hexagon"
+}

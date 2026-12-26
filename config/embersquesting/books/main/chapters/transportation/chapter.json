@@ -1,0 +1,19 @@
+{
+  "title": "§fSeyahat §7& §bUlaşım§r",
+  "icon": "immersive_aircraft:biplane",
+  "order": 10,
+  "scope": "solo",
+  "tags": [
+    "travel",
+    "vehicles",
+    "transport"
+  ],
+  "world_reveal": false,
+  "world_toggle": true,
+  "group": "lunch_butt",
+  "defaults": {
+    "progression": "linear"
+  },
+  "world": "workshop",
+  "style": "world"
+}

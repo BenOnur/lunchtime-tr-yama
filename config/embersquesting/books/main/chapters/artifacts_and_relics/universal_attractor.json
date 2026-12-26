@@ -1,0 +1,42 @@
+{
+  "title": "Evrensel Çekici",
+  "description": [
+    "Evrensel Çekici bir eşya mıknatısı gibi çalışır.",
+    "",
+    "Yerde duran eşyaları kendinize doğru çeker."
+  ],
+  "icon": "artifacts:universal_attractor",
+  "x": 17,
+  "y": 1,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:universal_attractor",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "table",
+      "table": "relic_cache"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

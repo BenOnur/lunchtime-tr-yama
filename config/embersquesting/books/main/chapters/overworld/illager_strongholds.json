@@ -1,0 +1,53 @@
+{
+  "title": "Illager Kaleleri",
+  "description": [
+    "Illager'lar ilerlemeniz için ihtiyaç duyacağınız bazı önemli eşyaları koruyor.",
+    "",
+    "Raid a Pillager Outpost and loot the chest on the top floor for the §6Corrupted Eye§r. To get the §6Magical Eye§r, defeat an Evoker in a Woodland Mansion."
+  ],
+  "icon": "endrem:magical_eye{Damage:0}",
+  "x": 11,
+  "y": 6,
+  "deps": {
+    "all": [
+      "overworld/charting_the_overworld"
+    ]
+  },
+  "tasks": [
+    {
+      "structure": "minecraft:pillager_outpost",
+      "type": "location",
+      "title": "Locate a Pillager Outpost",
+      "icon": "minecraft:crossbow{Damage:0}"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:corrupted_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:magical_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:totem_of_undying",
+      "type": "item",
+      "count": 1
+    },
+    {
+      "item": "numismatics:cog",
+      "type": "item",
+      "count": 1
+    },
+    {
+      "points": 250,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,56 @@
+{
+  "title": "İşlenmemiş Elmaslar",
+  "description": [
+    "Mağaracılık mücevherlerin düşme şeklini değiştirir. Değerli taş cevherleri size cilalı mücevherler yerine işlenmemiş §6Kaba Değerli Taşlar§r verir.",
+    "",
+    "İşlenmemiş elmasları ve zümrütleri vanilya bileme taşında parlatamazsınız. Bunun yerine kalaslardan, çubuklardan, cilalı derin kayrak levhadan ve işlenmemiş elmas parçalarından bir Elmas Bileme Taşı yapın.",
+    "",
+    "Kaba taşları tutun ve onları elmas ve zümrüt haline getirmek için Elmas Bileme Taşına sağ tıklayın. Elmas kaplaması zamanla aşınır, bu nedenle ara sıra işlenmemiş bir elmas parçasıyla doldurun. Create'in Sand Paper'ı aynı zamanda ham elmasları da parlatabilir."
+  ],
+  "icon": "spelunkery:diamond_grindstone",
+  "x": 3,
+  "y": 1,
+  "deps": {
+    "all": [
+      "overworld/into_the_depths"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "spelunkery:rough_diamond",
+      "type": "item"
+    },
+    {
+      "item": "spelunkery:diamond_grindstone",
+      "type": "item",
+      "title": "Craft a Diamond Grindstone"
+    },
+    {
+      "item": "minecraft:diamond",
+      "type": "item",
+      "title": "Obtain a Polished Diamond"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "spelunkery:rough_diamond_shard",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:torch",
+      "count": 16,
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

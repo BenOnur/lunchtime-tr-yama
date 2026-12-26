@@ -1,0 +1,41 @@
+{
+  "title": "Kovan Oluşturucu",
+  "description": [
+    "§6Beekeeper 5§r'da §6Beehives§r'ı üretebilirsiniz. Bunları çiçeklerin yakınına yerleştirin; yakınlarda evi olmayan arılar içeri girecektir."
+  ],
+  "icon": "minecraft:beehive",
+  "x": 8,
+  "y": 12,
+  "deps": {
+    "all": [
+      "beekeeper"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "minecraft:beehive"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:campfire"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "beekeeper"
+  ]
+}

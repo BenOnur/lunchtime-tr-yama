@@ -1,0 +1,37 @@
+{
+  "title": "Lanetli Yay",
+  "description": [
+    "Lanetli Yay aynı anda üç hayalet ok fırlatır."
+  ],
+  "icon": "cataclysm:cursed_bow",
+  "x": 3,
+  "y": 17,
+  "deps": {
+    "all": [
+      "armour_and_weapons/hunting_bow"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "cataclysm:cursed_bow",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:spectral_arrow",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "minecraft:ender_pearl",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Deniz Topçusu",
+  "description": [
+    "Tersanede Küçük Gemilerinize top koyabilirsiniz. Her top yuvasının maliyeti 1 Gemi Topu'dur.",
+    "",
+    "Top güllelerini geminizin kargo ambarında veya kendi envanterinizde tutun. Geminizi hizalayın ve deniz canavarları ve düşman devriyeleriyle savaşmak için yan taraftan ateş açın."
+  ],
+  "icon": "smallships:cannon",
+  "x": 4,
+  "y": 1,
+  "deps": {
+    "all": [
+      "transportation/the_cog"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "smallships:cannon",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "smallships:cannon_ball",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "minecraft:gunpowder",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

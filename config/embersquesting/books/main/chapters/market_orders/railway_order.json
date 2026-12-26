@@ -1,0 +1,46 @@
+{
+  "title": "Demiryolu Siparişi",
+  "description": [
+    "Demiryolu şirketi yeni bir hat döşüyor.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "create:track",
+  "x": 14,
+  "y": -1,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "count": 32,
+      "mode": "consume",
+      "type": "item",
+      "item": "create:track"
+    },
+    {
+      "count": 4,
+      "mode": "consume",
+      "type": "item",
+      "item": "create:railway_casing"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:cog",
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

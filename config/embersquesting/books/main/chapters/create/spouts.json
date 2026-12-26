@@ -1,0 +1,45 @@
+{
+  "title": "Emzikler",
+  "description": [
+    "§6Spout§r, sıvıları Deponun üzerinde duran veya altındaki kemerin üzerine döker.",
+    "",
+    "Elmaları balla kaplamak, meyveleri çikolatayla kaplamak veya sizin için şişeleri ve kovaları doldurmak için kullanın.",
+    "",
+    "§7İşler: Mühendis 10.§r'ye ihtiyaç var"
+  ],
+  "icon": "create:spout",
+  "x": 17,
+  "y": 11,
+  "deps": {
+    "all": [
+      "create/copper_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:spout",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:fluid_tank",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:glass_bottle",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

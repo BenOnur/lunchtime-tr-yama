@@ -1,0 +1,42 @@
+{
+  "title": "Ejderhanın Nefesi",
+  "description": [
+    "Grubunuz Grand Restaurant'ı açtığında kilidi açılır.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "minecraft:dragon_breath",
+  "x": 8,
+  "y": 23.5,
+  "deps": {
+    "all": [
+      "grand_opening/tier_3_grand_restaurant"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:cog",
+      "count": 2,
+      "mode": "consume",
+      "title": "Pay 2 Cogs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:dragon_breath",
+      "count": 4
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "farming_and_feasts/a_splash_of_colour",
+  "chapter": "farming_and_feasts",
+  "title": "Bir Renk Sıçraması",
+  "description": [
+    "Sade kumaşın hoş bir rustik çekiciliği vardır, ancak bir miktar renk gardırobunuza gerçekten hayat verir. İhtiyacınız olan şey:",
+    "",
+    "• §6Pigmentler:§r Bir Havan ve Havan Tokmağı hazırlayın, ardından onu kaktüs, kırmızı taş, kömür, odun kömürü veya kemikten oluşan bir işleme ızgarasına koyarak bunları pigmentlere dönüştürün.",
+    "• §6Boya Yapımı Masası:§r Şişe Boyası yapmak için bir Su Şişesi, boş bir Cam Şişe ve buradaki boyaları veya pigmentleri kullanın.",
+    "• §6Boyama Fıçısı:§r Eşyalarınızı istediğiniz renge boyamak için bunu kullanın."
+  ],
+  "icon": "weaversparadise:dyemaking_block",
+  "x": 5.0,
+  "y": 12.0,
+  "shape": "circle",
+  "size": 1.0,
+  "deps": {
+    "all": [
+      "farming_and_feasts/spinning_a_yarn"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "weaversparadise:dyemaking_block"
+    },
+    {
+      "type": "item",
+      "item": "weaversparadise:dyeing_barrel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "weaversparadise:mortar_and_pestle"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:water_bucket"
+    },
+    {
+      "type": "xp",
+      "points": 75
+    }
+  ],
+  "optional": true
+}

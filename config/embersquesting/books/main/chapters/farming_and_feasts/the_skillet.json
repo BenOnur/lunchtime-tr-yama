@@ -1,0 +1,122 @@
+{
+  "title": "Tava",
+  "description": [
+    {
+      "align": "center",
+      "color": "#FFA000",
+      "text": "§e§lThe Skillet — Flash Frying & Portable Sizzle",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "world_preview": true,
+      "pitch": -25.0,
+      "zoom": 1.15,
+      "height": 150,
+      "yaw": 220.0,
+      "layers": [
+        [
+          "PPP",
+          "PPP",
+          "PPP"
+        ],
+        [
+          "   ",
+          "CS ",
+          "   "
+        ],
+        [
+          "   ",
+          "BK ",
+          "   "
+        ]
+      ],
+      "key": {
+        "P": "minecraft:spruce_planks",
+        "S": "farmersdelight:stove[facing=north,lit=true]",
+        "C": "minecraft:spruce_planks",
+        "K": "farmersdelight:skillet[facing=north,support=false]",
+        "B": "farmersdelight:cutting_board[facing=north]"
+      },
+      "type": "scene"
+    },
+    "Tava, ister mutfağınızda ister dışarıda olun, hızlı yemek pişirmek için idealdir. İşte nasıl kullanılacağı:",
+    "",
+    "• §6Evde:§r Onu gizlice sobanın veya başka bir ısı kaynağının üzerine koyun, ardından pişirmek için yiyecek ekleyin.",
+    "• §6Hareket halindeyken:§r Bir elinizde Tava, diğer elinizde yiyecek olacak şekilde ateşin yanında durun ve hareket halindeyken pişirin.",
+    "• §6İsterseniz:§r Ayrıca ekstra geri tepme ve yüksek çınlama sesiyle komik bir acil durum silahına da dönüşüyor!",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "farmersdelight:skillet",
+        "farmersdelight:fried_egg",
+        "farmersdelight:beef_patty"
+      ],
+      "size": 24,
+      "type": "item"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "align": "center",
+      "color": "#D35400",
+      "text": "§6§lVerified Crafting Blueprint",
+      "scale": 1.05,
+      "type": "label"
+    },
+    {
+      "recipe": "farmersdelight:skillet",
+      "type": "recipe"
+    }
+  ],
+  "icon": "farmersdelight:skillet{Damage:0}",
+  "x": 5,
+  "y": 4,
+  "deps": {
+    "all": [
+      "farming_and_feasts/the_stove"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "farmersdelight:skillet",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "item": "farmersdelight:bacon_and_eggs",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:bacon",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "farmersdelight:fried_egg",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "farmersdelight:onion",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 75
+    }
+  ],
+  "shape": "circle"
+}

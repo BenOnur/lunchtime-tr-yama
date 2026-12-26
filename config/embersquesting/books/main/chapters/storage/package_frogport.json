@@ -1,0 +1,43 @@
+{
+  "title": "Paket Kurbağa Limanı",
+  "description": [
+    "§6Package Frogport§r, paketleri bir §6Chain Conveyor§r boyunca gönderir ve alır. Onsuz çalışmaz, bu yüzden onu Zincirli Konveyör hattının yanına yerleştirin.",
+    "",
+    "Teslimatları belirli adreslere göndermek veya paketleri düzgün bir şekilde işleme hatlarına beslemek için bunu kullanın. Nasıl çalıştığını görmek için üzerinde düşünün (W'yi basılı tutun)."
+  ],
+  "icon": "create:package_frogport",
+  "x": 1,
+  "y": -1,
+  "deps": {
+    "all": [
+      "storage/the_packager"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:package_frogport",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:cardboard",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "create:redstone_contact",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

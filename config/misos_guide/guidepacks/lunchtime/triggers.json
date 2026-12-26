@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "_comment": "Miso's companion messages for Lunchtime. See docs/triggers-and-events.md. /miso events validate checks this file.",
+  "speaker": "Miso",
+  "triggers": [
+    {
+      "id": "quest_book_opened",
+      "enabled": false,
+      "_comment": "Turned off: the pin reminder showed every first time the quest book opened. Kept for creators who want it back.",
+      "event": "miso:screen_opened",
+      "target": "dev.tysontheember.embersquesting.client.ui.QuestScreen",
+      "requires": "embersquesting",
+      "expression": "happy",
+      "messages": [
+        "İşte görev kitabın! Görevler seni Lunchtime'ın eğlenceli kısımlarına yönlendirir ve bitirdiğinde ödül verir.",
+        "Bir görevi sabitle, yapılacaklar listende ({key:key.embersquesting.todo}) görünsün."
+      ]
+    },
+    {
+      "id": "first_quest_started",
+      "event": "miso:quest_completed",
+      "target": "start_here/welcome_to_lunchtime",
+      "requires": "embersquesting",
+      "expression": "excited",
+      "message": "İlk görevin! Oynadıkça görev aşamaları kendiliğinden dolar.",
+      "action": {
+        "type": "miso:open_page",
+        "target": "quests",
+        "label": "Görev ipuçları"
+      },
+      "_comment": "Shown when the player claims (ticks off) the Start Here welcome quest, the pack's real starting point. Ember's Questing quests are never 'accepted', so this listens for its completion."
+    },
+    {
+      "id": "first_task_done",
+      "event": "miso:quest_task_completed",
+      "requires": "embersquesting",
+      "after": [
+        "first_quest_started"
+      ],
+      "priority": "low",
+      "expression": "happy",
+      "message": "Bir görev adımı tamam! Hepsi bitince görev tamamlanmış olur."
+    },
+    {
+      "id": "first_quest_done",
+      "event": "miso:quest_completed",
+      "requires": "embersquesting",
+      "after": [
+        "first_quest_started"
+      ],
+      "priority": "high",
+      "expression": "celebrate",
+      "message": "Harikasın, ilk görevin bitti! Ödüllerini almak için görev kitabını aç.",
+      "action": {
+        "type": "embersquesting:open",
+        "target": "start_here",
+        "label": "Görev kitabını aç"
+      }
+    },
+    {
+      "id": "chapter_done",
+      "event": "miso:chapter_completed",
+      "requires": "embersquesting",
+      "once": false,
+      "expression": "celebrate",
+      "message": "{target_name} bölümünün tamamını bitirdin! Seninle gurur duyuyorum."
+    },
+    {
+      "id": "first_job",
+      "event": [
+        "miso:job_selected",
+        "miso:job_level_up"
+      ],
+      "requires": "lunchtimejobs",
+      "priority": "high",
+      "expression": "excited",
+      "messages": [
+        "{target_name} mesleğin seviye atladı! Her meslek oynadıkça XP kazanır.",
+        "Yüksek seviyeler yeni tarifler ve yetenekler açar."
+      ],
+      "action": {
+        "type": "miso:open_menu",
+        "target": "key:key.lunchtimejobs.open_jobs",
+        "label": "Meslekleri Aç"
+      },
+      "_comment": "Jobs have no slots since Lunchtime Jobs 1.0.9 (useJobSlots=false), so job_selected rarely fires; the first level up covers it."
+    },
+    {
+      "id": "job_milestone",
+      "event": "miso:job_milestone",
+      "requires": "lunchtimejobs",
+      "once": false,
+      "expression": "celebrate",
+      "message": "{target_name} mesleğin {level}. seviyeye ulaştı! Yeni bir şey açıldı.",
+      "action": {
+        "type": "miso:open_menu",
+        "target": "key:key.lunchtimejobs.open_jobs",
+        "label": "Neler açıldığını gör"
+      }
+    },
+    {
+      "id": "first_field_guide",
+      "event": "miso:screen_opened",
+      "target": "com.evandev.fieldguide.client.gui.screens.FieldGuideJournalScreen",
+      "requires": "fieldguide",
+      "expression": "excited",
+      "message": "Saha Rehberini buldun mu? Süper! Dünyayı ve seni bekleyen her şeyi öğrenmek için çok kullanışlı."
+    },
+    {
+      "id": "first_meal",
+      "event": "miso:item_cooked",
+      "requires": "farmersdelight",
+      "expression": "cozy",
+      "message": "İlk ev yapımı yemeğin! Mis gibi kokuyor. Aşçılık işini kapmaya başlıyorsun!"
+    },
+    {
+      "id": "first_water_wheel",
+      "event": "miso:item_crafted",
+      "target": "create:water_wheel",
+      "requires": "create",
+      "expression": "talking",
+      "message": "Bir su çarkı! Dönme gücü üretmek için akar suya koy. Create eşyalarının nasıl çalıştığını görmek için üzerine gelip {key:key.ponder.ponder} tuşuna basılı tut.",
+      "priority": "low"
+    },
+    {
+      "id": "first_contraption",
+      "event": "miso:contraption_assembled",
+      "requires": "create",
+      "expression": "excited",
+      "message": "Şuna bak! İlk düzeneğin! Biraz mühendisliğin bu kadar eğlenceli olacağını kim bilirdi?"
+    },
+    {
+      "id": "first_sale",
+      "event": "miso:item_sold",
+      "requires": "selling_bin",
+      "expression": "happy",
+      "message": "İlk satışın! Güzel iş! Buralarda biraz ticaret çok işe yarar."
+    },
+    {
+      "id": "shop_tip",
+      "event": [
+        "miso:item_sold",
+        "miso:multiplayer_available"
+      ],
+      "requires": "selling_bin",
+      "after": [
+        "first_sale"
+      ],
+      "condition": {
+        "type": "multiplayer"
+      },
+      "priority": "low",
+      "_comment": "Only where others can join (dedicated server, or a world opened to LAN), after the first sale, never in the same moment.",
+      "expression": "idle",
+      "message": "Ticarete alışıyorsun! Başkalarıyla mı oynuyorsun? Kendi dükkânını açsana! Buralarda müşteri bulabilirsin!"
+    },
+    {
+      "id": "first_nether",
+      "event": "miso:dimension_entered",
+      "target": "minecraft:the_nether",
+      "expression": "talking",
+      "message": "Güzel bir manzara değişikliği! Burada gözünü dört aç. Nether sürprizlerle dolu."
+    },
+    {
+      "id": "first_fortress",
+      "event": "miso:advancement",
+      "target": "misos_guide:found_fortress",
+      "_comment": "Hidden advancement shipped in the mod (data/misos_guide/advancements/found_fortress.json): standing inside a vanilla or YUNG's Better Nether Fortress.",
+      "expression": "thinking",
+      "message": "Oo, bir Nether Kalesi! İçeride keşfedecek çok şey var ama dikkatli ol. Buralar pek misafirperver değil!"
+    },
+    {
+      "id": "first_end",
+      "event": "miso:dimension_entered",
+      "target": "minecraft:the_end",
+      "expression": "confused",
+      "message": "End'e hoş geldin! Burası biraz gizemli, değil mi? Dikkatli ol!"
+    },
+    {
+      "id": "boss_defeated",
+      "event": "miso:entity_killed",
+      "target": "*",
+      "data": {
+        "boss": "true"
+      },
+      "_comment": "Bosses are the #forge:bosses entity tag (ender dragon, wither, and what mods add, e.g. Cataclysm). Only the player who landed the killing blow sees it.",
+      "priority": "high",
+      "expression": "celebrate",
+      "message": "Vay be! Gerçekten başardın! Etrafda dolaşan büyük bir sorun daha eksildi."
+    },
+    {
+      "id": "first_death",
+      "event": "miso:death",
+      "requires": "corpse",
+      "priority": "low",
+      "expression": "sad",
+      "message": "Ah! Eşyaların düştüğün yerdeki cesedinde güvende. Nerede olduğunu {key:key.corpse.death_history} gösterir."
+    },
+    {
+      "id": "first_tame",
+      "event": "miso:animal_tamed",
+      "priority": "low",
+      "expression": "happy",
+      "message": "Yeni bir dost! Ona iyi bak, o da sana baksın."
+    },
+    {
+      "id": "map_opened",
+      "event": "miso:screen_opened",
+      "target": "dev.tysontheember.embersatlas.client.worldmap.WorldMapScreen",
+      "requires": "embersatlas",
+      "expression": "thinking",
+      "message": "Dünya haritan! Bir yer işaretlemek için {key:key.embersatlas.new_marker}, arkadaşlarına ping atmak için {key:key.embersatlas.ping} tuşuna bas."
+    },
+    {
+      "id": "claims_tip",
+      "event": "miso:multiplayer_available",
+      "requires": "embersteamsandclaims",
+      "priority": "low",
+      "expression": "cozy",
+      "message": "Başkalarıyla mı oynuyorsun? Üssünü güvende tutmak için sahiplen (claim). Haritayı açmak için {key:embersteamsandclaims.key.map} tuşuna bas.",
+      "action": {
+        "type": "miso:open_menu",
+        "target": "key:embersteamsandclaims.key.map",
+        "label": "Sahiplenme haritasını aç"
+      }
+    },
+    {
+      "id": "claim_map_opened",
+      "event": "miso:screen_opened",
+      "target": "dev.tysontheember.embersteamsandclaims.client.ClaimMapScreen",
+      "requires": "embersteamsandclaims",
+      "expression": "talking",
+      "message": "Bir chunk'ı sahiplenmek için sol tıkla, geniş alan için sürükle, bırakmak için sağ tıkla. Shift + {key:embersteamsandclaims.key.map} ekibini açar."
+    },
+    {
+      "id": "waystone_opened",
+      "event": "miso:screen_opened",
+      "target": "net.blay09.mods.waystones.client.gui.screen.WaystoneSelectionScreen",
+      "requires": "waystones",
+      "expression": "excited",
+      "message": "Waystone'lar! Etkinleştirdiğin her taş, sonradan ışınlanabileceğin bir nokta olur."
+    },
+    {
+      "id": "selling_bin_opened",
+      "event": "miso:screen_opened",
+      "target": "com.wdiscute.sellingbin.bin.SellingBinScreen",
+      "requires": "selling_bin",
+      "expression": "happy",
+      "message": "Satış fiyatını görmek için bir eşyanın üzerinde Shift'e basılı tut. Yemekler ve yıllanmış şarap en iyi parayı getirir!"
+    },
+    {
+      "id": "vendor_opened",
+      "event": "miso:screen_opened",
+      "target": "dev.ithundxr.createnumismatics.content.vendor.VendorScreen",
+      "requires": "numismatics",
+      "expression": "excited",
+      "message": "Kendi dükkânın! Stok ekle ve fiyat belirle. Sen çevrimdışıyken bile satış yapmaya devam eder."
+    },
+    {
+      "id": "miner_vein",
+      "event": "miso:job_level_up",
+      "target": "lunchtimejobs:miner",
+      "requires": "lunchtimejobs",
+      "data": {
+        "level": "15"
+      },
+      "priority": "high",
+      "expression": "celebrate",
+      "message": "Madenci 15! Tüm damarı tek seferde kazmak için eğilerek (Shift) cevher kır."
+    },
+    {
+      "id": "miner_deep_veins",
+      "event": "miso:job_level_up",
+      "target": "lunchtimejobs:miner",
+      "requires": "lunchtimejobs",
+      "data": {
+        "level": "40"
+      },
+      "priority": "high",
+      "expression": "celebrate",
+      "message": "Madenci 40! Damar kazma artık çok daha büyük damarları tek seferde kırar."
+    },
+    {
+      "id": "farmer_furrow",
+      "event": "miso:job_level_up",
+      "target": "lunchtimejobs:farmer",
+      "requires": "lunchtimejobs",
+      "data": {
+        "level": "15"
+      },
+      "priority": "high",
+      "expression": "celebrate",
+      "message": "Çiftçi 15! Çapa kullanırken eğilerek (Shift) 3x3 alanı tek seferde sür."
+    },
+    {
+      "id": "farmer_wide_furrow",
+      "event": "miso:job_level_up",
+      "target": "lunchtimejobs:farmer",
+      "requires": "lunchtimejobs",
+      "data": {
+        "level": "40"
+      },
+      "priority": "high",
+      "expression": "celebrate",
+      "message": "Çiftçi 40! Eğilerek sürme artık 5x5 alanı kaplıyor."
+    },
+    {
+      "id": "engineer_brass",
+      "event": "miso:job_level_up",
+      "target": "lunchtimejobs:engineer",
+      "requires": "lunchtimejobs",
+      "data": {
+        "level": "10"
+      },
+      "priority": "high",
+      "expression": "celebrate",
+      "message": "Mühendis 10! Artık pirinç karıştırabilir ve pirinç kasa yapabilirsin."
+    },
+    {
+      "id": "first_storage",
+      "event": "miso:item_crafted",
+      "target": "sophisticatedstorage:*",
+      "requires": "sophisticatedstorage",
+      "priority": "low",
+      "expression": "talking",
+      "message": "Güzel depolama! Marangoz seviyeleri yükseltmeler açar, örneğin 15'te yığın yükseltmeleri."
+    },
+    {
+      "id": "first_backpack",
+      "event": "miso:item_crafted",
+      "target": "sophisticatedbackpacks:backpack",
+      "requires": "sophisticatedbackpacks",
+      "priority": "low",
+      "expression": "happy",
+      "message": "Bir sırt çantası! Tak veya yere koy, yükseltmeler ekleyerek daha da iyi hâle getir."
+    },
+    {
+      "id": "first_toolbelt",
+      "event": "miso:item_crafted",
+      "target": "travelertoolbelt:*",
+      "requires": "travelertoolbelt",
+      "priority": "low",
+      "expression": "happy",
+      "message": "Bir alet kemeri! Aletlerini anında değiştirmek için {key:key.travelertoolbelt.open_toolbelt} tuşuna bas."
+    },
+    {
+      "id": "first_mob_farm_template",
+      "event": "miso:item_crafted",
+      "target": "easy_mob_farm:tier0_mob_farm_template",
+      "requires": "easy_mob_farm",
+      "priority": "low",
+      "expression": "excited",
+      "message": "Bir Yaratık Çiftliği Şablonu! Çiftliğe dönüştür, Yakalama Ağıyla bir yaratık yakala ve kartını içine koy."
+    },
+    {
+      "id": "first_respawn_tip",
+      "event": "miso:respawn",
+      "requires": "corpse",
+      "after": [
+        "first_death"
+      ],
+      "priority": "low",
+      "expression": "cozy",
+      "message": "Tekrar ayaktasın! Uzaklaşmadan önce cesedine gidip eşyalarını al."
+    }
+  ]
+}

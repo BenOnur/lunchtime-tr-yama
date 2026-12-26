@@ -1,0 +1,41 @@
+{
+  "title": "Kendi Restoranınız",
+  "description": [
+    {
+      "type": "label",
+      "text": "§6§lThe Grand Opening§r",
+      "align": "center",
+      "scale": 1.15
+    },
+    "Öğle Yemeği'nin büyük hedefi budur: küçük bir Diner'ı ünlü bir restoran zincirine dönüştürmek.",
+    "",
+    "Each step asks for coins, dishes you cooked, a Create machine and a few defeated bosses. Your party works on it together: a boss from the Bosses & Bounties chapter only has to be beaten once for the whole party.",
+    "",
+    "Madeni paraları ve tabakları kendiniz teslim etmek için, kendi kitabınızdaki daha önceki adımları atmanız gerekir (Buradan Başlayın Yemek Yapma ve Satış Kutusu, Nether'a girme, İlkel Mağaraları ziyaret etme). Henüz yapmamış olan parti üyeleri, paralarını ve tabaklarını yapmış olan birine verebilirler.",
+    "",
+    "§6Satış Kutusu§r'da pişmiş yemek satarak (yemekler çiğ mahsullerden çok daha fazla para kazandırıyor), §6Market Order§r'ı doldurarak ve §6Cozy Cafe§r'yi işleterek para kazanın. Her adımda ayrıca §6Genel Mağaza§r'da yeni stok açılır."
+  ],
+  "icon": "farmersdelight:cooking_pot",
+  "x": 0,
+  "y": 0,
+  "deps": {
+    "all": [
+      "start_here/dinner_s_on",
+      "start_here/the_selling_bin"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Let's open a restaurant!"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "octagon",
+  "size": 1.5
+}

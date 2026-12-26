@@ -1,0 +1,35 @@
+{
+  "title": "Yakma Fırını",
+  "description": [
+    "Bu, Ignis'in Burning Arena'da savaştığı devasa büyük kılıçtır.",
+    "",
+    "Şarj etmek için sağ tıklamayı 3 saniye basılı tutun, ardından bırakın. Karşılaştığınız yönde zemin boyunca bir alev patlaması patlıyor. Ağır hasar verir ve düşmanlara §6Blazing Brand§r verir.",
+    "",
+    "§cDikkatli:§r Alev darbesi patladığında yerdeki eşyalar tahrip olabilir."
+  ],
+  "icon": "cataclysm:the_incinerator",
+  "x": 5,
+  "y": 8,
+  "tasks": [
+    {
+      "item": "cataclysm:the_incinerator",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "minecraft:magma_cream",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "rsquare"
+}

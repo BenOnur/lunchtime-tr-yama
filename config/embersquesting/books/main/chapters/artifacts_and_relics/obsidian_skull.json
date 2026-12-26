@@ -1,0 +1,48 @@
+{
+  "title": "Obsidyen Kafatası",
+  "description": [
+    "The Obsidian Skull gives you Fire Resistance for a short time when fire hurts you.",
+    "",
+    "Bu size yanma sizi öldürmeden önce lavdan çıkmanız için zaman verir. Kullanımlar arasında yeniden şarj olması için zamana ihtiyacı vardır."
+  ],
+  "icon": "artifacts:obsidian_skull",
+  "x": 16,
+  "y": 1,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:obsidian_skull",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:magma_cream",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:fire_charge",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

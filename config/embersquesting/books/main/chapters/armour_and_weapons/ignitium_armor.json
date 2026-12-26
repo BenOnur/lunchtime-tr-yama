@@ -1,0 +1,43 @@
+{
+  "title": "Ateşleme Zırhı",
+  "description": [
+    "Bunu yapmak için, bir Ignitium Yükseltme şablonunu kullanarak Demircilik Masasında Netherite zırhını Ignitium Külçelerle yükseltin. Ignis külçeleri Burning Arena'ya bırakıyor.",
+    "",
+    "Ignitium Armor asla dayanıklılığını kaybetmez. İşte parçaların yaptığı şey:",
+    "• §6Helmet:§r Hedefe Alevli Marka vermek için zırh yeteneği tuşuna basın.",
+    "• §6Tayt:§r Alev Refleksine sahiptir.",
+    "• §6Boots:§r Lavın üzerinde yürümenizi sağlarlar.",
+    "",
+    "§7Zırh yeteneği anahtarları Öğle Yemeğinde sınırsız olarak başlar. Bunları Seçenekler → Kontroller → Tuş Bağlantıları (Cataclysm) bölümünde ayarlayın.§r"
+  ],
+  "icon": "cataclysm:ignitium_chestplate",
+  "x": 5,
+  "y": 20,
+  "deps": {
+    "all": [
+      "armour_and_weapons/netherite_armor"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "cataclysm:ignitium_chestplate",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "cataclysm:ignitium_ingot",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:magma_cream",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "rsquare"
+}

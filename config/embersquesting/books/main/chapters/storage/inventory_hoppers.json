@@ -1,0 +1,40 @@
+{
+  "title": "Envanter Hazneleri",
+  "description": [
+    "§6Envanter Hazneleri§r öğeleri bağlı envanterler arasında taşır, böylece vanilya haznelerine veya kırmızı taş saatlerine ihtiyacınız kalmaz.",
+    "",
+    "Bunları fırınlara yakıt beslemek, pişmiş ürünleri dışarı çıkarmak veya ürünleri ana depolama ağınıza göndermek için kullanın."
+  ],
+  "icon": "toms_storage:ts.inventory_hopper_basic",
+  "x": 5,
+  "y": 7,
+  "deps": {
+    "all": [
+      "storage/cables_and_trims"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "toms_storage:ts.inventory_hopper_basic",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:hopper",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:chest",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

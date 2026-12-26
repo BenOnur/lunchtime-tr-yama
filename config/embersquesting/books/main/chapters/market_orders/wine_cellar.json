@@ -1,0 +1,42 @@
+{
+  "title": "Şarap Mahzeni",
+  "description": [
+    "Gösterişli misafirler sadece kırmızı içerler.",
+    "",
+    "İşler: Fermantasyon Fıçısı'nın Barmen 15'e ihtiyacı var.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "vinery:red_grape",
+  "x": 12,
+  "y": 3,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "count": 4,
+      "mode": "consume",
+      "type": "item",
+      "tag": "vinery:red_wine"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:cog",
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

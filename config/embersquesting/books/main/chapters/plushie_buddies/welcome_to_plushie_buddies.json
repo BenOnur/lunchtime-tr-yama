@@ -1,0 +1,66 @@
+{
+  "title": "§eKoleksiyonlara Hoş Geldiniz!§r",
+  "description": [
+    {
+      "type": "label",
+      "text": "§d§lCozy Collectibles & Art Gallery",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#8E44AD"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "§e§lPlushie Arkadaşlar ve Topluluk Resimleri:§r",
+    "Koleksiyon köşesine hoş geldiniz! Bu bölümde eviniz için sevimli peluş oyuncaklar toplayacak ve Nümismatik paralarıyla personel ekibimizin ve harika topluluk destekçilerimizin özel resimlerini satın alacaksınız.",
+    "",
+    "§e§lTopluluk Portreleri (Üst):§r",
+    "Her destekçinin, personelin ve yaratıcının kendi portresi vardır. Her birinin maliyeti §61 Cog§r'dur, istediğiniz zaman tekrar satın alabilirsiniz ve aşağıdakiler arasından seçim yapabilirsiniz:",
+    "• §61×1 Küçük Portre:§r Komodinler, mutfak tezgahları veya koridor galerisi için idealdir.",
+    "• §64×4 Büyük Kanvas:§r Oturma odanız veya büyük salonunuz için büyük, cesur bir tablo.",
+    "",
+    "§e§lPlushie Katmanları (Alt):§r",
+    "• §aTier 1 (Curated):§r Farm animals, wild animals and sea creatures.",
+    "• §bTier 2 (Rare Finds):§r Cave creatures, monsters and trail animals.",
+    "• §eTier 3 (Koleksiyoncu Yedeği):§r Kalelerden, Okyanus Anıtlarından ve burçlardan zorlukla kazanılan ganimet.",
+    "• §5Kademe 4 (Gizli Sırlar):§r Eğlenceli popüler kültür arkadaşları ve gizli geçiş peluşları.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "plushie_buddies:plushie_cat",
+        "gentleseasons:painting_fitzgerald_small",
+        "gentleseasons:painting_land_lord_lam_large",
+        "plushie_buddies:plushie_fox"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "plushie_buddies:plushie_cat",
+  "x": 13,
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Begin Your Collection"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_cat",
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "size": 1.5,
+  "shape": "gear",
+  "y": 0
+}

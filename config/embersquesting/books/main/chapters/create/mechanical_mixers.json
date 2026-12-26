@@ -1,0 +1,132 @@
+{
+  "title": "Mekanik Mikserler",
+  "description": [
+    {
+      "type": "label",
+      "text": "§6§lRotational Mixing & High-Heat Alloying",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#D35400"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "BBB",
+          "BBB",
+          "BBB"
+        ],
+        [
+          " B ",
+          " H ",
+          "   "
+        ],
+        [
+          " B ",
+          " N ",
+          "   "
+        ],
+        [
+          " B ",
+          "   ",
+          "   "
+        ],
+        [
+          " B ",
+          " M ",
+          "   "
+        ],
+        [
+          "   ",
+          " C ",
+          "   "
+        ]
+      ],
+      "key": {
+        "B": "create:brass_casing",
+        "H": "create:blaze_burner",
+        "N": "create:basin",
+        "M": "create:mechanical_mixer",
+        "C": "create:large_cogwheel[axis=y]"
+      },
+      "height": 175,
+      "yaw": 225,
+      "pitch": -22,
+      "zoom": 0.9,
+      "interactive": true,
+      "materials": true,
+      "world_preview": true
+    },
+    "Mekanik Mikserler, malzemeleri mikser kafasının hemen altına yerleştirilmiş bir Haznenin içinde karıştırır. İşte bilmeniz gerekenler:",
+    "",
+    "• Mikser kafasının yukarıdan dönmesini sağlayın.",
+    "• Bakır ve çinkodan elde edilen Pirinç Külçeler gibi bazı tarifler, Havzanın altındaki Alevli Brülör tarafından ısıtılmasını gerektirir.",
+    "• Sıvıları, katıları, hamurları ve alaşımları sizin için karıştırır.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "create:mechanical_mixer",
+        "create:basin",
+        "create:blaze_burner",
+        "create:brass_ingot"
+      ],
+      "size": 24,
+      "align": "center"
+    },
+    {
+      "type": "divider",
+      "style": "reveal"
+    },
+    {
+      "type": "label",
+      "text": "§a§l✔ Mastered: Superheating",
+      "scale": 1.05,
+      "align": "center",
+      "shadow": true,
+      "color": "#2ECC71"
+    },
+    "§7§lKüçük bir ipucu:§r§7 Kızgın hale getirmek için Blaze Burner'a Blaze Cake besleyin. Arnavut kaldırımını lavla karıştırmak gibi birkaç tarifte buna ihtiyaç var.§r"
+  ],
+  "icon": "create:mechanical_mixer",
+  "x": 15,
+  "y": 5.5,
+  "deps": {
+    "all": [
+      "create/andesite_machinery"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:mechanical_mixer",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:whisk",
+      "type": "item"
+    },
+    {
+      "item": "create:basin",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

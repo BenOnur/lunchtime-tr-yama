@@ -1,0 +1,45 @@
+{
+  "title": "Hose Pulleys",
+  "description": [
+    "§6Hortum Kasnağı, hortumu göllerin, okyanusların veya lav havuzlarının derinliklerine indirir, böylece bol miktarda sıvıyı dışarı pompalayabilirsiniz.",
+    "",
+    "Göl veya havuzda 10.000'den fazla kaynak bloğu varsa, bu sonsuz bir kaynak olarak sayılır, dolayısıyla onu asla boşaltmazsınız.",
+    "",
+    "§7İşler: Mühendise ihtiyaç var 5.§r"
+  ],
+  "icon": "create:hose_pulley",
+  "x": 14.5,
+  "y": 12.5,
+  "deps": {
+    "all": [
+      "create/copper_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:hose_pulley",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:fluid_tank",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "create:fluid_pipe",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

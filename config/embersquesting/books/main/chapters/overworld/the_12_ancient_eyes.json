@@ -1,0 +1,112 @@
+{
+  "title": "12 Kadim Göz",
+  "description": [
+    "Öğle Yemeğinde End Portal'ı etkinleştirmek için normal Eyes of Ender yerine §6End Remastered§r'dan 12 farklı özel göze ihtiyacınız olacak.",
+    "",
+    "Bunları bulmak için her yeri keşfetmeniz gerekecek: okyanus tapınakları, maden ocakları ve zindanlar, eskimo kulübeleri, gömülü hazine, yağmacı ileri karakolları, ormanlık malikaneler, cadılar, Usta Rahip ticaretleri ve Nether kaleleri ve burçları."
+  ],
+  "icon": "endrem:magical_eye{Damage:0}",
+  "x": 14,
+  "y": 5,
+  "deps": {
+    "all": [
+      "overworld/hidden_eyes"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "endrem:black_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:cold_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:corrupted_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:lost_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:magical_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:nether_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:old_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:rogue_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:cursed_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:evil_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:guardian_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:witch_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:ender_pearl",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "simplyswords:runic_tablet",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 400
+    }
+  ],
+  "size": 1.4,
+  "shape": "shield",
+  "tags": [
+    "end",
+    "eyes",
+    "progression"
+  ]
+}

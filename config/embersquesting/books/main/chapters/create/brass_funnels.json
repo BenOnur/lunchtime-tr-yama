@@ -1,0 +1,44 @@
+{
+  "title": "Pirinç Huniler",
+  "description": [
+    "§6Pirinç Hunileri§r, Andezit Hunilerinden büyük bir adımdır.",
+    "",
+    "1'den 64'e kadar bir seferde tam olarak kaç öğe taşıyacaklarını seçebilirsiniz. Ayrıca ön tarafta bir filtre yuvası vardır, böylece yalnızca seçtiğiniz öğeleri çeker veya alırlar.",
+    "",
+    "§7İşler: Mühendise ihtiyaç var 20.§r"
+  ],
+  "icon": "create:brass_funnel",
+  "x": 9.5,
+  "y": 2.5,
+  "deps": {
+    "all": [
+      "create/brass_alloying"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:brass_funnel",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:filter",
+      "type": "item"
+    },
+    {
+      "item": "create:belt_connector",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Sadak",
+  "description": [
+    "Quiver, arkadaki antika yuvasına girer ve sizin için okları tutar.",
+    "",
+    "Bunları yüklemek için envanterinizdeki oklara tıklayın. Yayınız önce Quiver'dan gelen okları kullanacak ve Dexterity yeteneği, yayını daha hızlı çekmenizi sağlayacak."
+  ],
+  "icon": "relics:arrow_quiver",
+  "x": 1,
+  "y": 5,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:arrow_quiver",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    },
+    {
+      "table": "relic_cache",
+      "type": "table"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Tabya Kurtarma",
+  "description": [
+    "Bastion Kalıntılarını birçok Nether biyomunda bulabilirsiniz.",
+    "",
+    "Piglinlerle altın ticareti yapın ve ağlayan obsidiyen ve demircilik şablonları için burç sandıklarını arayın."
+  ],
+  "icon": "minecraft:chiseled_polished_blackstone",
+  "y": 5,
+  "tasks": [
+    {
+      "structure": "minecraft:bastion_remnant",
+      "type": "location",
+      "title": "Discover a Nether Bastion or Garrison",
+      "icon": "minecraft:gilded_blackstone"
+    },
+    {
+      "item": "minecraft:crying_obsidian",
+      "count": 4,
+      "type": "item",
+      "title": "Salvage Crying Obsidian"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:wither_skeleton_skull",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:gold_block",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare"
+}

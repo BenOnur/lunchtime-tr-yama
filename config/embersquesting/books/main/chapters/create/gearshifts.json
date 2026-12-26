@@ -1,0 +1,47 @@
+{
+  "title": "Vites geçişleri",
+  "description": [
+    "Bir §6Gearshift§r, redstone sinyali aldığında dönüş yönünü çevirir.",
+    "",
+    "Piston kollarının diğer yöne gitmesini sağlamak, taşıma bandının çalışma yönünü değiştirmek veya makinelerinizi sıfırlamak için harikadır."
+  ],
+  "icon": "create:gearshift",
+  "x": 5.5,
+  "y": 20.5,
+  "deps": {
+    "all": [
+      "create/andesite_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:gearshift",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:redstone_torch",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:redstone",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "create:gearbox",
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

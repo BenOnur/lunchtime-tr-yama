@@ -1,0 +1,40 @@
+{
+  "title": "Spor Çuvalı",
+  "description": [
+    "Hasar aldığınızda Spor Çuvalı, hedef yaklaştığında patlayan yapışkan bir spor fırlatır."
+  ],
+  "icon": "relics:spore_sack",
+  "x": 6,
+  "y": 3,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:spore_sack",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    },
+    {
+      "table": "relic_cache",
+      "type": "table"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

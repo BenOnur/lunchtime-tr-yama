@@ -1,0 +1,42 @@
+{
+  "title": "Sihirli ayna",
+  "description": [
+    "Yeniden doğma noktanıza doğrudan geri dönmek için Sihirli Aynayı kullanın.",
+    "",
+    "Yerin derinliklerinde kaybolduğunuzda veya bir zindanda mahsur kaldığınızda sizi gerçekten kurtarabilir."
+  ],
+  "icon": "relics:magic_mirror",
+  "x": 6,
+  "y": 7,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:magic_mirror",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    },
+    {
+      "table": "relic_cache",
+      "type": "table"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

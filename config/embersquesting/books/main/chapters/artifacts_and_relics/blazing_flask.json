@@ -1,0 +1,46 @@
+{
+  "title": "Alevli Şişe",
+  "description": [
+    "Alevli Şişe, ateşin üzerindeyken uçmanızı sağlar."
+  ],
+  "icon": "relics:blazing_flask",
+  "x": 1,
+  "y": 4,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:blazing_flask",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:magma_cream",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:fire_charge",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

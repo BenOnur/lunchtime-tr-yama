@@ -1,0 +1,43 @@
+{
+  "title": "Yeraltı Biyomları",
+  "description": [
+    "YUNG'un Mağara Biyomları yeni yeraltı biyomları ekler: sıcak, kuru toprakların altındaki kumlu Kayıp Mağaralar, soğuk biyomların altındaki buzlu Buzlu Mağaralar ve Mermer Mağaralar.",
+    "",
+    "Kayıp Mağaralarda Dikenli Şeftali kaktüslerini ve Buzlu Mağaralarda Buz Zambaklarını arayın. Kayıp Mağaralar'daki kum fırtınalarına dikkat edin."
+  ],
+  "icon": "yungscavebiomes:prickly_peach",
+  "x": 5,
+  "y": 5,
+  "deps": {
+    "all": [
+      "overworld/charting_the_overworld"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "yungscavebiomes:prickly_peach",
+      "type": "item"
+    },
+    {
+      "item": "yungscavebiomes:frost_lily",
+      "count": 2,
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "yungscavebiomes:ancient_armor_trim_smithing_template",
+      "type": "item"
+    },
+    {
+      "item": "spelunkery:glowstick",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

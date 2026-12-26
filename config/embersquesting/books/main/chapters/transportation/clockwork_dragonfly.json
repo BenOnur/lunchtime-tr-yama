@@ -1,0 +1,36 @@
+{
+  "title": "Otomatik Yusufçuk",
+  "description": [
+    "The §6Clockwork Dragonfly§r is a small mechanical flyer that's great for quick scouting trips.",
+    "",
+    "İlk olarak, Kırık Yusufçuk'u üzerinde Otomatik Dişlileri kullanarak onarın. Sabitlendikten sonra ona binebilirsiniz ve Dragonfly Uçuş Modunu Değiştir tuşu yürüme ve uçma arasında geçiş yapar."
+  ],
+  "icon": "clockwork:clockwork_gear",
+  "x": 3,
+  "y": 5.5,
+  "tasks": [
+    {
+      "type": "use_on_entity",
+      "title": "Repair a Broken Dragonfly with Clockwork Gears",
+      "item": "clockwork:clockwork_gear",
+      "entity": "clockwork:broken_dragonfly"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:brass_sheet",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "create:cogwheel",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

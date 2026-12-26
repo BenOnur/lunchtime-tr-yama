@@ -1,0 +1,58 @@
+{
+  "title": "Yüzey Tapınakları",
+  "description": [
+    "Moog's Temples Reimagined, keşfedilecek büyük çöl, orman ve çorak arazi tapınakları ekler. Bu pakette vanilya çöl piramidi ve orman tapınağı kapalı.",
+    "",
+    "End Remastered bu gözleri başka yerde saklıyor. §6Old Eye§r zindan sandıklarında ortaya çıkıyor. §6Rogue Eye§r, bu pakette IDAS koleksiyoncu müzesinin sandıklarında bulacağınız orman tapınağı ganimetinden gelir. §6Cadı Gözü§r, cadıların bazen düşürdüğü Ender'in Gözü ve Cadı Gözbebeği'nden yapılmıştır."
+  ],
+  "icon": "endrem:old_eye{Damage:0}",
+  "x": 11,
+  "y": 4,
+  "deps": {
+    "all": [
+      "overworld/charting_the_overworld"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "endrem:old_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:rogue_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "endrem:witch_eye",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:gold_ingot",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:golden_apple",
+      "type": "item",
+      "count": 1
+    },
+    {
+      "item": "numismatics:sprocket",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

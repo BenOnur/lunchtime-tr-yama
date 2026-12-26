@@ -1,0 +1,43 @@
+{
+  "title": "Mekanik Pistonlar",
+  "description": [
+    "Mekanik Pistonlar kendilerine bağlı blokları düz bir çizgide itip çekerler.",
+    "",
+    "Ne kadar uzağa hareket edeceğini seçmek için pistonun arkasına Piston Uzatma Direkleri ekleyin. Blokları dışarı itmek için şaftı bir yöne, geri çekmek için ise diğer yöne döndürün."
+  ],
+  "icon": "create:mechanical_piston",
+  "y": 17,
+  "deps": {
+    "all": [
+      "create/andesite_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:mechanical_piston",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:piston_extension_pole",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "create:shaft",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "x": 0,
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Balıkçı Emri",
+  "description": [
+    "Liman tavernası morina yahnisi ile ünlüdür. Siparişlere uymalarına yardımcı olun.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "farmersdelight:baked_cod_stew",
+  "x": 8,
+  "y": 5,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "farmersdelight:baked_cod_stew",
+      "count": 8,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:cog",
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

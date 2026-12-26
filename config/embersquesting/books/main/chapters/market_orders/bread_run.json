@@ -1,0 +1,42 @@
+{
+  "title": "Ekmek Koşusu",
+  "description": [
+    "Pazar tezgahları için taze somunlar.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "minecraft:bread",
+  "x": 4,
+  "y": 3,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "count": 32,
+      "mode": "consume",
+      "item": "minecraft:bread"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ],
+  "repeat": {
+    "reset": "weekly",
+    "day": "monday",
+    "time": "06:00"
+  },
+  "optional": true,
+  "shape": "rsquare"
+}

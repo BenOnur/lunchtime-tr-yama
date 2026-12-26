@@ -1,0 +1,116 @@
+{
+  "title": "Nether",
+  "description": [
+    {
+      "materials": false,
+      "pitch": 35.0,
+      "ortho": true,
+      "height": 165,
+      "yaw": -125.0,
+      "layers": [
+        [
+          "BBBBBB",
+          "BGGGGB",
+          "BOOOOB",
+          "BGGGGB",
+          "BBBBBB"
+        ],
+        [
+          "      ",
+          " L  L ",
+          " COOC ",
+          "      ",
+          "      "
+        ],
+        [
+          "      ",
+          "      ",
+          " OPPO ",
+          "      ",
+          "      "
+        ],
+        [
+          "      ",
+          "      ",
+          " OPPO ",
+          "      ",
+          "      "
+        ],
+        [
+          "      ",
+          "      ",
+          " OPPO ",
+          "      ",
+          "      "
+        ],
+        [
+          "      ",
+          "      ",
+          " COOC ",
+          "      ",
+          "      "
+        ]
+      ],
+      "key": {
+        "P": "minecraft:nether_portal[axis=x]",
+        "O": "minecraft:obsidian",
+        "G": "minecraft:gilded_blackstone",
+        "C": "minecraft:crying_obsidian",
+        "L": "minecraft:soul_lantern[hanging=false]",
+        "B": "minecraft:polished_blackstone_bricks"
+      },
+      "type": "scene"
+    },
+    "En az 4 genişliğinde ve 5 yüksekliğinde obsidiyen bir çerçeve oluşturun, ardından onu çakmaktaşı ve çelikle aydınlatın.",
+    "",
+    "Piglinlerin sizi rahat bırakması için tek parça altın zırh giyin ve su kovalarının orada işe yaramadığını unutmayın.",
+    {
+      "items": [
+        "minecraft:obsidian",
+        "minecraft:flint_and_steel",
+        "minecraft:crying_obsidian"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "minecraft:netherrack",
+  "x": 4,
+  "y": 3,
+  "tasks": [
+    {
+      "dimension": "minecraft:the_nether",
+      "type": "location",
+      "title": "Enter the Nether",
+      "icon": "minecraft:netherrack"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:magma_cream",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:soul_torch",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "tags": [
+    "main_progression",
+    "nether",
+    "progression"
+  ],
+  "shape": "gear",
+  "size": 2.0
+}

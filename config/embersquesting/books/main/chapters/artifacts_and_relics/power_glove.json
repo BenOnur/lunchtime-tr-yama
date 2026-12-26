@@ -1,0 +1,42 @@
+{
+  "title": "Güç Eldiveni",
+  "description": [
+    "Güç Eldiveni vuruşlarınıza 4 saldırı gücü ekler.",
+    "",
+    "Bu, silahınızın hasarının üstüne eklenir."
+  ],
+  "icon": "artifacts:power_glove",
+  "x": 16,
+  "y": 3,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:power_glove",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "table",
+      "table": "relic_cache"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

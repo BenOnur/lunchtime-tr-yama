@@ -1,0 +1,35 @@
+{
+  "title": "§6Hatıra: Dikenli Yüzücü§r",
+  "description": [
+    "Bunu Balıkçılık ve Bulgular'da End Void Angling'i bitirdiğinizde alırsınız.",
+    "Son'daki boşluğun kenarına kadar yürüdün, oltanı yıldızlı karanlığa attın ve sendeleyerek yakaladın. İşte bunu gerçekten yaptığınızı kanıtlayacak şişirilmiş küçük Kirpi Balığı peluşu.",
+    "",
+    "§dKeepsake Ödülü§r: Tek seferlik bölüm koleksiyonu."
+  ],
+  "icon": "plushie_buddies:plushie_pufferfish",
+  "x": 12,
+  "y": 3,
+  "deps": {
+    "all": [
+      "fishing/end_void_angling"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Claim Keepsake"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_pufferfish",
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Kanatlı Ejderha Pulu Göğüs Zırhı",
+  "description": [
+    "Demirci Masasında bir Ejderha Pulu Göğüs Plakasını bir Elytra ile birleştirin.",
+    "",
+    "Aynı zamanda Elytra gibi süzülmenizi sağlayan Ejderha Pulu zırhıdır."
+  ],
+  "icon": "dragonloot:upgraded_dragon_chestplate{Damage:0}",
+  "x": 7,
+  "y": 24,
+  "deps": {
+    "all": [
+      "armour_and_weapons/dragon_scale_armor"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "dragonloot:upgraded_dragon_chestplate",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "dragonloot:dragon_scale",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:firework_rocket",
+      "type": "item",
+      "count": 32
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "rsquare"
+}

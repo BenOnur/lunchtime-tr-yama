@@ -1,0 +1,42 @@
+{
+  "title": "Köylü Şapkası",
+  "description": [
+    "Köylü Şapkasını takmak köylüler arasında daha iyi bir itibara sahip olmanızı sağlar.",
+    "",
+    "Köylüler ne sattıklarına baktığınızda size ticaretlerinde net indirimler yapacaklardır."
+  ],
+  "icon": "artifacts:villager_hat",
+  "x": 18.5,
+  "y": 7,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:villager_hat",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "table",
+      "table": "relic_cache"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

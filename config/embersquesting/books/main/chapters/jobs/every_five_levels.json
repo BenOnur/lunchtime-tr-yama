@@ -1,0 +1,36 @@
+{
+  "title": "Every Five Levels",
+  "description": [
+    "Her beş seviyede bir iş, istasyon, alet veya tarif gibi yeni bir şeyin kilidini açar. Kilitli bir öğenin üzerine gelin; ipucu size hangi işe ve seviyeye ihtiyacınız olduğunu söyleyecektir.",
+    "",
+    "İşler menüsü her aşamayı listeler; bundan sonra ne olacağını görmek için burayı kontrol edin."
+  ],
+  "icon": "minecraft:experience_bottle",
+  "x": 13,
+  "y": 10.5,
+  "deps": {
+    "all": [
+      "lunchtime_jobs"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 50
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1
+    }
+  ],
+  "shape": "rsquare",
+  "tags": [
+    "jobs"
+  ]
+}

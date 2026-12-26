@@ -1,0 +1,36 @@
+{
+  "title": "Her İş Önemlidir",
+  "description": [
+    "Oynarken her iş XP kazandırır, o yüzden keyif aldığınız şeyi yapın.",
+    "",
+    "Seviyeler ve kilitler sizindir ve İnşaatçının Erişimi gibi yetenekler, seviyelerine ulaştığınızda hemen çalışır."
+  ],
+  "icon": "minecraft:clock",
+  "x": 13,
+  "y": 5.5,
+  "deps": {
+    "all": [
+      "lunchtime_jobs"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "xp",
+      "points": 50
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1
+    }
+  ],
+  "shape": "rsquare",
+  "tags": [
+    "jobs"
+  ]
+}

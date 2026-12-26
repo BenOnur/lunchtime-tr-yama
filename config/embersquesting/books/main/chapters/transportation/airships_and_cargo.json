@@ -1,0 +1,84 @@
+{
+  "title": "Hava Gemileri ve Kargo",
+  "description": [
+    {
+      "type": "label",
+      "text": "§e§lAirships & Passenger Cruises",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#F9A825"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "§6Airship§r yavaştır ancak yönlendirilmesi kolaydır, bu nedenle grup gezileri için idealdir.",
+    "",
+    "Sizi ve bir arkadaşınızı ağırlar ve 16 saklama bölmesine sahiptir. Motor tam güçte çalışırken yüksekliğini korur, böylece araziyi keşfederken veya yüksekte iskeleler inşa ederken yerinde durabilirsiniz.",
+    "",
+    "§6Cargo Airship§r daha yavaştır ve daha fazla yakıt yakar, ancak 80 yuva taşır.",
+    "",
+    "Ayrıca havada asılı kalmanın ve doğal ekran görüntüleri almanın da güzel bir yolu.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "immersive_aircraft:airship",
+        "immersive_aircraft:sail",
+        "immersive_aircraft:engine"
+      ],
+      "size": 24,
+      "align": "center"
+    },
+    "",
+    "Jobs: Airships and Cargo Airships need Explorer 40. Someone with the job can make it for you."
+  ],
+  "icon": "immersive_aircraft:airship",
+  "x": 2,
+  "y": 1,
+  "deps": {
+    "all": [
+      "transportation/the_gyrodyne"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "immersive_aircraft:airship",
+      "type": "item"
+    },
+    {
+      "item": "immersive_aircraft:cargo_airship",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "supplementaries:timber_frame",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "farmersdelight:canvas",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:chest",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

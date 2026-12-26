@@ -1,0 +1,42 @@
+{
+  "title": "Muhafazalı Zincir Tahrikler",
+  "description": [
+    "Encased Chain Drives pass rotation along a straight row of blocks, so you don't need to keep swapping between cogwheels.",
+    "",
+    "Gücü tüm duvar veya zemin boyunca paylaşmak için birkaç zincir tahrikini uç uca dokunacak şekilde yerleştirin."
+  ],
+  "icon": "create:encased_chain_drive",
+  "x": 3.5,
+  "y": 20.5,
+  "deps": {
+    "all": [
+      "create/andesite_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:encased_chain_drive",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:adjustable_chain_gearshift",
+      "type": "item"
+    },
+    {
+      "item": "create:shaft",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

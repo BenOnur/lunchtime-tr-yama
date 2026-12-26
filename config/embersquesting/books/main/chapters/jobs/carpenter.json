@@ -1,0 +1,47 @@
+{
+  "title": "Marangoz",
+  "description": [
+    "Marangoz, ahşapla ilgili her şeyin işidir: doğal ağaçlardan kütük kesmek, bunları sıyırmak ve sandıklar, kapılar, tekneler ve yataklar gibi ahşap şeyler yapmak.",
+    "",
+    "Birkaç ağacı kesin."
+  ],
+  "icon": "minecraft:iron_axe",
+  "x": 16,
+  "y": 8,
+  "deps": {
+    "all": [
+      "lunchtime_jobs"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "break_block",
+      "block": "#minecraft:logs",
+      "count": 64
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:oak_sapling",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 75
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "carpenter"
+  ],
+  "lines_in": "hover"
+}

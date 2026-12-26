@@ -1,0 +1,40 @@
+{
+  "title": "Burç Yüzüğü",
+  "description": [
+    "Nether'a mı gidiyorsunuz? Bastion Ring domuz yavrularını sakinleştirir, sizi burçlara doğru yönlendirir ve takas yaparken daha iyi anlaşmalar yapmanızı sağlar."
+  ],
+  "icon": "relics:bastion_ring",
+  "x": 1,
+  "y": 3,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:bastion_ring",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    },
+    {
+      "table": "relic_cache",
+      "type": "table"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "§6Büyük Açılış§r",
+  "icon": "farmersdelight:roast_chicken",
+  "order": 1,
+  "scope": "team",
+  "tags": [
+    "main",
+    "progression",
+    "cooking"
+  ],
+  "defaults": {
+    "progression": "linear"
+  }
+}

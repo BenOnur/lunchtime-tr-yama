@@ -1,0 +1,44 @@
+{
+  "title": "Andezit Hunileri",
+  "description": [
+    "§6Andezit Hunileri§r öğeleri konteynerlerin içine ve dışına taşımanıza yardımcı olur.",
+    "",
+    "Birini sandığın, namlunun veya tonozun yanına veya altına yerleştirin. Eşyaları bir kemerin üzerine çekecek veya içine düşen eşyaları alacak.",
+    "",
+    "Andezit Hunileri tüm yığınları tek seferde taşır ve filtresi yoktur. Yığın boyutunu seçmek veya öğeleri filtrelemek istiyorsanız daha sonra Pirinç Hunilere ihtiyacınız olacak."
+  ],
+  "icon": "create:andesite_funnel",
+  "x": 16,
+  "y": 19.5,
+  "deps": {
+    "all": [
+      "create/andesite_alloy"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:andesite_funnel",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:depot",
+      "type": "item"
+    },
+    {
+      "item": "create:belt_connector",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

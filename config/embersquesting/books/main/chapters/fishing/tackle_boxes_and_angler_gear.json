@@ -1,0 +1,73 @@
+{
+  "title": "Takım Kutuları ve Olta Takımı",
+  "description": [
+    "§6Tackle Box§r, tüm olta takımınızı yanınızda taşıyabileceğiniz tek bir kutuda düzenli tutar.",
+    "",
+    "Yakaladığınız balıkları, yedek kancaları, bobberleri ve yemleri bir arada saklayın. Çubuk bağlantılarınızı değiştirmek için Mücadele Kutusunu da kullanabilirsiniz.",
+    "",
+    "İşler: Mücadele Kutularının Balıkçı 10'a ihtiyacı var.",
+    {
+      "type": "scene",
+      "layers": [
+        [
+          "PPPPP",
+          "PPPPP",
+          "PPPPP"
+        ],
+        [
+          " T A ",
+          "     ",
+          "     "
+        ]
+      ],
+      "key": {
+        "P": "minecraft:spruce_planks",
+        "T": "starcatcher:tackle_box[facing=north]",
+        "A": "starcatcher:aquarium"
+      },
+      "height": 155,
+      "yaw": 225,
+      "pitch": -22,
+      "zoom": 1.05,
+      "interactive": true,
+      "materials": true,
+      "world_preview": true
+    }
+  ],
+  "icon": "starcatcher:tackle_box",
+  "x": 5,
+  "y": 5,
+  "deps": {
+    "all": [
+      "fishing/starcatcher_rod"
+    ]
+  },
+  "tasks": [
+    {
+      "tag": "starcatcher:tackle_boxes",
+      "type": "item",
+      "title": "Any Tackle Box"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "starcatcher:worm",
+      "count": 8
+    },
+    {
+      "item": "minecraft:chest",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:leather",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Çiftlik Bahçesi Siparişi",
+  "description": [
+    "Mutfak için yumurta, saraç için de deri.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "minecraft:egg",
+  "x": 2,
+  "y": 7,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "minecraft:egg",
+      "count": 32,
+      "mode": "consume",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:leather",
+      "count": 16,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:sprocket",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

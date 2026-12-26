@@ -1,0 +1,42 @@
+{
+  "title": "Erken Depolama Organizasyonu",
+  "description": [
+    "Your inventory fills up fast when you're picking up everything you see. Barrels and double chests are fine for your first night, but don't let the mess get out of hand.",
+    "",
+    "Hazır olduğunuzda, Depolama bölümü §6Sınırlı Fıçı§r ve §6Tom'un Basit Depolama§r'yı kapsar; bu, tüm öğelerinizi tek bir ekrandan aramanıza olanak tanır. Bu görevi tamamlamak için bir Sınırlı Namlu üretin."
+  ],
+  "x": 5,
+  "y": -1,
+  "deps": {
+    "all": [
+      "start_here/pack_your_bags"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "sophisticatedstorage:limited_barrel_1",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "sophisticatedstorage:storage_tool",
+      "type": "item"
+    },
+    {
+      "item": "sophisticatedstorage:limited_barrel_1",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:chest",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

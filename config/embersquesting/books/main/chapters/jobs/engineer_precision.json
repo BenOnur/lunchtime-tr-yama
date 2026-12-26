@@ -1,0 +1,39 @@
+{
+  "title": "Hassas Mühendislik",
+  "description": [
+    "Dağıtıcılar ve mekanik ustalar 25'te açılır ve stok bağlantıları 30'da açılır. §6Engineer 35§r'de hassas mekanizmaları bir araya getirebilir ve §6Mechanical Arms§r'ı oluşturabilirsiniz.",
+    "",
+    "Trenler, netherite dalış malzemeleri ve Create: Enchantment Industry daha da yukarılarda, 50'ye kadar çıkıyor."
+  ],
+  "icon": "create:mechanical_arm",
+  "x": 24,
+  "y": 2,
+  "deps": {
+    "all": [
+      "engineer_brass"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "create:mechanical_arm"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:cog"
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "diamond",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "engineer"
+  ]
+}

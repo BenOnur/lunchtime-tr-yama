@@ -1,0 +1,46 @@
+{
+  "title": "Elevator Pulleys",
+  "description": [
+    "Katlar arasına tırmanmadan geçmek ister misiniz? §6Asansör Kasnağı§r, istediğiniz sayıda kata sahip çalışan asansörler oluşturmanıza olanak sağlar.",
+    "",
+    "• §6Kabin:§r Asansör kabininizi kasnağın altına yapıştırın.",
+    "• §6Katlar:§r Her katta birbirine bakacak şekilde bir çift Redstone Kontağı yerleştirin ve bunlardan biri kabine yapıştırılmış olsun.",
+    "• §6Başlat:§r Kasnağa güç verin ve birleştirmek için sağ tıklayın. Her kattaki Redstone İrtibat Kişileri Asansör İrtibat Kişileri haline gelir ve onlara asansörü arayabilirsiniz.",
+    "",
+    "§7İşler: Mühendise ihtiyaç var 25.§r"
+  ],
+  "icon": "create:elevator_pulley",
+  "x": 6.5,
+  "y": 4,
+  "deps": {
+    "all": [
+      "create/brass_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:elevator_pulley",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:contraption_controls",
+      "type": "item"
+    },
+    {
+      "item": "create:brass_casing",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

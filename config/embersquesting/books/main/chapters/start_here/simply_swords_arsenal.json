@@ -1,0 +1,34 @@
+{
+  "title": "Basitçe Kılıçlar Arsenal",
+  "description": [
+    "Simply Swords'a killorlar, meçler, teberler, ikiz bıçaklar ve çok daha fazlası eklenir. Her birinin kendine has hasarı ve saldırı hızı vardır ancak menzili normal bir kılıçla aynıdır. Birkaçını deneyin ve hangisini beğendiğinizi görün.",
+    "",
+    "Özel yeteneklere sahip benzersiz silahlar dünyanın her yerindeki ganimet sandıklarında ve ganimet varillerinde bulunabilir, ancak köy sandıklarında bulunamaz. Yine de uzun süre şanssız kalmayacaksın. 75 ganimet konteyneri içinde bir tane bulacağınız garantidir.",
+    "",
+    "İşler: Simply Swords silahlarının dövülmesi Blacksmith 5'te başlar."
+  ],
+  "icon": "simplyswords:iron_katana{Damage:0}",
+  "y": 4,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Simply Swords"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "simplyswords:runic_tablet",
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

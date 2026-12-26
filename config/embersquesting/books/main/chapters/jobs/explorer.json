@@ -1,0 +1,54 @@
+{
+  "title": "Kaşif",
+  "description": [
+    "Bulduğunuz her yeni biyom ve her yeni yapı türü için Explorer XP alırsınız. Yabani bitkileri, meyveleri ve mantarları toplamak da XP kazandırır.",
+    "",
+    "Dışarı çıkın ve dünyayı biraz görün."
+  ],
+  "icon": "minecraft:filled_map",
+  "x": 13,
+  "y": 14,
+  "deps": {
+    "all": [
+      "jobs/lunchtime_jobs"
+    ]
+  },
+  "tasks": [
+    {
+      "biome": "#minecraft:is_forest",
+      "type": "location"
+    },
+    {
+      "biome": "#minecraft:is_mountain",
+      "type": "location"
+    },
+    {
+      "biome": "#minecraft:is_beach",
+      "type": "location"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:bread",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 75,
+      "type": "xp"
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "jobs",
+    "explorer"
+  ],
+  "shape": "hexagon",
+  "lines_in": "hover",
+  "size": 1.25
+}

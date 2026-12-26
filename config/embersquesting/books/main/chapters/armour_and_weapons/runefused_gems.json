@@ -1,0 +1,39 @@
+{
+  "title": "Rün Erimiş Taşlar",
+  "description": [
+    "Runefused Gems, Simply Swords'un benzersiz silahlarının yuvalarına girer ve onlara ekstra güç verir.",
+    "",
+    "İşler: Runefused Gem'in Demirci 35'e ihtiyacı var. Bu sizin işiniz değilse, bir arkadaşınız veya bir mağaza size bir tane satabilir."
+  ],
+  "icon": "simplyswords:runefused_gem",
+  "x": 6.5,
+  "y": 2,
+  "deps": {
+    "all": [
+      "armour_and_weapons/the_runic_forge"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "simplyswords:runefused_gem",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "simplyswords:runic_tablet",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:lapis_lazuli",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

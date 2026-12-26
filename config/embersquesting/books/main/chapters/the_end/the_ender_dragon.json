@@ -1,0 +1,69 @@
+{
+  "title": "Ender Ejderhası",
+  "description": [
+    {
+      "yaw": 215.0,
+      "pitch": -5.0,
+      "spin": true,
+      "pose": "fly",
+      "entity": "minecraft:ender_dragon",
+      "height": 120,
+      "type": "entity",
+      "scale": 16.0
+    },
+    "Ejderhayı iyileştirdikleri için önce sütunların üzerindeki Son Kristalleri kırın. Ortadaki çeşmeye konduğunda en sert vur.",
+    "",
+    "Ejderhanın Nefesini toplamak için boş şişeler getirin.",
+    {
+      "items": [
+        "minecraft:dragon_egg",
+        "minecraft:dragon_breath",
+        "minecraft:dragon_head"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "minecraft:dragon_head",
+  "x": 2,
+  "y": 2,
+  "deps": {
+    "all": [
+      "the_end/the_end"
+    ]
+  },
+  "tasks": [
+    {
+      "entity": "minecraft:ender_dragon",
+      "type": "kill",
+      "title": "Kill The Ender Dragon",
+      "icon": "minecraft:dragon_head"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "dragonloot:dragon_scale",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:firework_rocket",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "numismatics:cog",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "levels": 5,
+      "type": "xp"
+    }
+  ],
+  "shape": "star",
+  "tags": [
+    "boss",
+    "challenge"
+  ]
+}

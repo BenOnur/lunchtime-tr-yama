@@ -1,0 +1,43 @@
+{
+  "title": "Pirinç Siparişi",
+  "description": [
+    "Demiryolu deposu genişliyor ve pirinç ihtiyacı var.",
+    "",
+    "İşler: Bir havzada pirinç karıştırmak için Mühendis 10 gereklidir.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "create:brass_ingot",
+  "x": 8,
+  "y": 7,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:brass_ingot",
+      "count": 32,
+      "mode": "consume",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:cog",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

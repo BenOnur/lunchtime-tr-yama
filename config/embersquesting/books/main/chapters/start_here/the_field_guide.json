@@ -1,0 +1,40 @@
+{
+  "title": "Saha Rehberi",
+  "description": [
+    "§6Field Guide§r kendi doğa derginizdir. Envanterinizdeki veya duraklatma menünüzdeki düğmeyle açın. Daha sonra girişlerini doldurmak için vahşi hayvanları, canavarları ve bitkileri Spyglass ile tarayın.",
+    "",
+    "Her giriş, yaratığın neyi düşürdüğünü ve nerede yaşadığını gösterir. Lens tutmak da işe yarar. Size yakınlarda keşfedilmemiş şeyleri gösterir ve onları yakından tarar.",
+    "",
+    "İşler: Saha Rehberi öğesini ve Lensi hazırlamak için Explorer 5 gerekir."
+  ],
+  "icon": "fieldguide:field_guide",
+  "x": 4,
+  "y": 4,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Open Your Field Guide"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:copper_ingot",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:amethyst_shard",
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

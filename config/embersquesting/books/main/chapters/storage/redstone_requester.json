@@ -1,0 +1,49 @@
+{
+  "title": "Redstone Talep Eden Kişi",
+  "description": [
+    "Bir §6Redstone Talep Eden Kişi, her redstone darbesi aldığında stok ağınızdan öğeleri kendi başına sipariş eder.",
+    "",
+    "Üretim tezgahlarını yeniden stoklamak, yakıtınızı dolu tutmak veya istediğiniz zaman fabrika çalışmalarına başlamak için kullanışlıdır.",
+    "",
+    "İşler: Redstone Talep Eden Kişinin Mühendis 30'a ihtiyacı var. İşi olan biri bunu sizin için yapabilir."
+  ],
+  "icon": "create:redstone_requester",
+  "x": -1,
+  "y": 1,
+  "deps": {
+    "all": [
+      "storage/the_packager"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:redstone_requester",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:redstone",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "minecraft:repeater",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:comparator",
+      "type": "item"
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

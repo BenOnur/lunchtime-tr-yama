@@ -1,0 +1,34 @@
+{
+  "title": "İlkel Savaş Kıyafeti",
+  "description": [
+    "Bu İlkel Mağaraların kendi zırh seti. Bunu dinozorların arasından topladığınız şeylerden yapıyorsunuz."
+  ],
+  "icon": "alexscaves:primordial_tunic{Damage:0}",
+  "x": 11,
+  "y": 26,
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "alexscaves:primordial_tunic",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:dinosaur_nugget",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "alexscaves:amber",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "rsquare"
+}

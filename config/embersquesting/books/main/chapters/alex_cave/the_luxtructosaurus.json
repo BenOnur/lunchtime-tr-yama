@@ -1,0 +1,95 @@
+{
+  "title": "Luxtructosaurus",
+  "description": [
+    {
+      "type": "entity",
+      "entity": "alexscaves:luxtructosaurus",
+      "height": 130,
+      "scale": 16.0,
+      "yaw": 215.0,
+      "pitch": -8.0,
+      "spin": true,
+      "pose": "idle"
+    },
+    {
+      "type": "label",
+      "text": "§6§lThe Luxtructosaurus, Apex Dinosaur",
+      "scale": 1.15,
+      "align": "center",
+      "shadow": true,
+      "color": "#FF7F50"
+    },
+    {
+      "type": "divider",
+      "style": "dots"
+    },
+    "Luxtructosaurus, İlkel Mağaraların volkanlarının içinde kilitlidir. Ağır Kemiklerden ve Amber Merakından bir Uğursuz Katalizör üretin, ardından onu uyandırmak için bir yanardağın tepesine atın.",
+    "",
+    "Bu, kuyruğunu yere vuran, tekmeleyen ve sallayan devasa, ölümsüz bir dinozor. Güç verildiğinde ateş püskürtür ve volkanlar tephra yağdırır. Ezmeleri blokları parçalıyor, o yüzden hareket etmeye devam edin. Tektonik Parçalar için yen.",
+    {
+      "type": "divider",
+      "style": "line"
+    },
+    {
+      "type": "item",
+      "items": [
+        "alexscaves:tectonic_shard",
+        "alexscaves:extinction_spear"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "alexscaves:ominous_catalyst",
+  "x": 6,
+  "y": 2,
+  "deps": {
+    "all": [
+      "alex_cave/the_primordial_caves"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "alexscaves:ominous_catalyst",
+      "type": "item"
+    },
+    {
+      "advancement": "alexscaves:alexscaves/defeat_luxtructosaurus",
+      "type": "advancement",
+      "title": "Defeat the Luxtructosaurus",
+      "icon": "alexscaves:tectonic_shard"
+    },
+    {
+      "item": "alexscaves:tectonic_shard",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:amber",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "alexscaves:dinosaur_nugget",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "type": "xp",
+      "points": 500
+    }
+  ],
+  "optional": true,
+  "size": 1.25,
+  "shape": "star",
+  "tags": [
+    "boss",
+    "challenge",
+    "optional"
+  ]
+}

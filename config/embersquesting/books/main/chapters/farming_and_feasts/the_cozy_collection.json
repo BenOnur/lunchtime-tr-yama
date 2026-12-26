@@ -1,0 +1,44 @@
+{
+  "id": "farming_and_feasts/the_cozy_collection",
+  "chapter": "farming_and_feasts",
+  "title": "Rahat Koleksiyon",
+  "description": [
+    "Every tailoring workshop needs a cute mascot sitting on the shelf.",
+    "",
+    "Kağıt, ip ve kırmızı boyadan bir §6Plushie Rename Tag§r yapın. Bir örs üzerinde oyuncunun adıyla yeniden adlandırın, ardından onu bir Oyuncu Peluş ile işleyerek peluşa o oyuncunun görünümünü kazandırın. Oyuncu Peluşlarını sandıklarda bulabilirsiniz.",
+    "",
+    "Stüdyonuzun kurulmasını kutlamak için kendi sevimli §bBlåhaj§r köpekbalığı peluşunuzu alın!"
+  ],
+  "icon": "weaversparadise:blahaj",
+  "x": 5.0,
+  "y": 14.0,
+  "shape": "hexagon",
+  "size": 1.15,
+  "deps": {
+    "all": [
+      "farming_and_feasts/from_thread_to_fabric",
+      "farming_and_feasts/a_splash_of_colour"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "weaversparadise:player_plushie_rename_token"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "weaversparadise:blahaj"
+    },
+    {
+      "type": "item",
+      "item": "numismatics:bevel",
+      "count": 1
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ]
+}

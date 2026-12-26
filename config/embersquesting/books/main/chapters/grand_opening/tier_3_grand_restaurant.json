@@ -1,0 +1,178 @@
+{
+  "title": "Aşama 3: Büyük Restoran",
+  "description": [
+    "Kendi tren istasyonuna sahip Grand Restaurant, böylece dünyanın her yerinden konuklar geliyor.",
+    "",
+    "Açabilmeniz için önce ekibinizin Ender Golem'i (Sonda, Ender Ejderhasından sonra) ve Netherite Canavarını yenmesi gerekir.",
+    "",
+    "Açıldığında Netherite Yükseltme Şablonu ve en iyi sırt çantası yükseltmeleri Genel Mağazaya eklenir.",
+    "",
+    "İşler: Tren Kontrollerinde Mühendis 40'a ihtiyaç vardır. İşe sahip bir parti üyesi yeterlidir.",
+    "",
+    "Helpful side quests: Arms & Armor (weapons and armour for the bosses), Bosses & Bounties, Farm & Feasts."
+  ],
+  "icon": "create:track_station",
+  "x": 9,
+  "y": 0,
+  "deps": {
+    "all": [
+      "grand_opening/tier_2_bistro",
+      "bosses/the_ender_golem",
+      "bosses/the_netherite_monstrosity"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:crown",
+      "count": 4,
+      "mode": "consume",
+      "title": "Pay 4 Crowns"
+    },
+    {
+      "type": "item",
+      "count": 32,
+      "mode": "consume",
+      "title": "Serve 32 meals",
+      "tag": "lunchtime:meals"
+    },
+    {
+      "type": "item",
+      "count": 2,
+      "mode": "consume",
+      "title": "Serve 2 Chinese feasts",
+      "tag": "kaleidoscope_chinesefood:feasts"
+    },
+    {
+      "type": "item",
+      "count": 4,
+      "mode": "consume",
+      "title": "Serve 4 more feasts",
+      "tag": "farmersdelight:feasts"
+    },
+    {
+      "type": "item",
+      "item": "create:track_station",
+      "title": "Own a Train Station"
+    },
+    {
+      "type": "item",
+      "item": "create:controls",
+      "title": "Own Train Controls"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:netherite_upgrade_smithing_template",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:diamond_backpack"
+    },
+    {
+      "type": "choice",
+      "options": [
+        {
+          "type": "item",
+          "item": "relics:magic_mirror"
+        },
+        {
+          "type": "item",
+          "item": "relics:ice_skates"
+        },
+        {
+          "type": "item",
+          "item": "relics:roller_skates"
+        },
+        {
+          "type": "item",
+          "item": "relics:amphibian_boot"
+        },
+        {
+          "type": "item",
+          "item": "relics:aqua_walker"
+        },
+        {
+          "type": "item",
+          "item": "relics:magma_walker"
+        },
+        {
+          "type": "item",
+          "item": "relics:holy_locket"
+        },
+        {
+          "type": "item",
+          "item": "relics:bastion_ring"
+        },
+        {
+          "type": "item",
+          "item": "relics:enders_hand"
+        },
+        {
+          "type": "item",
+          "item": "relics:midnight_robe"
+        },
+        {
+          "type": "item",
+          "item": "relics:space_dissector"
+        },
+        {
+          "type": "item",
+          "item": "relics:shadow_glaive"
+        },
+        {
+          "type": "item",
+          "item": "relics:blazing_flask"
+        },
+        {
+          "type": "item",
+          "item": "relics:elytra_booster"
+        },
+        {
+          "type": "item",
+          "item": "relics:spore_sack"
+        },
+        {
+          "type": "item",
+          "item": "relics:hunter_belt"
+        },
+        {
+          "type": "item",
+          "item": "relics:drowned_belt"
+        },
+        {
+          "type": "item",
+          "item": "relics:arrow_quiver"
+        },
+        {
+          "type": "item",
+          "item": "relics:wool_mitten"
+        },
+        {
+          "type": "item",
+          "item": "relics:ice_breaker"
+        },
+        {
+          "type": "item",
+          "item": "relics:chorus_inhibitor"
+        },
+        {
+          "type": "item",
+          "item": "relics:spatial_sign"
+        },
+        {
+          "type": "item",
+          "item": "relics:leather_belt"
+        }
+      ]
+    },
+    {
+      "type": "xp",
+      "levels": 20
+    }
+  ],
+  "shape": "gear",
+  "size": 2.25
+}

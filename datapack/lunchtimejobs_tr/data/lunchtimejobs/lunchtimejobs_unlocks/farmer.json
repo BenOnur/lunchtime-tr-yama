@@ -1,0 +1,217 @@
+{
+  "profession": "lunchtimejobs:farmer",
+  "tiers": [
+    {
+      "level": 5,
+      "key": "organic_compost",
+      "name": "Kompost Üretici",
+      "description": "Atıkları zengin komposta dönüştür.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "compost",
+          "name": "Organik Kompost",
+          "description": "Zengin toprak için organik kompost üret.",
+          "items": [
+            "farmersdelight:organic_compost"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "key": "rich_soil",
+      "name": "Zengin Toprak",
+      "description": "Var olan en iyi toprağı işle.",
+      "rewards": [
+        {
+          "type": "till",
+          "key": "rich_soil_farmland",
+          "name": "Zengin Toprak Sür",
+          "description": "Zengin toprağı çapayla zengin tarım toprağına dönüştür.",
+          "blocks": [
+            "farmersdelight:rich_soil"
+          ],
+          "icon": "farmersdelight:rich_soil"
+        }
+      ]
+    },
+    {
+      "level": 15,
+      "key": "soil_care",
+      "name": "Toprak Bakımı",
+      "description": "Tarlalarını gübrele ve ilk tarım aletini edin.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "soil",
+          "name": "Gübre ve Gübrelenmiş Toprak",
+          "description": "Gübre ve gübrelenmiş toprak üret.",
+          "items": [
+            "farm_and_charm:fertilized_soil",
+            "farm_and_charm:fertilizer"
+          ]
+        },
+        {
+          "type": "machine",
+          "key": "drying",
+          "name": "Gübre Yapımı",
+          "description": "Farm & Charm makinelerinde gübre kurut ve kıy.",
+          "recipes": [
+            "farm_and_charm:drying/fertilizer_from_bone_meal",
+            "farm_and_charm:drying/fertilizer_from_rotten_flesh",
+            "farm_and_charm:drying/fertilized_soil_from_podzol",
+            "farm_and_charm:mincer/fertilizer"
+          ],
+          "icon": "farm_and_charm:fertilizer"
+        },
+        {
+          "type": "craft",
+          "key": "pitchfork",
+          "name": "Dirgen",
+          "description": "Bir dirgen üret.",
+          "items": [
+            "farm_and_charm:pitchfork"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        },
+        {
+          "type": "ability",
+          "key": "furrow",
+          "name": "Karık Açma",
+          "description": "Çapa kullanırken eğilerek (Shift) tek seferde 3x3 alanı sür.",
+          "ability": "furrow",
+          "icon": "minecraft:iron_hoe"
+        }
+      ]
+    },
+    {
+      "level": 20,
+      "key": "field_equipment",
+      "name": "Tarla Ekipmanı",
+      "description": "Tarlaları sür ve hasadını taşı.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "field_tools",
+          "name": "Saban ve Erzak Arabası",
+          "description": "Saban ve erzak arabasını üret.",
+          "items": [
+            "farm_and_charm:plow",
+            "farm_and_charm:supply_cart"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 25,
+      "key": "irrigation",
+      "name": "Sulama",
+      "description": "Ekinlerini kolay yoldan sula.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "sprinklers",
+          "name": "Su Fıskiyesi",
+          "description": "Farm & Charm su fıskiyesini üret.",
+          "items": [
+            "farm_and_charm:water_sprinkler"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "watering_can",
+          "name": "Sulama Kabı",
+          "description": "Bir sulama kabı üret.",
+          "items": [
+            "meadow:watering_can"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 30,
+      "key": "farmstead",
+      "name": "Çiftlik Evi",
+      "description": "Tarlalarını koru ve Create ile sula.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "tools",
+          "name": "Korkuluk",
+          "description": "Bir korkuluk üret.",
+          "items": [
+            "farm_and_charm:scarecrow"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "create_sprinkler",
+          "name": "Create Fıskiyesi",
+          "description": "Slice & Dice fıskiyesini üret.",
+          "items": [
+            "sliceanddice:sprinkler"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 35,
+      "key": "mechanised_farming",
+      "name": "Mekanize Tarım",
+      "description": "Senin yerine Create makineleri tarım yapsın.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "create_farm_machines",
+          "name": "Mekanik Biçerdöver ve Saban",
+          "description": "Create'in mekanik biçerdöverini ve sabanını üret.",
+          "items": [
+            "create:mechanical_harvester",
+            "create:mechanical_plough"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 40,
+      "key": "wide_furrow",
+      "name": "Geniş Karık",
+      "description": "Tarlanın ustası.",
+      "rewards": [
+        {
+          "type": "ability",
+          "key": "wide_furrow",
+          "name": "Geniş Karık",
+          "description": "Karık açma 5x5 alanı sürer.",
+          "ability": "wide_furrow",
+          "icon": "minecraft:diamond_hoe"
+        }
+      ]
+    }
+  ],
+  "legacy": [
+    {
+      "key": "r3_tools",
+      "level": 20,
+      "reward": "tools",
+      "name": "Scarecrow",
+      "description": "You had this at level 20 before it moved to level 30, so you keep it."
+    }
+  ]
+}

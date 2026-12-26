@@ -1,0 +1,48 @@
+{
+  "title": "Otomatik Mutfak: Yemek Pişirme Rehberi",
+  "description": [
+    "Siz çiftçilik yaparken mutfağınızın kendi kendine çalışmasını mı istiyorsunuz? §6Oluştur: Central Kitchen§r Pişirme Kaplarını otomatikleştirmenizi sağlar. İşte nasıl:",
+    "",
+    "• §6Ateşli Soba:§r Bir Alevli Sobaya dönüştürmek için §6Cooking Guide§r ile bir Alevli Ocak'a gizlice girip sağ tıklayın.",
+    "• §6Pişirme Tenceresi:§r Üstüne bir Tencere koyun ve kılavuzdan bir tarif seçin.",
+    "• §6Mekanik Kollar:§r Bunlar kapları ve malzemeleri tencereye koyabilir ve bitmiş yemekleri dışarı çıkarabilir.",
+    "",
+    "İşler: Yemek Rehberi'nin Chef 40'a ihtiyacı var."
+  ],
+  "icon": "create_central_kitchen:cooking_guide",
+  "x": 3,
+  "y": 4,
+  "deps": {
+    "all": [
+      "farming_and_feasts/the_cooking_pot"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create_central_kitchen:cooking_guide",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:cooking_pot",
+      "type": "item"
+    },
+    {
+      "item": "create:chute",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:chest",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

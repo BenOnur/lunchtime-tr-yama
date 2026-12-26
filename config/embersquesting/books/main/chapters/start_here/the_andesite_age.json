@@ -1,0 +1,75 @@
+{
+  "title": "Andezit Çağı",
+  "description": [
+    {
+      "align": "center",
+      "color": "#78909C",
+      "text": "§8§lThe Andesite Age — Entering Create",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    "Create'te güç, basit su çarklarıyla başlar. Suyun bıçakların üzerinden akmasını ve ortadaki aksın dönmesini sağlayacak şekilde bir §6Su Çarkı§r kurun.",
+    "",
+    "Buradan, dönen gücü ihtiyacınız olan yere taşımak için §6Miller§r ve §6Dişli Çarklar§r'ı bağlayın. Presleri, karıştırıcıları ve değirmen taşlarını çalıştırmak için kullanacaksınız.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "create:andesite_alloy",
+        "create:shaft",
+        "create:cogwheel",
+        "create:andesite_casing"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "create:andesite_alloy",
+  "x": 2,
+  "y": 1,
+  "deps": {
+    "all": [
+      "start_here/your_first_factory"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:andesite_alloy",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "create:water_wheel",
+      "type": "item"
+    },
+    {
+      "item": "create:mechanical_press",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:wrench",
+      "type": "item"
+    },
+    {
+      "item": "create:goggles",
+      "type": "item"
+    },
+    {
+      "item": "create:andesite_casing",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 50
+    }
+  ],
+  "shape": "rsquare"
+}

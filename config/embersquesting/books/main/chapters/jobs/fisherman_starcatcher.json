@@ -1,0 +1,42 @@
+{
+  "title": "Yıldız Yakalayıcı Teçhizatı",
+  "description": [
+    "§6Fisherman 5§r'da §6Starcatcher§r kamışlarını üretebilir ve kullanabilirsiniz. Baş döndürücü bir mini oyun ve değiştirebileceğiniz kancalar, bobber'lar ve yemle birlikte gelirler."
+  ],
+  "icon": "starcatcher:starcatcher_rod",
+  "x": 18,
+  "y": 12,
+  "deps": {
+    "all": [
+      "jobs/fisherman"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:starcatcher_rod",
+      "type": "craft"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:string",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "jobs",
+    "fisherman"
+  ],
+  "shape": "circle"
+}

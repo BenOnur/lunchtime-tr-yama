@@ -1,0 +1,47 @@
+{
+  "title": "Magma Yürüteci",
+  "description": [
+    "Magma Walkers, lavların üzerinde batmadan veya yaralanmadan bir süre yürümenizi sağlar.",
+    "",
+    "Orada çok uzun süre kalmayın. Süre dolduğunda çizmeler aşırı ısınır ve sizi yakmaya başlar. Ayrıca Magma Blokları gibi sıcak bloklardan gelen hasarı da durdururlar."
+  ],
+  "icon": "relics:magma_walker",
+  "y": 6,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:magma_walker",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:magma_cream",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:fire_charge",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Kereste Siparişi",
+  "description": [
+    "Birisi her zaman bir şeyler inşa ediyor. Her türlü günlük işe yarayacaktır.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "minecraft:oak_log",
+  "x": 2,
+  "y": 1,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "tag": "minecraft:logs",
+      "count": 64,
+      "mode": "consume",
+      "type": "item",
+      "title": "Deliver 64 logs (any wood)"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:sprocket",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

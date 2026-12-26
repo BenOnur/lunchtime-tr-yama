@@ -1,0 +1,70 @@
+{
+  "title": "Çiftlik Hayvanı",
+  "description": [
+    "Kalemleriniz için bir çiftlik hayvanı. Bir yumurtlama yumurtası seçin.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "minecraft:cow_spawn_egg",
+  "x": 8,
+  "y": 0,
+  "deps": {
+    "all": [
+      "general_store/welcome_to_the_store"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:cog",
+      "count": 1,
+      "mode": "consume",
+      "title": "Pay 1 Cog"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "type": "item",
+          "item": "minecraft:cow_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:sheep_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:chicken_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:pig_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:bee_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:goat_spawn_egg"
+        },
+        {
+          "type": "item",
+          "item": "minecraft:rabbit_spawn_egg"
+        }
+      ]
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

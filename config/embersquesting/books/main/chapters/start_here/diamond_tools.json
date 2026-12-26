@@ -1,0 +1,47 @@
+{
+  "title": "Elmas Araçları",
+  "description": [
+    "Elmas kazmayla obsidyeni, antik kalıntıları ve yeraltındaki en sert cevherleri çıkartabilirsiniz.",
+    "",
+    "Aynı zamanda Nether portalları oluşturmaya ve büyüleyici bir kurulumu bir araya getirmeye başlamak için ihtiyacınız olan araçtır."
+  ],
+  "icon": "minecraft:diamond_pickaxe{Damage:0}",
+  "x": 14,
+  "y": 1,
+  "deps": {
+    "all": [
+      "start_here/diamonds"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "minecraft:diamond_pickaxe",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "match_components": "none",
+      "item": "minecraft:diamond_axe",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:lapis_lazuli",
+      "count": 16,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:experience_bottle",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

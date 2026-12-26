@@ -1,0 +1,53 @@
+{
+  "title": "Tavada Kızartmalar ve Tarif Sayfaları",
+  "description": [
+    "Hızlı ısı ve taze malzemeler, hızlı ve lezzetli akşam yemekleri hazırlar.",
+    "",
+    "Wok'ta Kızarmış Yumurtalı Pilav gibi tavada kızartılan yemekleri pişirin. Önce yağı, ardından malzemeleri ekleyin, ardından karıştırın.",
+    "",
+    "Malzemeleri kaydetmek için tarif sayfası bulunan Wok'a veya Tencereye sağ tıklayın. Daha sonra tek tıklamayla o yemeği tekrar pişirebilirsiniz."
+  ],
+  "icon": "kaleidoscope_cookery:egg_fried_rice",
+  "x": 13,
+  "y": 6,
+  "deps": {
+    "all": [
+      "farming_and_feasts/the_wok"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "kaleidoscope_cookery:egg_fried_rice",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_cookery:sweet_and_sour_pork_rice_bowl",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_cookery:recipe_item",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "kaleidoscope_cookery:transmutation_lunch_bag",
+      "type": "item"
+    },
+    {
+      "item": "kaleidoscope_cookery:oil",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "kaleidoscope_chinesefood:salt",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "circle"
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Mağara Özeti",
+  "description": [
+    "Overworld'deki mağaralarda bulunan Yeraltı Kulübelerine dikkat edin. Sandıklarında Mağara Tabletleri ve temel madencilik malzemeleri bulunur. Kartograflar ve Gezgin Tüccarlar bazen onlara harita satarlar ve Maden Mili sandıklarında da bu haritalar bulunabilir.",
+    "",
+    "Alex's Caves'teki biyomlar, yaratıklar ve eşyalar için oyun içi rehber olan §6Cave Compendium§r'u oluşturmak için bir Mağara Tableti, bir kitap ve bir altın külçesini işçilik masasında birleştirin."
+  ],
+  "icon": "alexscaves:cave_book",
+  "y": 6,
+  "tasks": [
+    {
+      "item": "alexscaves:cave_tablet",
+      "type": "item"
+    },
+    {
+      "item": "alexscaves:cave_book",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:paper",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "spelunkery:glowstick",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "farmersdelight:rope",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "size": 1.5,
+  "shape": "gear",
+  "x": 0
+}

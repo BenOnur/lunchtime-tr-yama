@@ -1,0 +1,34 @@
+{
+  "title": "Anıları Yakalamak",
+  "description": [
+    "§dExposure§r'ın §6Camera§r'ı, oyunlarda yapılarınızın, bahçelerinizin, evcil hayvanlarınızın ve arkadaşlarınızın gerçek fotoğraflarını çekmenizi sağlar.",
+    "",
+    "Bir film rulosu yüklemek için gizlice ve kamerayı kullanarak eklerini açın. Daha sonra vizörden bakmak için kullanın, yakınlaştırmak için kaydırın ve çekiminizi yapın.",
+    "",
+    "Filmi geliştirmek için siyah beyaz film için bir su şişesiyle hazırlayın. Renkli film için garip bir iksir, kalın bir iksir ve sıradan bir iksir kullanın. Daha sonra fotoğraflarınızı bir §6Lightroom§r'da bastırın ve çerçevelere duvarlarınıza asın."
+  ],
+  "icon": "exposure:camera",
+  "x": 6,
+  "deps": {
+    "any": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "exposure:camera",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "exposure:color_film",
+      "type": "item"
+    },
+    {
+      "item": "exposure:album",
+      "type": "item"
+    }
+  ],
+  "shape": "rsquare"
+}

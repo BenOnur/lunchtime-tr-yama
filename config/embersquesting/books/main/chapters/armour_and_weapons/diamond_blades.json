@@ -1,0 +1,43 @@
+{
+  "title": "Elmas Bıçaklar",
+  "description": [
+    "Elmas silahlar daha sert vurur ve daha uzağa ulaşır; daha zorlu Overworld yapıları için buna ihtiyacınız olacak.",
+    "",
+    "Ağır kil, hızlı meç veya saplamak için uzun bir mızrak gibi favori Simply Swords silahınızın elmas versiyonlarını yapın.",
+    "",
+    "İşler: Elmas Uzun Kılıç için Demirci 10'a ihtiyaç vardır. Bu sizin işiniz değilse, bir arkadaşınız veya bir mağaza size bir tane satabilir."
+  ],
+  "icon": "simplyswords:diamond_longsword{Damage:0}",
+  "x": 6,
+  "y": 4,
+  "deps": {
+    "all": [
+      "armour_and_weapons/iron_longsword"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "simplyswords:diamond_longsword",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:lapis_lazuli",
+      "type": "item",
+      "count": 16
+    },
+    {
+      "item": "minecraft:experience_bottle",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 150
+    }
+  ],
+  "shape": "rsquare"
+}

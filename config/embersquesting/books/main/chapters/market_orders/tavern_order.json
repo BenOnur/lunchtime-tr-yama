@@ -1,0 +1,43 @@
+{
+  "title": "Taverna Siparişi",
+  "description": [
+    "Soğuk olduğu sürece herhangi bir bira işe yarar.",
+    "",
+    "İşler: Bir Fıçı'nın Barmen 5'e ihtiyacı var.",
+    "",
+    "§7Her Pazartesi sıfırlanır.§r"
+  ],
+  "icon": "brewinandchewin:beer",
+  "x": 12,
+  "y": 5,
+  "deps": {
+    "all": [
+      "market_orders/the_order_board"
+    ]
+  },
+  "tasks": [
+    {
+      "count": 4,
+      "mode": "consume",
+      "type": "item",
+      "tag": "lunchtime:beers"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "numismatics:sprocket",
+      "type": "item",
+      "count": 3
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "repeat": {
+    "time": "06:00",
+    "reset": "weekly"
+  },
+  "shape": "rsquare"
+}

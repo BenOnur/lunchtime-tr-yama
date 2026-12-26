@@ -1,0 +1,78 @@
+{
+  "title": "Akıllı Sırt Çantası Yükseltmeleri",
+  "description": [
+    {
+      "align": "center",
+      "color": "#2E7D32",
+      "text": "§a§lSmart Backpack Upgrade Modules",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    "Sofistike Sırt Çantalarına yönelik yükseltmeler, çantanıza kullanışlı otomatik özellikler kazandırır. İşte deneyebileceğiniz birkaçı:",
+    "",
+    "• §6Alma Yükseltmesi:§r Yerdeki eşyaları alır ve doğrudan çantanıza koyar.",
+    "• §6Mıknatıs Yükseltmesi:§r Düşen eşyaları birkaç blok öteden kendinize doğru çeker.",
+    "• §6Besleme Yükseltmesi:§r Acıktığınızda paketinizdeki yiyecekleri sizin için yer.",
+    "• §6Yığın Yükseltmesi:§r Çantanızdaki öğe yığınlarını çok daha büyük hale getirir, böylece binlerce parke taşı veya kütük taşıyabilirsiniz.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "sophisticatedbackpacks:magnet_upgrade",
+        "sophisticatedbackpacks:feeding_upgrade",
+        "sophisticatedbackpacks:smelting_upgrade",
+        "sophisticatedbackpacks:compacting_upgrade"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "icon": "sophisticatedbackpacks:upgrade_base",
+  "x": 15,
+  "y": -1,
+  "deps": {
+    "all": [
+      "storage/your_first_backpack"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "sophisticatedbackpacks:upgrade_base",
+      "type": "item"
+    },
+    {
+      "item": "sophisticatedbackpacks:pickup_upgrade",
+      "type": "item"
+    },
+    {
+      "item": "sophisticatedbackpacks:feeding_upgrade",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "sophisticatedbackpacks:upgrade_base",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:chest",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Fırtınagetiren",
+  "description": [
+    "Stormbringer, ganimet sandıklarında ve fıçılarda bulabileceğiniz benzersiz bir uzun kılıçtır. Onu Runic Forge'da uyandırabilirsin.",
+    "",
+    "§6Şok Saptırma:§r Bir düşmana vurduğunuzda, yakındaki düşmanların arasına zincirleme yıldırım göndermek için Fırtına Yükü kullanılır. Enerjiyi bıçağa odaklamak ve kısa süreliğine hasara karşı bağışıklık kazanmak için sağ tıklayın. Eğer zamanı doğru ayarlarsanız, karşı saldırı yapar ve Fırtına Yükleri kazanırsınız."
+  ],
+  "icon": "simplyswords:stormbringer{Damage:0}",
+  "x": 10.5,
+  "deps": {
+    "all": [
+      "armour_and_weapons/the_runic_forge"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "simplyswords:stormbringer",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "item": "minecraft:experience_bottle",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "rsquare",
+  "y": 0
+}

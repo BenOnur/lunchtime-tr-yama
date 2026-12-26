@@ -1,0 +1,35 @@
+{
+  "title": "§6Hatıra: Otomatik Muhafız§r",
+  "description": [
+    "Bunu Create'te Pirinç Muhafazalar yaparak elde edersiniz.",
+    "Hızlarınız dengeli, vitesleriniz sıralı ve makineleriniz sorunsuz çalışıyor. Fabrikanızı gözetlemek için bu Iron Golem peluşunu alın.",
+    "",
+    "§dKeepsake Ödülü§r: Tek seferlik bölüm koleksiyonu."
+  ],
+  "icon": "plushie_buddies:plushie_iron_golem",
+  "x": 18,
+  "y": 3,
+  "deps": {
+    "all": [
+      "create/brass_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Claim Keepsake"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_iron_golem",
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}

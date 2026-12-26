@@ -1,0 +1,42 @@
+{
+  "title": "Tren Rayları",
+  "description": [
+    "Geniş virajlar, hafif eğimler ve 90 derecelik dönüşler etrafında yumuşak bir şekilde kıvrılan Tren Rayları oluşturun.",
+    "",
+    "Parça parçalarını istediğiniz rota boyunca yerleştirin. Uzun düz çizgileri uzatmaya devam etmek veya tepelerin arasından yavaşça kıvrılmak için sağ tıklayın."
+  ],
+  "icon": "create:track",
+  "x": 13.5,
+  "y": 23,
+  "deps": {
+    "all": [
+      "create/locomotives_and_trains"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:track",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:track_station",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:gravel",
+      "type": "item",
+      "count": 32
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

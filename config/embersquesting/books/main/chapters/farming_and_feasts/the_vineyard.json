@@ -1,0 +1,61 @@
+{
+  "title": "Üzüm Bağı",
+  "description": [
+    "Bir bağ kurmaya hazır mısınız? İşte nasıl çalışıyor:",
+    "",
+    "• §6Ekim:§r Asma Sapları üzerine üzüm tohumları veya Kafes üzerine orman üzümleri ekin.",
+    "• §6Üzüm Saksısı:§r İçine üzümleri koyun ve üzerine atlayarak suyunu sıkın.",
+    "• §6Apple Press:§r Bu, elmaları Elma Püresine dönüştürür.",
+    "• §6Fermantasyon Fıçısı:§r Kırmızı üzüm suyu, şeker ve Şarap Şişesi burada Kırmızı Şarap yapar. Şarap zamanla eskir.",
+    "",
+    "İşler: Asma Saksısı ve Elma Presi'nin Barmen 10'a ihtiyacı var; Fermentasyon Fıçısı'nın Barmen'e ihtiyacı var 15. Eğer bu sizin işiniz değilse, bir arkadaşınız ya da bir dükkan size bir tane satabilir."
+  ],
+  "icon": "vinery:fermentation_barrel",
+  "x": 12,
+  "y": 8,
+  "deps": {
+    "all": [
+      "farming_and_feasts/farming_and_feasts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "vinery:grapevine_pot",
+      "type": "item"
+    },
+    {
+      "item": "vinery:apple_press",
+      "type": "item"
+    },
+    {
+      "item": "vinery:fermentation_barrel",
+      "type": "item"
+    },
+    {
+      "item": "vinery:red_wine",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "vinery:red_grape_seeds",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "vinery:white_grape_seeds",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "vinery:wine_bottle",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

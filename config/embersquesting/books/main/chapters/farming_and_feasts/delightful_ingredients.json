@@ -1,0 +1,53 @@
+{
+  "title": "Lezzetli Malzemeler",
+  "description": [
+    "Fill up your kitchen pantry with new ingredients from Delightful. Here are a few to try:",
+    "",
+    "• §6Matcha:§r Bir şans elde etmek için yeşil çay yapraklarını bir kürekle kesme tahtası üzerinde kesin.",
+    "• §6Fındık Ezmesi:§r Fındıkları, yosunu, tuzu ve şekeri bir Tencerede pişirin.",
+    "• §6Deluxe Cheeseburger:§r Sığır köftesi, peynir ve pastırma yığını.",
+    "",
+    "Sahillerde yetişen Kavunları ve ormanlarda yabani olarak yetişen Somon Meyvelerini bulabilirsiniz."
+  ],
+  "icon": "delightful:deluxe_cheeseburger",
+  "x": 3,
+  "y": 8,
+  "deps": {
+    "all": [
+      "farming_and_feasts/rich_soil_and_composting",
+      "farming_and_feasts/the_stove"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "delightful:matcha",
+      "type": "item"
+    },
+    {
+      "item": "delightful:nut_butter_bottle",
+      "type": "item"
+    },
+    {
+      "item": "delightful:deluxe_cheeseburger",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "delightful:salmonberries",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "farmersdelight:wild_beetroots",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 75
+    }
+  ],
+  "shape": "circle",
+  "obtainable": true
+}

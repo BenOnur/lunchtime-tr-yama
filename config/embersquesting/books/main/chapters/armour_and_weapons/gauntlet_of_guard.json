@@ -1,0 +1,32 @@
+{
+  "title": "Muhafız Eldiveni",
+  "description": [
+    "Bu Ender Muhafızı'nın eldiveni. Düşmanları kendinize doğru çekmek için onu yukarıda tutun."
+  ],
+  "icon": "cataclysm:gauntlet_of_guard",
+  "x": 5,
+  "y": 14,
+  "tasks": [
+    {
+      "item": "cataclysm:gauntlet_of_guard",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:golden_apple",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:diamond",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "shape": "rsquare"
+}

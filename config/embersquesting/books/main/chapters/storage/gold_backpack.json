@@ -1,0 +1,38 @@
+{
+  "title": "Altın Sırt Çantası",
+  "description": [
+    "§6Gold Backpack§r size 81 envanter yuvası ve 3 yükseltme yuvası sağlar.",
+    "",
+    "Bu, uzun madencilik gezileri, uzaklardaki keşifler ve birkaç gün süren projeler inşa etmek için fazlasıyla yer demektir."
+  ],
+  "icon": "sophisticatedbackpacks:gold_backpack",
+  "x": 13,
+  "y": -1,
+  "deps": {
+    "all": [
+      "storage/your_first_backpack"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "sophisticatedbackpacks:gold_backpack",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "sophisticatedbackpacks:feeding_upgrade",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:gold_ingot",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

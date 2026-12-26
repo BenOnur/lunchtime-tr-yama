@@ -1,0 +1,55 @@
+{
+  "title": "Reçeller ve Katmanlı Kekler",
+  "description": [
+    "Tatlı bir ikram ister misin? Çilek Reçeli yapmak için çilekleri ve şekeri kavanozlu Farm & Charm Pişirme Tenceresinde pişirerek başlayın.",
+    "",
+    "Daha sonra Caking İstasyonuna gidin. Orada, Kek Hamuru ve Çilek Reçeli, Çilekli Pastaya dönüşüyor. Pişirmeye başlamak için Kek Hamurunu istasyonun üstüne yerleştirin."
+  ],
+  "icon": "bakery:baker_station",
+  "x": 13,
+  "y": 11,
+  "deps": {
+    "all": [
+      "farming_and_feasts/artisan_bakery"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "farm_and_charm:cooking_pot",
+      "type": "item"
+    },
+    {
+      "item": "bakery:baker_station",
+      "type": "item"
+    },
+    {
+      "item": "bakery:strawberry_jam",
+      "type": "item"
+    },
+    {
+      "item": "bakery:strawberry_cake",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "bakery:jar",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "bakery:strawberry_jam",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:sugar",
+      "count": 6,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "hexagon"
+}

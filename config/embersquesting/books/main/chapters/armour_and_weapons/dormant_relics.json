@@ -1,0 +1,47 @@
+{
+  "title": "Uyuyan Kalıntılar",
+  "description": [
+    "Uyuyan Yadigâr, Benzersiz bir uzun kılıçtır. Diğer Unique silahlar gibi onu da ganimet sandıklarında ve varillerde bulabilirsiniz.",
+    "",
+    "Onu Runik Ocak'ta Runik Tabletlerle besle. Uyanış seviyesi 4'te, gündüzleri Overworld'deyseniz bir §6Righteous Relic§r'a, geceleri ise bir §5Tainted Relic§r'a dönüşür. 8. seviyede, Haklı Kalıntı §6Güneş Ateşi§r'a uyanır ve Tainted Relic §5Habercisi§r'a uyanır.",
+    "",
+    "Bunlar dönüşebileceği tek iki silah. Diğer Benzersiz silahlar kutsal emanetlerden değil, ganimet olarak bulunur."
+  ],
+  "icon": "simplyswords:dormant_relic{Damage:0}",
+  "x": 10.5,
+  "y": 2,
+  "deps": {
+    "all": [
+      "armour_and_weapons/the_runic_forge"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "simplyswords:dormant_relic",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "simplyswords:runic_tablet",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:golden_apple",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

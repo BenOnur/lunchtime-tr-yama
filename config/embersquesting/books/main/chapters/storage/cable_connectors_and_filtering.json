@@ -1,0 +1,44 @@
+{
+  "title": "Kablo Konnektörleri ve Filtreleme",
+  "description": [
+    "Ayrı bir eritme fıçısı veya Depolama Kontrol Cihazı gibi ana sandıklarınızdan uzakta duran bir kabınız mı var? Tam karşısına bir §6Envanter Kablo Konektörü§r yerleştirin ve kabloları ağınıza geri yönlendirin.",
+    "",
+    "Yalnızca belirli öğelerin içeri veya dışarı taşınmasını istiyorsanız bunun yerine §6Envanter Kablo Konektörü (Filtrelenmiş)§r'yi kullanın. Bir §6Item Filter§r ile nelere izin vereceğini ayarlayın.",
+    "",
+    "İşler: Öğe Filtresi Oluşturucu 20'ye ihtiyaç duyar."
+  ],
+  "icon": "toms_storage:ts.inventory_cable_connector",
+  "x": 3,
+  "y": 5,
+  "deps": {
+    "all": [
+      "storage/cables_and_trims"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "toms_storage:ts.inventory_cable_connector",
+      "type": "item"
+    },
+    {
+      "item": "toms_storage:ts.item_filter",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "toms_storage:ts.inventory_cable_connector",
+      "type": "item"
+    },
+    {
+      "item": "toms_storage:ts.polymorphic_item_filter",
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

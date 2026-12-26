@@ -1,0 +1,19 @@
+{
+  "title": "§3Balıkçılık §b& §3Bulgular§r",
+  "icon": "starcatcher:starcatcher_rod{Damage:0}",
+  "order": 9,
+  "scope": "solo",
+  "tags": [
+    "fishing",
+    "waterside",
+    "cozy"
+  ],
+  "world_reveal": false,
+  "world_toggle": true,
+  "group": "lunch_butt",
+  "defaults": {
+    "progression": "linear"
+  },
+  "world": "eqpack:water_island",
+  "style": "world"
+}

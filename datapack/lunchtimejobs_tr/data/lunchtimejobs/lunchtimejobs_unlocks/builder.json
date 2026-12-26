@@ -1,0 +1,111 @@
+{
+  "profession": "lunchtimejobs:builder",
+  "tiers": [
+    {
+      "level": 5,
+      "key": "builder_reach",
+      "name": "İnşaatçı Erişimi",
+      "description": "Biraz daha uzağa eriş, taş ve ahşap oy.",
+      "rewards": [
+        {
+          "type": "ability",
+          "key": "builder_reach",
+          "name": "İnşaatçı Erişimi",
+          "description": "Blokları bir blok daha uzaktan koy ve kır.",
+          "ability": "builder_reach",
+          "icon": "minecraft:spyglass"
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "key": "storage_network",
+      "name": "Seviye 10",
+      "description": "Burada henüz ödül yok (dekorasyon ve depolama 2026-11-20'de serbest bırakıldı).",
+      "rewards": []
+    },
+    {
+      "level": 15,
+      "key": "decorator",
+      "name": "Seviye 15",
+      "description": "Burada henüz ödül yok (dekorasyon ve depolama 2026-11-20'de serbest bırakıldı).",
+      "rewards": []
+    },
+    {
+      "level": 20,
+      "key": "storage_filters",
+      "name": "Depolama Filtreleri",
+      "description": "Deponu otomatik sırala.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "storage_filters",
+          "name": "Filtreler ve Yayıcılar",
+          "description": "Depolama filtreleri ve seviye yayıcı üret.",
+          "items": [
+            "toms_storage:ts.inventory_cable_connector_filtered",
+            "toms_storage:ts.level_emitter",
+            "toms_storage:ts.item_filter",
+            "toms_storage:ts.tag_item_filter",
+            "toms_storage:ts.polymorphic_item_filter"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        },
+        {
+          "type": "craft",
+          "key": "crafting_terminal",
+          "name": "Üretim ve Kablosuz Terminaller",
+          "description": "Üretim terminali ve kablosuz terminali üret.",
+          "items": [
+            "toms_storage:ts.crafting_terminal",
+            "toms_storage:ts.wireless_terminal"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 25,
+      "key": "long_reach",
+      "name": "Uzun Erişim",
+      "description": "Daha da uzağa eriş ve depodan üretim yap.",
+      "rewards": [
+        {
+          "type": "ability",
+          "key": "long_reach",
+          "name": "Uzun Erişim",
+          "description": "Blokları iki blok daha uzaktan koy ve kır.",
+          "ability": "long_reach",
+          "icon": "minecraft:spyglass"
+        }
+      ]
+    },
+    {
+      "level": 30,
+      "key": "master_builder",
+      "name": "Usta İnşaatçı",
+      "description": "Mesleğin en iyi aletleri.",
+      "rewards": [
+        {
+          "type": "craft",
+          "key": "adv_wireless_terminal",
+          "name": "Gelişmiş Kablosuz Terminal",
+          "description": "Gelişmiş kablosuz terminali üret.",
+          "items": [
+            "toms_storage:ts.adv_wireless_terminal"
+          ],
+          "permissions": [
+            "craft",
+            "produce"
+          ]
+        }
+      ]
+    }
+  ]
+}

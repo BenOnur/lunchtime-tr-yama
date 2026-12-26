@@ -1,0 +1,42 @@
+{
+  "title": "Balıkçı Şapkası",
+  "description": [
+    "Balık tutmayı seviyorsanız bunu isteyeceksiniz. Balıkçı Şapkası, balık tutarken size ekstra bir seviye Deniz Yemi ve Şansı verir.",
+    "",
+    "Oltanızı atmadan önce onu Curios'un kafa yuvasına taktığınızda daha nadir balıklar ve daha fazla hazine yakalarsınız."
+  ],
+  "icon": "artifacts:anglers_hat",
+  "x": 19.5,
+  "y": 7,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_artifacts"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "artifacts:anglers_hat",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "table",
+      "table": "relic_cache"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

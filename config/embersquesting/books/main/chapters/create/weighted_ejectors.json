@@ -1,0 +1,42 @@
+{
+  "title": "Ağırlıklı İticiler",
+  "description": [
+    "§6Ağırlıklı Ejektör§r eşyaları, hatta oyuncuları havaya fırlatarak uzak bir noktaya inmesini sağlar.",
+    "",
+    "İticiyi tutarken, nesnelerin inmesi gereken noktaya gizlice girip sağ tıklayın, ardından ejektörü yerleştirin. Döndürdüğünüzde eşyaları herhangi bir kemer olmadan odanıza fırlatacaktır."
+  ],
+  "icon": "create:weighted_ejector",
+  "x": 1.5,
+  "y": 13.5,
+  "deps": {
+    "all": [
+      "create/andesite_casing"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:weighted_ejector",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:depot",
+      "type": "item"
+    },
+    {
+      "item": "create:golden_sheet",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

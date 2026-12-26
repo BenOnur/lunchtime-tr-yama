@@ -1,0 +1,55 @@
+{
+  "title": "Apex Kasaplığı",
+  "description": [
+    "Normal bıçaklar sürüdeki en büyük patronlara karşı işe yaramaz. Onları indirip parçalamak için bir §5Netherite Cleaver§r'a ihtiyacınız olacak.",
+    "",
+    "Yalnızca bir Netherite Satırı boss leşlerini alıp onları kesebilir. Onunla Ender Dragon'a, Warden'a veya Wither'a son vuruşu yapın, ardından leşi düştüğü yerde kesin. Ejderha eti, pulları ve kemikleri, deri kemikleri veya Solmuş Kalp alacaksınız.",
+    "",
+    "Duvarlarınız için bir ödül ister misiniz? Bir mafya kafasını biraz buğday ve Boş Kafa Dağı ile §6 Tahnitçilik Tablosu'na götürün.",
+    "",
+    "İşler: Tahnitçilik Masası'nın Kasap 25'e ihtiyacı var; Netherite Satırının Kasap 30'a ihtiyacı var."
+  ],
+  "icon": "butchery:netherite_cleaver{Damage:0}",
+  "x": 3,
+  "y": 2,
+  "deps": {
+    "all": [
+      "farming_and_feasts/mince_and_kitchen_prep"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "butchery:netherite_cleaver",
+      "components": "{Damage:0}",
+      "type": "item"
+    },
+    {
+      "item": "butchery:taxidermy_table",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "farmersdelight:honey_glazed_ham_block",
+      "type": "item"
+    },
+    {
+      "item": "butchery:animal_fat",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "item": "minecraft:leather",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 250
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25,
+  "optional": true
+}

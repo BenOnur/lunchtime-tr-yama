@@ -1,0 +1,37 @@
+{
+  "title": "Çivili ve Hazır",
+  "description": [
+    "Standart eyer sizi hareket ettirir, ancak Yükseltilmiş Eyer, at nalı, sağlık çantası ve diğer kullanışlı ekipmanlar için ekstra ekipman yuvaları sağlar.",
+    "",
+    "Yükseltilmiş Eyeri elinizde tutun ve herhangi bir atın cinsiyetini, cinsini, hızını ve atlama yüksekliğini görmek için ona bakın.",
+    "",
+    "İşler: Yükseltilmiş Saddle'ın Rancher 25'e ihtiyacı var. Bu sizin işiniz değilse, bir arkadaşınız veya bir mağaza size bir tane satabilir."
+  ],
+  "icon": "icys-better-horses:upgraded_saddle",
+  "x": 3,
+  "y": 8.5,
+  "tasks": [
+    {
+      "item": "icys-better-horses:upgraded_saddle",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:leather",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare",
+  "optional": true
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Kemik Sürüngen Zırhı",
+  "description": [
+    "Bu seti §6Ancient Metal Ingots§r ve §6Koboleton Bones§r'dan yapabilirsiniz. Koboletonlar Cataclysm'in çöl yapılarında ortaya çıkan iskelet akıncılarıdır.",
+    "",
+    "Sette sadece kask ve göğüs plakası bulunmaktadır. Bunu Alex's Caves'in kemik bloklarından ve sert deriden yapılmış Primordial zırhıyla karıştırmayın."
+  ],
+  "icon": "cataclysm:bone_reptile_chestplate{Damage:0}",
+  "x": 6,
+  "y": 21,
+  "deps": {
+    "all": [
+      "armour_and_weapons/netherite_armor"
+    ]
+  },
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "cataclysm:bone_reptile_chestplate",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "alexscaves:amber",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "minecraft:leather",
+      "type": "item",
+      "count": 6
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare"
+}

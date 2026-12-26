@@ -1,0 +1,37 @@
+{
+  "title": "Daha Fazla Yüz = Daha Fazla Eğlence",
+  "description": [
+    "Envanter Proxy'si, öğeleri dokunduğu şeye aktarır. Boruyu, hazneyi veya huniyi takabileceğiniz bir tarafa daha ihtiyacınız olduğunda kullanışlıdır."
+  ],
+  "icon": "toms_storage:ts.inventory_proxy",
+  "x": 3,
+  "y": 9,
+  "deps": {
+    "all": [
+      "storage/inventory_hoppers"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "toms_storage:ts.inventory_proxy",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "toms_storage:ts.inventory_cable",
+      "count": 8,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

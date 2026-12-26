@@ -1,0 +1,46 @@
+{
+  "title": "Boğulmuş Kemer",
+  "description": [
+    "Bu kalıntı batık kalıntılardan geliyor. Ne yaptığını ve nasıl seviye atladığını görmek için araç ipucunu ve yetenek ekranını kontrol edin."
+  ],
+  "icon": "relics:drowned_belt",
+  "x": 6,
+  "y": 4,
+  "deps": {
+    "all": [
+      "artifacts_and_relics/welcome_to_relics"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "relics:drowned_belt",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "relics:relic_experience_bottle",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "item": "spelunkery:glowstick",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:coal",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "tags": [
+    "optional"
+  ],
+  "shape": "rsquare"
+}

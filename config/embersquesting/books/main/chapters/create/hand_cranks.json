@@ -1,0 +1,43 @@
+{
+  "title": "Hand Cranks",
+  "description": [
+    "§6Hand Crank§r, Su Çarklarını kurmadan önce elle dönüş yapmanın hızlı bir yolunu sunar.",
+    "",
+    "Saat yönünün tersine döndürmek için sağ tıklayın veya saat yönünde döndürmek için gizlice sağ tıklayın ve basılı tutun. Açlık çubuğunuza dikkat edin, çünkü marş sizi acıktırır."
+  ],
+  "icon": "create:hand_crank",
+  "x": 18,
+  "y": 19.5,
+  "deps": {
+    "all": [
+      "create/andesite_alloy"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:hand_crank",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:shaft",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "create:cogwheel",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

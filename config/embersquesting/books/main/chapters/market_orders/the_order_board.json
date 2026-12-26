@@ -1,0 +1,26 @@
+{
+  "title": "The Order Board",
+  "description": [
+    "Kasabanın her zaman malzemeye ihtiyacı var. Buradaki her sipariş bir teslimat ister ve size madeni para olarak ödeme yapar. Siparişler her pazartesi geri gelir. Pişmiş yiyecek ve içecekler en iyi ödemeyi yapar."
+  ],
+  "icon": "minecraft:writable_book",
+  "x": 0,
+  "y": 3,
+  "deps": {
+    "all": [
+      "start_here/the_player_marketplace"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "numismatics:sprocket"
+    }
+  ],
+  "shape": "circle"
+}

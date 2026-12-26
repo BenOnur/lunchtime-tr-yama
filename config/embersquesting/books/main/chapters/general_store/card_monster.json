@@ -1,0 +1,84 @@
+{
+  "title": "Ele Geçirme Kartı: Canavar",
+  "description": [
+    "Mafyanın zaten içinde olduğu, Kolay Mafya Çiftliği için hazır olan bir Mafya Yakalama Kartı. Birini seç.",
+    "",
+    "Grubunuz Lokantayı açtığında kilidi açılır.",
+    "",
+    "Bunu istediğiniz sıklıkta tekrar satın alabilirsiniz."
+  ],
+  "icon": "easy_mob_farm:mob_capture_card",
+  "x": 10,
+  "y": 9.0,
+  "deps": {
+    "all": [
+      "grand_opening/tier_1_diner"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "item",
+      "item": "numismatics:cog",
+      "count": 2,
+      "mode": "consume",
+      "title": "Pay 2 Cogs"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "choice",
+      "options": [
+        {
+          "type": "item",
+          "item": "easy_mob_farm:mob_capture_card",
+          "components": "{CardDataVersion:2,MobCaptureData:{Data:{},Foil:0b,Name:\"entity.minecraft.zombie\",Rarity:\"COMMON\",Type:\"minecraft:zombie\"}}"
+        },
+        {
+          "type": "item",
+          "item": "easy_mob_farm:mob_capture_card",
+          "components": "{CardDataVersion:2,MobCaptureData:{Data:{},Foil:0b,Name:\"entity.minecraft.skeleton\",Rarity:\"COMMON\",Type:\"minecraft:skeleton\"}}"
+        },
+        {
+          "type": "item",
+          "item": "easy_mob_farm:mob_capture_card",
+          "components": "{CardDataVersion:2,MobCaptureData:{Data:{},Foil:0b,Name:\"entity.minecraft.spider\",Rarity:\"COMMON\",Type:\"minecraft:spider\"}}"
+        },
+        {
+          "type": "item",
+          "item": "easy_mob_farm:mob_capture_card",
+          "components": "{CardDataVersion:2,MobCaptureData:{Data:{},Foil:0b,Name:\"entity.minecraft.creeper\",Rarity:\"COMMON\",Type:\"minecraft:creeper\"}}"
+        },
+        {
+          "type": "item",
+          "item": "easy_mob_farm:mob_capture_card",
+          "components": "{CardDataVersion:2,MobCaptureData:{Data:{},Foil:0b,Name:\"entity.minecraft.drowned\",Rarity:\"COMMON\",Type:\"minecraft:drowned\"}}"
+        },
+        {
+          "type": "item",
+          "item": "easy_mob_farm:mob_capture_card",
+          "components": "{CardDataVersion:2,MobCaptureData:{Data:{},Foil:0b,Name:\"entity.minecraft.witch\",Rarity:\"COMMON\",Type:\"minecraft:witch\"}}"
+        },
+        {
+          "type": "item",
+          "item": "easy_mob_farm:mob_capture_card",
+          "components": "{CardDataVersion:2,MobCaptureData:{Data:{},Foil:0b,Name:\"entity.minecraft.slime\",Rarity:\"UNCOMMON\",Type:\"minecraft:slime\"}}"
+        },
+        {
+          "type": "item",
+          "item": "easy_mob_farm:mob_capture_card",
+          "components": "{CardDataVersion:2,MobCaptureData:{Data:{},Foil:0b,Name:\"entity.minecraft.enderman\",Rarity:\"UNCOMMON\",Type:\"minecraft:enderman\"}}"
+        }
+      ]
+    }
+  ],
+  "shape": "rsquare",
+  "size": 1.25,
+  "repeat": {
+    "cooldown": 5
+  },
+  "tags": [
+    "shop"
+  ],
+  "optional": true,
+  "lines_in": "hover"
+}

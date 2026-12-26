@@ -1,0 +1,87 @@
+{
+  "title": "Kamp Ateşi Konforu",
+  "description": [
+    {
+      "align": "center",
+      "color": "#FF7043",
+      "text": "§c§lCampfire Comforts & Hearthside Rest",
+      "scale": 1.15,
+      "type": "label"
+    },
+    {
+      "style": "dots",
+      "type": "divider"
+    },
+    {
+      "world_preview": true,
+      "pitch": -25.0,
+      "zoom": 1.1,
+      "height": 150,
+      "yaw": 225.0,
+      "layers": [
+        [
+          "GGGGG",
+          "GGGGG",
+          "GGGGG"
+        ],
+        [
+          " L C ",
+          " S   ",
+          "     "
+        ]
+      ],
+      "key": {
+        "S": "comforts:sleeping_bag_white",
+        "G": "minecraft:grass_block",
+        "C": "minecraft:campfire",
+        "L": "minecraft:spruce_log[axis=x]"
+      },
+      "type": "scene"
+    },
+    "Kamp ateşi erken hayatta kalmak için harikadır. Aynı anda dört parçaya kadar yiyecek pişirebilirsiniz ve yakıt olarak kömür veya odun kullanmaz.",
+    "",
+    "Bir de §6Hammock§r alın. Onu iki Halat ve Çivi arasına asarsanız gün boyunca uyuyabilirsiniz, tıpkı uyku tulumunun gece boyunca uyumanıza izin vermesi gibi. Hiçbiri doğma noktanızı değiştirmez.",
+    {
+      "type": "divider"
+    },
+    {
+      "items": [
+        "minecraft:campfire",
+        "comforts:sleeping_bag_white",
+        "minecraft:cooked_beef"
+      ],
+      "size": 24,
+      "type": "item"
+    }
+  ],
+  "x": 9,
+  "y": 2,
+  "deps": {
+    "all": [
+      "start_here/sleeping_under_the_stars"
+    ]
+  },
+  "tasks": [
+    {
+      "tag": "comforts:hammocks",
+      "type": "item",
+      "title": "Any #comforts:hammocks"
+    },
+    {
+      "item": "minecraft:campfire",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "comforts:rope_and_nail",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

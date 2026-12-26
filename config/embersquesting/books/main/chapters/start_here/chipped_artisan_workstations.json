@@ -1,0 +1,40 @@
+{
+  "title": "Duvarcılık ve Ağaç Sanatları Ustası",
+  "description": [
+    "Süslemenin daha fazla yolunu mu istiyorsunuz? Chipped, düz blokları yüzlerce dekoratif stile dönüştürür. Eşleşen bankın içine bir blok koyun ve beğendiğinizi seçin.",
+    "",
+    "The Carpenter's Table is for wood and the Mason Table is for stone. There are more benches for glass, plants, cloth and metal too."
+  ],
+  "icon": "chipped:carpenters_table",
+  "x": 8,
+  "y": 4,
+  "deps": {
+    "all": [
+      "start_here/welcome_to_lunchtime"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "chipped:carpenters_table",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:oak_planks",
+      "count": 32,
+      "type": "item"
+    },
+    {
+      "item": "minecraft:stone_bricks",
+      "count": 32,
+      "type": "item"
+    },
+    {
+      "points": 50,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare"
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Buharda Pişirme",
+  "description": [
+    "§6Chef 5§r, Kaleidscope Cookery'den §6Steamer§r'ın kilidini açar, böylece buharda pişirilmiş yemekler yapabilirsiniz.",
+    "",
+    "10'da yağ presleri ve 15'te dondurma makinesi geliyor."
+  ],
+  "icon": "kaleidoscope_cookery:steamer",
+  "x": 8,
+  "y": 8,
+  "deps": {
+    "all": [
+      "chef"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "craft",
+      "item": "kaleidoscope_cookery:steamer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "farmersdelight:rice",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 2
+    }
+  ],
+  "shape": "circle",
+  "optional": true,
+  "tags": [
+    "jobs",
+    "chef"
+  ]
+}

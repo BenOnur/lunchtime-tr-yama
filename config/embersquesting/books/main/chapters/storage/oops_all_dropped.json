@@ -1,0 +1,35 @@
+{
+  "title": "Hata! Hepsi Bırakıldı",
+  "description": [
+    "Açık Sandık, içine koyduğunuz her şeyi yere bırakır. Başka hiçbir şeyin istemeyeceği öğeler için sıralama hattının sonunda kullanışlıdır."
+  ],
+  "icon": "toms_storage:ts.open_crate",
+  "x": 5,
+  "y": 9,
+  "deps": {
+    "all": [
+      "storage/inventory_hoppers"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "toms_storage:ts.open_crate",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:dispenser",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:water_bucket",
+      "type": "item"
+    },
+    {
+      "points": 100,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

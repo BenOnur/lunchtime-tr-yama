@@ -1,0 +1,40 @@
+{
+  "title": "Uçak Yükseltmeleri",
+  "description": [
+    "Her uçağı ve hava gemisini doğrudan envanter menüsündeki §6Immersive Aircraft§r'dan özelleştirebilirsiniz. Ekleyebileceğiniz yükseltmeler şunlardır:",
+    "",
+    "• §6Eco Motor:§r %75 daha az yakıt kullanır ancak %20 daha az motor gücü verir.",
+    "• §6Nether Engine:§r %40 daha fazla güç sağlar ancak %30 daha fazla yakıt gerektirir.",
+    "• §6Geliştirilmiş Pervaneler:§r Hava sürtünmesini %75 oranında azaltır.",
+    "• §6Geliştirilmiş İniş Takımı:§r %50 daha fazla kalkış hızı sağlar."
+  ],
+  "icon": "immersive_aircraft:enhanced_propeller",
+  "deps": {
+    "all": [
+      "transportation/the_gyrodyne"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "immersive_aircraft:enhanced_propeller",
+      "type": "item"
+    },
+    {
+      "item": "immersive_aircraft:improved_landing_gear",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "x": 0,
+  "y": 0,
+  "tags": [
+    "optional"
+  ]
+}

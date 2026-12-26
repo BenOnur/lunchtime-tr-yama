@@ -1,0 +1,46 @@
+{
+  "title": "İnşaatçı",
+  "description": [
+    "Yerleştirdiğiniz bloklar, birkaç dakika sonra hala oradaysa, günlük sınıra kadar Builder'a sayılır. Eğer bir sütun inşa edip onu doğrudan yıkarsanız hiçbir şey elde edemezsiniz.",
+    "",
+    "Bir şey inşa et."
+  ],
+  "icon": "minecraft:bricks",
+  "x": 16,
+  "y": 10,
+  "deps": {
+    "all": [
+      "lunchtime_jobs"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "place_block",
+      "count": 256
+    }
+  ],
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:scaffolding",
+      "count": 16
+    },
+    {
+      "type": "xp",
+      "points": 75
+    },
+    {
+      "type": "item",
+      "item": "numismatics:sprocket",
+      "count": 1
+    }
+  ],
+  "shape": "hexagon",
+  "size": 1.25,
+  "optional": true,
+  "tags": [
+    "jobs",
+    "builder"
+  ],
+  "lines_in": "hover"
+}

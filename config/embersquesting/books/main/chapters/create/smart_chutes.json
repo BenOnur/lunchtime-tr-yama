@@ -1,0 +1,45 @@
+{
+  "title": "Akıllı Kanallar",
+  "description": [
+    "§6Smart Chute§r, yığın boyutunu seçmenizi ve öğeleri filtrelemenizi sağlayan bir kanaldır.",
+    "",
+    "Tam bir yığın boyutu ayarlayın veya bir öğeyi filtre yuvasına yerleştirin, böylece yalnızca istediğiniz öğelerin geçmesine izin verin.",
+    "",
+    "§7İşler: Mühendise ihtiyaç var 20.§r"
+  ],
+  "icon": "create:smart_chute",
+  "x": 5,
+  "y": 11,
+  "deps": {
+    "all": [
+      "create/chutes"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:smart_chute",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:chute",
+      "count": 4,
+      "type": "item"
+    },
+    {
+      "item": "create:electron_tube",
+      "count": 2,
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

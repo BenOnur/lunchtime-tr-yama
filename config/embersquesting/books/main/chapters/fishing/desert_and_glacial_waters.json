@@ -1,0 +1,50 @@
+{
+  "title": "Çöl ve Buzul Suları",
+  "description": [
+    "En sert biyomların bile kendi sert balıkları vardır. İşte nereye bakacağınız:",
+    "",
+    "• §6Sandtails:§r Çöl ve çorak sularda ısırırlar.",
+    "• §6Frostjaw Alabalığı:§r Karlı ovalar, karlı tayga ve buz sivri uçları gibi karlı biyomlarda bulunan bu ısırıklardır.",
+    "",
+    "Yalnızca \"Y = 50\"nin üzerinde ikisinden birini yakalayabilirsiniz."
+  ],
+  "icon": "starcatcher:frostjaw_trout",
+  "x": 4,
+  "y": 9,
+  "deps": {
+    "all": [
+      "fishing/freshwater_angling"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:frostjaw_trout",
+      "type": "item"
+    },
+    {
+      "item": "starcatcher:sandtail",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "starcatcher_delight:cactifish_stew",
+      "type": "item"
+    },
+    {
+      "item": "minecraft:blue_ice",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:cactus",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 200
+    }
+  ],
+  "shape": "rsquare"
+}

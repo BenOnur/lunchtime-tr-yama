@@ -1,0 +1,33 @@
+{
+  "title": "Beni Elmaslarla Koruyun",
+  "description": [
+    "Nether kaleleri, derin mağaralar ve Cataclysm zindanları gerçekten çok sert vurabilir.",
+    "",
+    "Eksiksiz bir §bDiamond Armor§r seti, işler zorlaştığında hayatta kalmanıza yardımcı olacaktır. Nether'a gitmeden veya yerin derinliklerindeki patronlarla savaşmadan önce bir tane yapmak iyi bir fikirdir."
+  ],
+  "icon": "minecraft:diamond_chestplate{Damage:0}",
+  "x": 12,
+  "y": 1,
+  "deps": {
+    "all": [
+      "start_here/diamonds"
+    ]
+  },
+  "tasks": [
+    {
+      "advancement": "minecraft:story/shiny_gear",
+      "type": "advancement"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:golden_apple",
+      "type": "item"
+    },
+    {
+      "points": 150,
+      "type": "xp"
+    }
+  ],
+  "shape": "rsquare"
+}

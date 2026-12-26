@@ -1,0 +1,37 @@
+{
+  "title": "Demir Cephanelik",
+  "description": [
+    "Simply Swords, kil, katana, meç, mızrak, tırpan ve daha fazlası gibi on beş çeşit demir silah ekler. Uzun bir kılıçla başlayın, ardından dövüşme tarzınıza hangisi uygunsa onu deneyin.",
+    "",
+    "İşler: Simply Swords demir silahlarının Blacksmith 5'e ihtiyacı var."
+  ],
+  "icon": "simplyswords:iron_longsword{Damage:0}",
+  "x": 3,
+  "y": 4,
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "simplyswords:iron_longsword",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:flint",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "item": "minecraft:iron_nugget",
+      "type": "item",
+      "count": 8
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "size": 1.5,
+  "shape": "hexagon"
+}

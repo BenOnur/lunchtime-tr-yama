@@ -1,0 +1,36 @@
+{
+  "title": "Av Yayı",
+  "description": [
+    "Creeper'ları ve iskelet okçuları sizden uzak tutmak için iyi bir yay şarttır.",
+    "",
+    "Bir yay ve bol miktarda ok yapın, böylece yaklaşmadan önce düşmanları zayıflatabilirsiniz."
+  ],
+  "icon": "minecraft:bow{Damage:0}",
+  "x": 1,
+  "y": 17,
+  "tasks": [
+    {
+      "match_components": "none",
+      "item": "minecraft:bow",
+      "components": "{Damage:0}",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:arrow",
+      "type": "item",
+      "count": 24
+    },
+    {
+      "item": "minecraft:feather",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

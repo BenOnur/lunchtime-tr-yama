@@ -1,0 +1,43 @@
+{
+  "title": "Tren Kapıları",
+  "description": [
+    "Treniniz istasyonlara vardığında ve istasyonlardan ayrıldığında tren kapıları kendiliğinden açılıp kapanır.",
+    "",
+    "Tren hızlı giderken yolcuları güvende tutmak için bunları yolcu vagonlarınıza koyun."
+  ],
+  "icon": "create:train_door",
+  "x": 9.5,
+  "y": 26,
+  "deps": {
+    "all": [
+      "create/locomotives_and_trains"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "create:train_door",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "create:train_trapdoor",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "item": "create:railway_casing",
+      "type": "item",
+      "count": 2
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "optional": true,
+  "shape": "rsquare",
+  "tags": [
+    "optional"
+  ]
+}

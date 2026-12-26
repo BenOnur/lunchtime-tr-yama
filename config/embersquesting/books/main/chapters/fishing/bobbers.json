@@ -1,0 +1,52 @@
+{
+  "title": "Bobber'lar",
+  "description": [
+    "Bobber'lar hattınızın davranış şeklini değiştirir. Sabit Bobber, sersemletici mini oyunu çok daha bağışlayıcı hale getirir.",
+    "",
+    "Diğer bobber'lar kendi yöntemleriyle çalışırlar:",
+    "• §6Bulut Bobber:§r Yer çekimini göz ardı eder.",
+    "• §6Parlayan ve Damla Taşlı Bobber'ler:§r Bunlar kendi tatlı noktalarını ekler.",
+    "• §6Slimey Bobber:§r Kaçan balığı bir kez geri sektirir.",
+    "",
+    "Fisherman 35'teki Slimey Bobber gibi bazı bobber'lar seviyeniz arttıkça kilidi açılır.",
+    "",
+    "İşler: Steady Bobber'ın Balıkçı 10'a ihtiyacı var. Bu işi yapan biri bunu sizin için de yapabilir.",
+    {
+      "type": "item",
+      "items": [
+        "starcatcher:cloud_bobber",
+        "starcatcher:glowing_bobber",
+        "starcatcher:slimey_bobber",
+        "starcatcher:dripstone_bobber"
+      ],
+      "size": 24,
+      "align": "center"
+    }
+  ],
+  "icon": "starcatcher:steady_bobber",
+  "x": 9,
+  "y": 5,
+  "deps": {
+    "all": [
+      "fishing/starcatcher_rod"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "starcatcher:steady_bobber",
+      "type": "item"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:feather",
+      "type": "item",
+      "count": 4
+    },
+    {
+      "type": "xp",
+      "points": 100
+    }
+  ],
+  "shape": "rsquare"
+}

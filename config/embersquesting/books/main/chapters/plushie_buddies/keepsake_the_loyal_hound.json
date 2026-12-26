@@ -1,0 +1,35 @@
+{
+  "title": "§6Hatıra: Sadık Tazı§r",
+  "description": [
+    "Buradan Başlayın: Ufuk Bekliyor'u bitirdiğinizde bunu alacaksınız.",
+    "Buradan Başlayın'ı tamamladınız ve maceranıza başladınız. Her büyük maceracının en başından beri yanında sadık bir yavruya ihtiyacı vardır.",
+    "",
+    "§dKeepsake Ödülü§r: Tek seferlik bölüm koleksiyonu."
+  ],
+  "icon": "plushie_buddies:plushie_wolf",
+  "x": 6,
+  "y": 3,
+  "deps": {
+    "all": [
+      "start_here/the_horizon_awaits"
+    ]
+  },
+  "tasks": [
+    {
+      "type": "checkmark",
+      "title": "Claim Keepsake"
+    }
+  ],
+  "rewards": [
+    {
+      "item": "plushie_buddies:plushie_wolf",
+      "type": "item"
+    },
+    {
+      "points": 200,
+      "type": "xp"
+    }
+  ],
+  "size": 1.25,
+  "shape": "hexagon"
+}
