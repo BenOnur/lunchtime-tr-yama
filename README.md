@@ -1,36 +1,19 @@
 ﻿# 🌿 Lunchtime: Cozy Create and Cooking (v2.7.2) — Türkçe Yama
 
-**Minecraft 1.20.1 (Forge)** için hazırlanan **Lunchtime: Cozy Create and Cooking** mod paketinin kapsamlı Türkçe çeviri paketidir.
+**Minecraft 1.20.1 (Forge)** için hazırlanan **Lunchtime: Cozy Create and Cooking** mod paketinin açık kaynaklı Türkçe çeviri paketidir.
+
+> **Not:** Bu depodaki çeviriler **yapay zeka desteğiyle** hazırlanmıştır. Hatalı, devrik veya eksik bir ifade görürseniz Issue veya Pull Request açarak katkıda bulunabilirsiniz.
 
 ---
 
-## ✨ Çevrilen İçerikler
+## ✨ Neler Çevrildi? *(70+ Mod)*
 
-### 📜 Görevler, Rehberler ve Meslekler
-- **Ember's Questing (`K` Görev Kitabı):** Tüm görev başlıkları, açıklamaları ve arayüzü *(4.390+ satır)*
-- **Lunchtime Jobs (`J` Meslekler Menüsü):** Meslekler, seviye ilerlemeleri, yetenek ve ödül açıklamaları *(358 arayüz + 426 ödül metni)*
-- **Miso's Guide (`Y` / `/miso`):** Oyun içi yoldaş konuşmaları, rehber sayfaları ve ipuçları
-- **Field Guide:** Canavar, bitki ve keşif rehberi *(336 satır)*
-
-### 🍲 Yemek, Tarım ve Zanaat
-- **Lunchtime's Little Cookbook:** Yemek tarifi kitabı arayüzü ve tarif açıklamaları *(137 satır)*
-- **Spice of Life: Carrot Edition (`solcarrot`):** Yemek çeşitliliği ve ekstra kalp açıklamaları *(59 satır)*
-- **Create + Central Kitchen + Enchantment Industry:** Yeni gelen mekanik, mutfak ve büyü eklentisi metinleri *(452 yeni/eksik satır)*
-- **Tom's Simple Storage:** Depolama terminali ve filtre arayüzü *(141 satır)*
-
-### 🗡️ Macera, Ekipman ve Yaşam Kalitesi
-- **Relics, Artifacts & Curios:** Tüm aksesuarlar, kalıntılar, araştırma ekranı ve yuva etiketleri *(717 satır)*
-- **Simply Swords:** Özel silahlar, rünler ve tablet açıklamaları *(2.267 satır)*
-- **Starcatcher & Starcatcher Delight:** Balıkçılık sistemi, balıklar, oltalar ve yemler *(2.201 satır)*
-- **Icy's Better Horses:** At mekanikleri, ekipmanlar ve arayüz *(1.105 satır)*
-- **Butchery:** Kasaplık tezgahları, et türleri ve aletler *(890 satır)*
-
-### 💬 Arayüz, Harita ve İpuçları
-- **Item Descriptions:** Envanterdeki eşyaların üzerine gelince çıkan tüm açıklamalar *(1.545 satır)*
-- **Jade:** Blok/canlı üst bilgi kutusu *(282 satır)*
-- **Tips:** Yükleme ekranı ipuçları *(93 satır)*
-- **Ember's Atlas & Teams and Claims:** Harita/Atlas *(748 satır)* ve Takım/Arazi sahiplenme *(1.110 satır)*
-- **JEI:** Eksik tarif arama ve ayar metinleri *(544 satır)*
+- **Görevler, Rehberler ve Meslekler:** `Ember's Questing` (`K` görev kitabı + arayüzü), `Lunchtime Jobs` (`J` meslekler + ödül açıklamaları), `Miso's Guide`, `Field Guide`, `Patchouli`
+- **Yemek, Tarım ve İçecek:** `Lunchtime's Little Cookbook`, `Farmer's Delight`, `Delightful`, `Croptopia`, `Farm & Charm`, `Bakery`, `Brewery`, `Vinery`, `Meadow`, `Brewin' And Chewin'`, `HerbalBrews`, `Beachparty`, `Pizza Delight`, `Youkai's Feasts`, `Kaleidoscope` serisi (`Cookery`, `Grilling`, `Chinese Food`, `Tavern`, `Dim Wine`, `End`, `Nether`, `World Liquor`), `Spice of Life: Carrot Edition`
+- **Create, Depolama & Ekonomi:** `Create`, `Create Central Kitchen`, `Create Enchantment Industry`, `Create Confectionery`, `Create Lazy Tick`, `Create Schematic Checker`, `Create Gunsmithing`, `Create Numismatics`, `Steam_Rails`, `Create Railways Navigator`, `Pantographs & Wires`, `Tom's Simple Storage`
+- **Macera, Ekipman & Canlılar:** `Relics`, `Artifacts`, `Curios`, `Simply Swords`, `Too Many Bows`, `NTGL`, `Starcatcher` & `Starcatcher Delight`, `Icy's Better Horses`, `Butchery`, `Easy Mob Farm`, `End Remastered`, `Naturalist`, `Species`, `Faunify`, `Critters & Companions`, `More Villagers`, `Exposure`, `Pooltable`, `Plushie Buddies`
+- **Yapı, Biyom & Atmosfer:** `Quark`, `Regions Unexplored`, `BetterEnd`, `BetterNether`, `Yung's Cave Biomes`, `Spelunkery` & `Spelunkery Plus`, `Supplementaries`, `Dusty Decorations`, `Cozy Home`, `Building But Better`, `Deck the Fir`, `Gentle Seasons`, `Atmospherics`, `Alex's Caves`, `Weavers Paradise`
+- **Arayüz, Harita & Büyüler:** `Item Descriptions`, `Jade`, `Tips`, `JEI`, `JEED`, `JER`, `Advanced Loot Info`, `ClientSort`, `Effortless Building`, `Immersive Overlays`, `Ember's Atlas`, `Ember's Teams and Claims` ve **12 moddaki 220 büyü adı/açıklaması** (`Enchantment Descriptions` dahil)
 
 ---
 
@@ -47,7 +30,17 @@
 
 ## 🖥️ Sunucu Sahipleri İçin Not
 
-Çok oyunculu sunucularda **`K` Görev Kitabı** ve **`J` Meslek Ödülleri** metinleri sunucudan okunur:
-- **Görev Kitabı:** `Lunchtime-TR-Yama.zip` içindeki `config/embersquesting/books/main/` klasörünü sunucunun `config/embersquesting/books/` dizinine koyun.
-- **Meslek Ödülleri:** Release sayfasındaki **`lunchtimejobs_tr_datapack.zip`** dosyasını sunucunun `world/datapacks/` klasörüne atıp sunucuyu yeniden başlatın (veya `/reload` yazın).
-- Diğer tüm çeviriler `Lunchtime-TR-Kaynak-Paketi.zip` üzerinden istemci tarafında çalışır; sunucuya yüklenmesi gerekmez.
+Çok oyunculu sunucularda **`K` Görev Kitabı**, **`J` Meslek Ödülleri** ve **Miso rehber konuşmaları** sunucudan okunur:
+- **Görev Kitabı:** `config/embersquesting/books/main/` klasörünü sunucunun aynı dizinine koyun.
+- **Miso Rehberi:** `config/misos_guide/guidepacks/lunchtime/` (`triggers.json`, `pages.json`, `chat_messages.json`) dosyalarını sunucunun aynı dizinine koyun.
+- **Meslek Ödülleri:** Release sayfasındaki **`lunchtimejobs_tr_datapack.zip`** dosyasını sunucunun `world/datapacks/` klasörüne atıp sunucuyu yeniden başlatın.
+- Diğer tüm çeviriler `Lunchtime-TR-Kaynak-Paketi.zip` üzerinden istemci tarafında çalışır.
+
+---
+
+## 📂 Depo Yapısı (Açık Kaynak)
+
+Tüm çeviri dosyaları düz metin `.json` olarak doğrudan bu repoda incelenebilir:
+- `resourcepack/` — İstemci kaynak paketinin açık hâli (`assets/*/lang/tr_tr.json`)
+- `config/` — `Ember's Questing` ve `Miso's Guide` çeviri JSON'ları
+- `datapack/lunchtimejobs_tr/` — Sunucu taraflı meslek ödülleri datapack'i
