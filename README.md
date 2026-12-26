@@ -14,6 +14,7 @@
 - **Macera, Ekipman & Canlılar:** `Relics`, `Artifacts`, `Curios`, `Simply Swords`, `Too Many Bows`, `NTGL`, `Starcatcher` & `Starcatcher Delight`, `Icy's Better Horses`, `Butchery`, `Easy Mob Farm`, `End Remastered`, `Naturalist`, `Species`, `Faunify`, `Critters & Companions`, `More Villagers`, `Exposure`, `Pooltable`, `Plushie Buddies`
 - **Yapı, Biyom & Atmosfer:** `Quark`, `Regions Unexplored`, `BetterEnd`, `BetterNether`, `Yung's Cave Biomes`, `Spelunkery` & `Spelunkery Plus`, `Supplementaries`, `Dusty Decorations`, `Cozy Home`, `Building But Better`, `Deck the Fir`, `Gentle Seasons`, `Atmospherics`, `Alex's Caves`, `Weavers Paradise`
 - **Arayüz, Harita & Büyüler:** `Item Descriptions`, `Jade`, `Tips`, `JEI`, `JEED`, `JER`, `Advanced Loot Info`, `ClientSort`, `Effortless Building`, `Immersive Overlays`, `Ember's Atlas`, `Ember's Teams and Claims` ve **12 moddaki 220 büyü adı/açıklaması** (`Enchantment Descriptions` dahil)
+- **Ayarlar & Görsel Efektler:** `Entity Texture Features`, `Entity Model Features`, `Fzzy Config`, `Particular`, `OK Zoomer`, `ModernFix`, `Punchy Moves`
 
 ---
 
