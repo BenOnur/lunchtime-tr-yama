@@ -1,0 +1,30 @@
+{
+  "name": "Temel Bilgiler",
+  "icon": "weaversparadise:mortar_and_pestle",
+  "category": "weaversparadise:dyemaking",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:dyemaking_table_recipe",
+      "title": "Temel Bilgiler",
+      "text": "Boyalarla çalışmaya başlamak için bir Boya Yapım Masası üretmeniz ve 2 Cam Şişe edinmeniz gerekir."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:pestle_recipe",
+      "recipe2": "weaversparadise:mortar_and_pestle_recipe"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Temel Şişelenmiş Boya yalnızca üç malzemeden yapılır: bir Su Şişesi, boş bir Cam Şişe ve herhangi bir boya veya pigment. Daha özelleşmiş boyalar üretmek için, üretim sırasında $(l:weaversparadise:dyemaking/dye_types)Boya Türünü$() belirleyen bir Boya Çekirdeği ekleyin."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "weaversparadise:dye_core",
+      "title": "Çift Renkler",
+      "anchor": "double_dye",
+      "text": "Bazı Boya Türleri ikincil bir renk gerektirir. Eklemek için Şişelenmiş Boyayı tekrar Boya Yapım Masasındaki Su Şişesi yuvasına yerleştirin, ardından tarifi tamamlamak için ikinci boyaları ekleyin."
+    }
+  ]
+}

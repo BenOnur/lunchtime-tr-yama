@@ -1,0 +1,27 @@
+{
+  "name": "Kumaş İşleme",
+  "icon": "weaversparadise:clothcrafting_station_block",
+  "category": "weaversparadise:getting_started",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:clothcrafting_table_recipe",
+      "text": "Kumaş İşleme İstasyonu, makaraları belirli kumaş türlerine işlemek için gereklidir. Bu üretim istasyonu becerini ölçen bir mini oyun kullanır; ne kadar iyi performans gösterirsen o kadar $(l:weaversparadise:getting_started/clothcrafting#quality)$(bold)kaliteli$() kumaş elde edersin!"
+    },
+    {
+      "type": "patchouli:image",
+      "title": "Mini Oyun",
+      "images": [
+        "weaversparadise:textures/patchouli/clothcrafting_preview.png"
+      ],
+      "text": "Mini oyunun kendisi :D"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Kalite",
+      "anchor": "quality",
+      "text": "Kumaş kalitesi yalnızca ondan üretilen giysinin ne kadar dayanıklı olacağını etkiler. Temel eşya dayanıklılığı 100'dür; malzeme türleri şu şekilde ek dayanıklılık alır:$(br)$(bold)Pamuk$() - yarım yıldız başına 20 dayanıklılık$(br)$(bold)İpek$() - yarım yıldız başına 15 dayanıklılık$(br)$(bold)Yün$() - yarım yıldız başına 25 dayanıklılık$(br)$(bold)Kot$() - yarım yıldız başına 25 dayanıklılık"
+    }
+  ]
+}

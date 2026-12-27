@@ -1,0 +1,28 @@
+{
+  "name": "Tasma Kolye",
+  "icon": "weaversparadise:choker",
+  "category": "weaversparadise:clothing_items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Curio yuvası: Kolye$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Büyüler",
+      "text": "$(br)$(#FF5555)$(bold)> Kaybolma Laneti$()$(br)$(#FF5555)$(bold)> Bağlanma Laneti$()$(br)$(#FF55FF)$(bold)> Kırılmazlık I-V$()$(br)$(#FF55FF)$(bold)> Tamir$()$(br)$(#FF55FF)$(bold)> Nefes Egzersizi I-III - su altındayken +%50'ye kadar ek oksijen sağlar$()"
+    },
+    {
+      "type": "weaversparadise:double_sided_clothing_list",
+      "name": "Tasma Kolye",
+      "entity": "minecraft:item{Item:{id:\"weaversparadise:choker\", Count:1b}}",
+      "scale": 2,
+      "offset": -0.5
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:choker_recipe",
+      "text": "Bu tarifteki eşya, Taş Kesiciye deri koyularak elde edilir"
+    }
+  ]
+}

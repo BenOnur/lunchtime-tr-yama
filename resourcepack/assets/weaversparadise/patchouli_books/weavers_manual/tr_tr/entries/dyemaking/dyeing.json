@@ -1,0 +1,20 @@
+{
+  "name": "Boyama",
+  "icon": "weaversparadise:dyeing_barrel_block",
+  "category": "weaversparadise:dyemaking",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "title": "Boyama",
+      "recipe": "weaversparadise:dyeing_barrel_recipe",
+      "text": "Herhangi bir eşyayı boyamak o kadar basit değildir; bunun için bir Boyama Fıçısı üretmeniz gerekir. Bazı eşyalar yalnızca tek bir Şişelenmiş Boya kabul ederken, birden fazla parçaya sahip olanlar iki tane kabul edebilir. Şablonlar, tek bir eşyada/tarafta 2 ayrı boya kullanmanızı sağlar."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Şablonlar",
+      "item": "weaversparadise:base_stencil,weaversparadise:half_stencil,weaversparadise:checkers_stencil,weaversparadise:checkers_small_stencil,weaversparadise:lines_vertical_stencil,weaversparadise:lines_small_stencil,weaversparadise:lines_big_stencil,weaversparadise:cross_stencil,weaversparadise:paws_stencil,weaversparadise:star_stencil,weaversparadise:dirt_stencil,weaversparadise:flower_stencil",
+      "text": "Şablonlar, kıyafetlerinizi daha da fazla özelleştirmenin bir yoludur! Taş Kesiciye temel şablon konularak üretilirler."
+    }
+  ]
+}

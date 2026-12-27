@@ -1,0 +1,52 @@
+{
+  "name": "Gömlekler",
+  "icon": "weaversparadise:shirt_cotton",
+  "category": "weaversparadise:clothing_items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Curio yuvası: Üst Giyim$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Büyüler",
+      "text": "$(br)$(#FF5555)$(bold)> Kaybolma Laneti$()$(br)$(#FF5555)$(bold)> Bağlanma Laneti$()$(br)$(#FF55FF)$(bold)> Kırılmazlık I-V$()$(br)$(#FF55FF)$(bold)> Tamir$()$(br2)$(bold)Pamuk:$()$(br)$(#FF55FF)$(bold)> Yumuşak ve Rahat I-V - yanma süresinde %10'a kadar azalma$(bold)$()$(br2)$(bold)İpek:$()$(br)$(#FF55FF)$(bold)> Zarif I-V - suda hareket verimliliğinde %10'a kadar artış$()"
+    },
+    {
+      "type": "weaversparadise:single_sided_clothing_list",
+      "name": "Pamuklu Gömlek",
+      "entity": "minecraft:item{Item:{id:\"weaversparadise:shirt_cotton\", Count:1b}}",
+      "scale": 1.5,
+      "offset": -0.25
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:shirt_cotton_recipe",
+      "text": "Bu tarifte 2 gelişmiş malzeme kullanılır: $(l:weaversparadise:getting_started/advanced_materials#cotton_base)Üst Giyim Tabanı$() ve $(l:weaversparadise:getting_started/advanced_materials#cotton_sleeves)Kollar$()"
+    },
+    {
+      "type": "weaversparadise:single_sided_clothing_list",
+      "name": "İpek Gömlek",
+      "entity": "minecraft:item{Item:{id:\"weaversparadise:shirt_silk\", Count:1b}}",
+      "scale": 1.5,
+      "offset": -0.25
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:shirt_silk_recipe",
+      "text": "Bu tarifte 2 gelişmiş malzeme kullanılır: $(l:weaversparadise:getting_started/advanced_materials#silk_base)Üst Giyim Tabanı$() ve $(l:weaversparadise:getting_started/advanced_materials#silk_sleeves)Kollar$()"
+    },
+    {
+      "type": "weaversparadise:single_sided_clothing_list",
+      "name": "Yün Kazak",
+      "entity": "minecraft:item{Item:{id:\"weaversparadise:sweater_wool\", Count:1b}}",
+      "scale": 1.5,
+      "offset": -0.25
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:sweater_wool_recipe",
+      "text": "Bu tarifte 2 gelişmiş malzeme kullanılır: $(l:weaversparadise:getting_started/advanced_materials#wool_base)Üst Giyim Tabanı$() ve $(l:weaversparadise:getting_started/advanced_materials#wool_sleeves)Kollar$()"
+    }
+  ]
+}

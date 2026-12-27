@@ -1,0 +1,49 @@
+{
+  "name": "El Isıtıcıları",
+  "icon": "weaversparadise:hand_warmers_cotton",
+  "category": "weaversparadise:clothing_items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Curio yuvası: Eldiven$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Büyüler",
+      "text": "$(br)$(#FF5555)$(bold)> Kaybolma Laneti$()$(br)$(#FF5555)$(bold)> Bağlanma Laneti$()$(br)$(#FF55FF)$(bold)> Kırılmazlık I-V$()$(br)$(#FF55FF)$(bold)> Tamir$()$(br2)$(bold)Pamuk:$()$(br)$(#FF55FF)$(bold)> Vampirizm I-V - varlıklara vurduğunuzda verilen hasarın %33,3'üne kadar iyileşmenizi sağlar$(bold)$()$(br2)$(bold)İpek:$()$(br)$(#FF55FF)$(bold)> Zarif I-V - su altında +%10'a kadar kazma hızı$()$(br2)$(bold)Yün:$()$(br)$(#FF55FF)$(bold)Ses Bastırıcı - blokları kırarken, kullanırken veya açarken sculk sensörü algılamasını devre dışı bırakır.$()"
+    },
+    {
+      "type": "weaversparadise:double_sided_clothing_list",
+      "name": "Pamuk El Isıtıcıları",
+      "entity": "minecraft:item{Item:{id:\"weaversparadise:hand_warmers_cotton\", Count:1b}}",
+      "scale": 2,
+      "offset": -0.2
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:hand_warmers_cotton_recipe"
+    },
+    {
+      "type": "weaversparadise:double_sided_clothing_list",
+      "name": "İpek El Isıtıcıları",
+      "entity": "minecraft:item{Item:{id:\"weaversparadise:hand_warmers_silk\", Count:1b}}",
+      "scale": 2,
+      "offset": -0.2
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:hand_warmers_silk_recipe"
+    },
+    {
+      "type": "weaversparadise:double_sided_clothing_list",
+      "name": "Yün El Isıtıcıları",
+      "entity": "minecraft:item{Item:{id:\"weaversparadise:hand_warmers_wool\", Count:1b}}",
+      "scale": 2,
+      "offset": -0.2
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:hand_warmers_wool_recipe"
+    }
+  ]
+}

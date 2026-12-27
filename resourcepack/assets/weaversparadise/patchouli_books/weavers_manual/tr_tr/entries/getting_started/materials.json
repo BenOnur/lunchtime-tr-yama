@@ -1,0 +1,52 @@
+{
+  "name": "Malzemeler",
+  "icon": "weaversparadise:cotton_boll",
+  "category": "weaversparadise:getting_started",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Weavers Paradise kıyafet yapımıyla ilgili bir moddur, ancak ilginç kısımlara geçmeden önce biraz elimizi kirletmemiz gerekiyor. $(br2)Önce temel malzemeleri ve bunları daha sonra kullanmak üzere nasıl işleyeceğimizi öğrenelim"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:spinning_jenny_recipe",
+      "text": "Spinning Jenny, ham maddeleri makaralara işlemek için gereken bir üretim istasyonudur."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Pamuk",
+      "item": "weaversparadise:raw_cotton",
+      "text": "4x $(l:weaversparadise:getting_started/plants#cotton)Ham Pamuk$(/l) ile üretilir. Ortalama özelliklere sahiptir ve elde etmesi en kolay malzemedir."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Yün",
+      "item": "tag:minecraft:wool",
+      "text": "Herhangi bir Yünden 1x ile üretilir. Tüm malzemeler arasında en yüksek dayanıklılığa sahiptir."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "İpek",
+      "item": "minecraft:string",
+      "text": "5x İp ile üretilir. En düşük dayanıklılığa sahiptir."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Kot",
+      "item": "weaversparadise:jeans_spool",
+      "text": "4x Pamuk Makarası ile üretilir. Ortalama özelliklere sahiptir."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Sıcaklık",
+      "flag": "|mod:cold_sweat,mod:legendarysurvivaloverhaul",
+      "text": "Weavers Paradise bazı sıcaklık modlarını da destekler. Şu anda:$(br)$(bold)> Cold Sweat$(br)$(bold)> Legendary Survival Overhaul"
+    },
+    {
+      "type": "patchouli:text",
+      "flag": "|mod:cold_sweat,mod:legendarysurvivaloverhaul",
+      "text": "Malzemelere şu özellikleri ekler:$(br)$(bold)Pamuk$() - hem sıcağa hem soğuğa karşı ortalama koruma$(br)$(bold)İpek$() - sıcağa karşı koruma$(br)$(bold)Yün$() - soğuğa karşı koruma"
+    }
+  ]
+}

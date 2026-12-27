@@ -1,0 +1,19 @@
+{
+  "name": "Peluşlar!",
+  "icon": "weaversparadise:player_plushie",
+  "category": "weaversparadise:interesting_stuff",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Peluşlar!",
+      "item": "weaversparadise:player_plushie",
+      "text": "Dünyadaki bazı sandıklarda Oyuncu Peluşları bulunabilir!$(br)Bu peluşun görünümünü değiştirmek için Oyuncu Peluşu Yeniden Adlandırma Jetonu'nu örste istediğiniz oyuncu adıyla yeniden adlandırıp çalışma masasında birleştirmeniz gerekir."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Tarifler",
+      "recipe": "weaversparadise:player_plushie_rename_token_recipe",
+      "recipe2": "weaversparadise:plushie_renaming_recipe"
+    }
+  ]
+}

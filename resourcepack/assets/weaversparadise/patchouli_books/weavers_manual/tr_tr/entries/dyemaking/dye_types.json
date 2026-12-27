@@ -1,0 +1,156 @@
+{
+  "name": "Boya Türleri",
+  "icon": "weaversparadise:dye_core",
+  "category": "weaversparadise:dyemaking",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Sadece renk kullanmaktan sıkıldınız mı? Öyleyse Boya Türleri tam size göre! Çoğu, eşya görünümünü tamamen değiştirir ve bu girdi bunların çoğunu açıklar.$(br2)Bazı Boya Türleri $(l:weaversparadise:dyemaking/learning_the_basics#double_dye)ikincil renkler$() kullanır."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Varsayılan",
+      "item": "weaversparadise:dye_core",
+      "text": "Varsayılan görünüm, yalnızca tek renk kullanır. En temel hâlidir, hiçbir şey gerektirmez."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Onur",
+      "item": "weaversparadise:flag_agender,weaversparadise:flag_aroace,weaversparadise:flag_aromantic,weaversparadise:flag_asexual,weaversparadise:flag_bisexual,weaversparadise:flag_demiboy,weaversparadise:flag_demigender,weaversparadise:flag_demigirl,weaversparadise:flag_gay,weaversparadise:flag_genderfluid,weaversparadise:flag_genderqueer,weaversparadise:flag_intersex,weaversparadise:flag_lesbian,weaversparadise:flag_nonbinary,weaversparadise:flag_pansexual,weaversparadise:flag_pride,weaversparadise:flag_trans",
+      "text": "$(bold)Çift renk:$() Hayır$(br2)Varsayılan doku üzerine onur bayrağı maskesi uygular."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Kızıltaş",
+      "item": "minecraft:redstone",
+      "text": "$(bold)Çift renk:$() Hayır$(br2)Rengini belirleyen 0-15 arası güce sahiptir (#640000-#FF0000). Verilen renkleri kullanamaz, yalnızca kırmızı olabilir."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Işıktaşı",
+      "item": "minecraft:glowstone_dust",
+      "text": "$(bold)Çift renk:$() Hayır$(br2)Verilen rengi kullanır ancak her zaman maksimum ışık düzeyine sahip olduğu için karanlıkta parlar."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Lamba",
+      "item": "minecraft:redstone_lamp",
+      "text": "$(bold)Çift renk:$() Hayır$(br2)Işıktaşına benzer çalışır ancak gücü kızıltaşla ayarlanabilir. Kızıltaş Boya Çekirdeğine ışıktaşı veya Işıktaşı Boya Çekirdeğine kızıltaş uygulanarak üretilir."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Sculk",
+      "item": "minecraft:sculk",
+      "text": "$(bold)Çift renk:$() Hayır$(br2)Verilen renkleri kullanamaz. Oyuncunun yakınında sesler tetiklendiğinde titreşir."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Renkli Sculk",
+      "item": "minecraft:echo_shard",
+      "text": "$(bold)Çift renk:$() Evet$(br2)Verilen renkleri kullanır. Sculk ile aynı şekilde çalışır."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Açlık",
+      "item": "minecraft:rotten_flesh",
+      "text": "$(bold)Çift renk:$() Evet$(br2)İlk renkten ikinci renge geçiş yaparak oyuncunun ne kadar aç olduğunu göstermek için verilen renkleri kullanır."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Can",
+      "item": "minecraft:glistering_melon_slice",
+      "text": "$(bold)Çift renk:$() Evet$(br2)İlk renkten ikinci renge geçiş yaparak varlığın ne kadar canı olduğunu göstermek için verilen renkleri kullanır."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Günün Saati",
+      "item": "minecraft:sunflower",
+      "text": "$(bold)Çift renk:$() Hayır$(br2)Verilen renkleri kullanamaz. Günün hangi saati olduğunu göstermek için renkler arasında geçiş yapar."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Renkli Günün Saati",
+      "item": "minecraft:clock",
+      "text": "$(bold)Çift renk:$() Evet$(br2)Verilen renkleri kullanır. Günün hangi saati olduğunu göstermek için renkler arasında geçiş yapar."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Gökkuşağı",
+      "item": "weaversparadise:chromatic_bloom_fruit",
+      "text": "$(bold)Çift renk:$() Hayır$(br2)Verilen renkleri kullanamaz. Zamanla renkleri kaydırarak RGB efekti verir."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Biyom",
+      "item": "minecraft:moss_block",
+      "text": "$(bold)Çift renk:$() Hayır$(br2)Verilen renkleri kullanamaz. Bitki örtüsü renklerini kullanır."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Ender",
+      "item": "minecraft:ender_eye",
+      "text": "$(bold)Çift renk:$() Hayır$(br2)Verilen renkleri kullanamaz. End Portalı ile aynı şekilde görünür."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Hız",
+      "item": "minecraft:sugar",
+      "text": "$(bold)Çift renk:$() Evet$(br2)Verilen renkleri kullanır. Hıza göre ilk renkten ikinci renge geçiş yapar."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Yükseklik (Katman Kayası)",
+      "item": "minecraft:phantom_membrane",
+      "text": "$(bold)Çift renk:$() Evet$(br2)Verilen renkleri kullanır. Katman kayasına olan uzaklığa göre ilk renkten ikinci renge geçiş yapar."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Yükseklik (Deniz)",
+      "item": "minecraft:prismarine_crystals",
+      "text": "$(bold)Çift renk:$() Evet$(br2)Verilen renkleri kullanır. Deniz seviyesine (genellikle y:63) olan uzaklığa göre ilk renkten ikinci renge geçiş yapar."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Görünmez",
+      "item": "minecraft:air",
+      "text": "$(bold)Çift renk:$() Hayır$(br2)Verilen renkleri kullanamaz. Hiçbir şey göstermez."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Parazit",
+      "item": "minecraft:powder_snow_bucket",
+      "text": "$(bold)Çift renk:$() Hayır$(br2)Verilen renkleri kullanamaz. Parazit gürültüsü olarak görünür."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Kristal",
+      "item": "minecraft:amethyst_shard",
+      "text": "$(bold)Çift renk:$() Hayır$(br2)Verilen renkleri kullanır. İşleyici, Voronoi Gürültüsü kullanarak pikselleri kaydırır."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Negatif",
+      "item": "minecraft:barrier",
+      "text": "$(bold)Çift renk:$() Hayır$(br2)Verilen renkleri kullanır. Işıktan sonra negatif efekti uygular."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Gerçek Negatif",
+      "item": "minecraft:barrier",
+      "text": "$(bold)Çift renk:$() Hayır$(br2)Verilen renkleri kullanır. Işıktan önce negatif efekti uygular."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Nebula",
+      "item": "minecraft:dragon_breath",
+      "text": "$(bold)Çift renk:$() Hayır$(br2)Verilen renkleri kullanamaz. Mor nebula olarak görünür."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Polikromatik",
+      "item": "weaversparadise:chromatic_dust",
+      "text": "$(bold)Çift renk:$() Hayır$(br2)Verilen renkleri kullanır. Kamera açısı ve konumuna göre renk tonu kaymasını belirler."
+    }
+  ]
+}

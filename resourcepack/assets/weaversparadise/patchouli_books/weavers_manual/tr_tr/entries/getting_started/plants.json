@@ -1,0 +1,31 @@
+{
+  "name": "Bitkiler",
+  "icon": "weaversparadise:wild_cotton",
+  "category": "weaversparadise:getting_started",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Weavers Paradise, her biri kendi amacına sahip birkaç yeni bitki ekler. Bazıları dokuma lifi sağlar, bazıları boya üretir, birkaçıysa başka yerden elde edilemeyen eşsiz kaynaklar içerir."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Yabani Pamuk",
+      "item": "weaversparadise:wild_cotton",
+      "text": "Yabani Pamuk dünyada doğal olarak yetişir. Kırdığınızda Pamuk Tohumu düşer; böylece kendi pamuk tarlanızı kurabilirsiniz.$(br2)$(t:Bu bloğu Deri Eldiven olmadan kırmak 1 puan hasar verir)$(#FF0000)Kendime not$(/t)"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Pamuk Bitkisi",
+      "item": "weaversparadise:cotton_seeds",
+      "text": "Pamuk Tohumları, Pamuk Bitkisi yetiştirmek için tarım arazisine ekilebilir. Olgunlaşan bitkiler Pamuk Kozası verir; bunlar iplik eğirmek üzere Ham Pamuğa işlenebilir.$(br2)$(t:Bu bloğu Deri Eldiven olmadan kırmak 1 puan hasar verir)$(#FF0000)Kendime not$(/t)",
+      "anchor": "cotton"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Kromatik Çiçek",
+      "item": "weaversparadise:chromatic_bloom",
+      "text": "Derin kayrak taşı katmanında chunk başına 1/16 şansla yetişen nadir bir çiçektir.$(br)Bu eşya, 2 farklı Boya Türü için 2 kez işlenebilir:$(li)Kromatik Çiçek Meyvesi (gökkuşağı)$(li)Kromatik Toz (çok renkli)"
+    }
+  ]
+}

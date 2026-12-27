@@ -1,0 +1,52 @@
+{
+  "name": "Pelerinler",
+  "icon": "weaversparadise:cotton_cape",
+  "category": "weaversparadise:clothing_items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Curio yuvası: Pelerin$(br)Standart pelerinlerin ve elitranın yerini alır"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Büyüler",
+      "text": "$(br)$(#FF5555)$(bold)> Kaybolma Laneti$()$(br)$(#FF5555)$(bold)> Bağlanma Laneti$()$(br)$(#FF55FF)$(bold)> Kırılmazlık I-V$()$(br)$(#FF55FF)$(bold)> Tamir$()"
+    },
+    {
+      "type": "weaversparadise:single_sided_clothing_list",
+      "name": "Pamuklu Pelerin",
+      "entity": "minecraft:item{Item:{id:\"weaversparadise:cotton_cape\", Count:1b}}",
+      "scale": 2,
+      "offset": -0.35
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:cape_cotton_recipe",
+      "text": ""
+    },
+    {
+      "type": "weaversparadise:single_sided_clothing_list",
+      "name": "İpek Pelerin",
+      "entity": "minecraft:item{Item:{id:\"weaversparadise:silk_cape\", Count:1b}}",
+      "scale": 2,
+      "offset": -0.35
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:cape_silk_recipe",
+      "text": ""
+    },
+    {
+      "type": "weaversparadise:single_sided_clothing_list",
+      "name": "Yün Pelerin",
+      "entity": "minecraft:item{Item:{id:\"weaversparadise:wool_cape\", Count:1b}}",
+      "scale": 2,
+      "offset": -0.35
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:cape_wool_recipe",
+      "text": ""
+    }
+  ]
+}

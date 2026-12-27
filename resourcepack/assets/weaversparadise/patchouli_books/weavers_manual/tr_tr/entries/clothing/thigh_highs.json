@@ -1,0 +1,49 @@
+{
+  "name": "Diz Üstü Çoraplar",
+  "icon": "weaversparadise:thigh_highs_cotton",
+  "category": "weaversparadise:clothing_items",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Curio yuvası: Bacak Giyimi$(br)"
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Büyüler",
+      "text": "$(br)$(#FF5555)$(bold)> Kaybolma Laneti$()$(br)$(#FF5555)$(bold)> Bağlanma Laneti$()$(br)$(#FF55FF)$(bold)> Kırılmazlık I-V$()$(br)$(#FF55FF)$(bold)> Tamir$()$(br2)$(bold)Pamuk:$()$(br)$(#FF55FF)$(bold)> Yumuşak ve Rahat I-V - +1.25 bloğa kadar güvenli düşüş mesafesi$(bold)$()$(br2)$(bold)İpek:$()$(br)$(#FF55FF)$(bold)> Su Yürüyüşü - su üzerinde yürüme yeteneği$()$(br2)$(bold)Yün:$()$(br)$(#FF55FF)$(bold)Ses Bastırma - yürürken, koşarken veya düşerken sculk sensörü algılamasını devre dışı bırakır.$()"
+    },
+    {
+      "type": "weaversparadise:double_sided_clothing_list",
+      "name": "Pamuklu Diz Üstü Çoraplar",
+      "entity": "minecraft:item{Item:{id:\"weaversparadise:thigh_highs_cotton\", Count:1b}}",
+      "scale": 2,
+      "offset": -0.25
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:thigh_highs_cotton_recipe"
+    },
+    {
+      "type": "weaversparadise:double_sided_clothing_list",
+      "name": "İpek Diz Üstü Çoraplar",
+      "entity": "minecraft:item{Item:{id:\"weaversparadise:thigh_highs_silk\", Count:1b}}",
+      "scale": 2,
+      "offset": -0.25
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:thigh_highs_silk_recipe"
+    },
+    {
+      "type": "weaversparadise:double_sided_clothing_list",
+      "name": "Yünlü Diz Üstü Çoraplar",
+      "entity": "minecraft:item{Item:{id:\"weaversparadise:thigh_highs_wool\", Count:1b}}",
+      "scale": 2,
+      "offset": -0.25
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "weaversparadise:thigh_highs_wool_recipe"
+    }
+  ]
+}
