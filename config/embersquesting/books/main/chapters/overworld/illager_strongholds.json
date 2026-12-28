@@ -3,7 +3,7 @@
   "description": [
     "Illager'lar ilerlemeniz için ihtiyaç duyacağınız bazı önemli eşyaları koruyor.",
     "",
-    "Raid a Pillager Outpost and loot the chest on the top floor for the §6Corrupted Eye§r. To get the §6Magical Eye§r, defeat an Evoker in a Woodland Mansion."
+    "Bir Yağmacı Karakolu'na baskın yap ve §6Yozlaşmış Göz§r için en üst kattaki sandığı yağmala. §6Büyülü Göz§r'ü almak için Orman Konağı'nda bir Evoker yen."
   ],
   "icon": "endrem:magical_eye{Damage:0}",
   "x": 11,

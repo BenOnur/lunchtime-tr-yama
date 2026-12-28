@@ -1,7 +1,7 @@
 {
   "title": "Yol Gösterici",
   "description": [
-    "Compasses unlock at 10 and return scrolls at 20. At §6Explorer 25§r you can craft your own §6Waystones§r, so you don't have to hunt for them in villages."
+    "Pusulalar 10'da, dönüş parşömenleri 20'de açılır. §6Kaşif 25§r'te kendi §6Waystone§r'larını üretebilirsin, böylece köylerde aramak zorunda kalmazsın."
   ],
   "icon": "waystones:waystone",
   "x": 13,

@@ -3,7 +3,7 @@
   "description": [
     "§6Süper Yapıştırıcı, blokları birbirine yapıştırarak tek bir mekanizma gibi hareket etmelerini sağlar.",
     "",
-    "Click two corners to glue all the blocks in that box together. To remove the glue, punch the box while holding the glue. Glued blocks move together as one contraption on bearings, carts and pistons."
+    "İki köşeye tıklayarak o kutu içindeki tüm blokları birbirine yapıştır. Yapıştırıcıyı sökmek için elinde yapıştırıcı varken kutuya vur. Yapıştırılan bloklar yatak, vagon ve pistonlarda tek bir mekanizma olarak birlikte hareket eder."
   ],
   "icon": "create:super_glue{Damage:0}",
   "x": 12,

@@ -1,14 +1,14 @@
 {
-  "title": "Kutudaki Mafya Çiftliği",
+  "title": "Kutudaki Yaratık Çiftliği",
   "description": [
-    "Want wool, eggs, leather or bones without building a giant farm? A §6Mob Farm§r does all the work in one block.",
+    "Devasa bir çiftlik kurmadan yün, yumurta, deri veya kemik mi istiyorsun? Bir §6Yaratık Çiftliği§r tüm işi tek blokta yapar.",
     "",
-    "§61.§r Bakır külçelerden, camdan ve bir hazneden bir §6Mob Çiftlik Şablonu (Kademe 0)§r oluşturun.",
-    "§62.§r Burayı §6Animal Plains Farm§r gibi bir çiftliğe dönüştürün. Her çiftliğin kendi tarifi vardır, bu nedenle JEI'yi kontrol edin.",
-    "§63.§r Bir §6Enduring Capture Net§r (kurşun, ip ve tüy) oluşturun ve onu bir §6Mob Capture Card§r'da yakalamak için bir mafya üzerinde kullanın.",
-    "§64.§r Çiftliği yerleştirin, kartı içine koyun ve mafyanın düşmesini sağlamaya başlar.",
+    "§61.§r Bakır külçeleri, cam ve bir huniden bir §6Yaratık Çiftliği Şablonu (Aşama 0)§r üret.",
+    "§62.§r Bunu §6Hayvan Ovası Çiftliği§r gibi bir çiftliğe dönüştür. Her çiftliğin kendi tarifi vardır, JEI'den kontrol et.",
+    "§63.§r Bir §6Dayanıklı Yakalama Ağı§r (kayış, ip ve tüy) üret ve bir yaratığı §6Yaratık Yakalama Kartı§r'na hapsetmek için üzerinde kullan.",
+    "§64.§r Çiftliği yerleştir, kartı içine koy; yaratığın ganimetlerini otomatik üretmeye başlar.",
     "",
-    "§7§lKüçük bir ipucu:§r§7 Bir inek, koyun veya tavukla başlayın. Eğer bir çete yakalanamayacak kadar güçlüyse, önce onu zayıflatın. Daha yüksek seviyeli şablonlar ve geliştirmeler çiftlikleri daha hızlı hale getirir.§r",
+    "§7§lKüçük bir ipucu:§r§7 Bir inek, koyun veya tavukla başla. Eğer bir yaratık yakalanamayacak kadar güçlüyse önce onu zayıflat. Daha yüksek aşamalı şablonlar ve yükseltmeler çiftlikleri hızlandırır.§r",
     {
       "type": "divider"
     },

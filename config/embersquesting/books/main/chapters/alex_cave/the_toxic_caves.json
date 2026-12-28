@@ -3,7 +3,7 @@
   "description": [
     "Zehirli Mağaralar, Asit ve Uranyum Cevheri çukurları içeren Radrock'tan yapılmıştır.",
     "",
-    "Hazmat Armor, made from Polymer Plates, cuts the damage from Irradiated and Acid. Radgill swim in the Acid pools. Feed a few to a §6Raycat§r to tame it. It keeps Nucleepers away and sometimes takes away your Irradiated effect."
+    "Polimer Plakalardan yapılan Hazmat Zırhı, Radyasyon ve Asit hasarını azaltır. Radyoaktif balıklar Asit havuzlarında yüzer. Evcilleştirmek için bir §6Raycat§r'e birkaç tane yedir. Nükleeri uzak tutar ve bazen Radyasyon etkini temizler."
   ],
   "icon": "alexscaves:hazmat_mask{Damage:0}",
   "x": 8,

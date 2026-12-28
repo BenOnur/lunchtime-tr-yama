@@ -3,7 +3,7 @@
   "description": [
     "Tom'un Basit Depolama terminalleri ve kabloları herkes içindir. Builder ekstraları ekler: filtreler, seviye yayıcı ve §6Builder 20§r'deki §6Crafting Terminal§r.",
     "",
-    "The §6Storage§r chapter shows you how to connect it all together."
+    "§6Depolama§r bölümü hepsini nasıl birbirine bağlayacağını gösterir."
   ],
   "icon": "toms_storage:ts.crafting_terminal",
   "x": 20,

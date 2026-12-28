@@ -3,7 +3,7 @@
   "description": [
     "Creeper'lar kedilerden korkar ve Kitty Slippers sizin de onlardan biri olduğunuzu düşünmelerini sağlar.",
     "",
-    "While you wear them, creepers stay away from you instead of running at you to explode."
+    "Onları giyerken Creeper'lar patlamak için sana koşmak yerine senden uzak durur."
   ],
   "icon": "artifacts:kitty_slippers",
   "x": 14.5,

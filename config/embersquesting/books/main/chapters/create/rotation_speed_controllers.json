@@ -1,7 +1,7 @@
 {
   "title": "Dönüş Hızı Kontrol Cihazları",
   "description": [
-    "Want to set exactly how fast your machines spin? The §6Rotation Speed Controller§r lets you pick the exact speed (RPM, or spins per minute).",
+    "Makinelerinin tam olarak ne kadar hızlı döneceğini ayarlamak ister misin? §6Dönüş Hızı Kontrolcüsü§r tam hızı (RPM / dakikadaki devir sayısı) seçmeni sağlar.",
     "",
     "Büyük Dişli Çarkını kontrol cihazının tam üstüne yerleştirin. Daha sonra, büyük dişli kuleleri oluşturmadan hızı 256 RPM'ye kadar ayarlamak için yan taraftaki paneli kullanın.",
     "",

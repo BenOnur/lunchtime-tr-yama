@@ -1,7 +1,7 @@
 {
   "title": "Tren Sinyalleri",
   "description": [
-    "Train Signals split your tracks into sections to keep trains from crashing into each other.",
+    "Tren Sinyalleri, trenlerin birbirine çarpmasını önlemek için raylarını bölümlere ayırır.",
     "",
     "Yollarınız boyunca sinyaller yerleştirin. Otomatik trenlere ilerideki bölümün boş olup olmadığını veya başka bir trenin zaten orada olup olmadığını söylerler."
   ],

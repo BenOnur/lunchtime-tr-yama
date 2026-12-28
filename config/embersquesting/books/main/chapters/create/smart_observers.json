@@ -1,7 +1,7 @@
 {
   "title": "Akıllı Gözlemciler",
   "description": [
-    "The §6Smart Observer§r notices items or fluids inside containers, and items moving along belts, chutes and pipes.",
+    "§6Akıllı Gözlemci§r, kapların içindeki eşyaları veya sıvıları ve bantlarda, oluklarda ve borularda hareket eden eşyaları algılar.",
     "",
     "Bir öğeyi filtre yuvasına yerleştirin, böylece yalnızca o öğeye tepki verir. Ayrıca bir öğe huniye girdiğinde veya huniden çıktığında bir darbe gönderir.",
     "",

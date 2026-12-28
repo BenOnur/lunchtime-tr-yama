@@ -3,7 +3,7 @@
   "description": [
     "Şaftlarınızı, Dişli Çarklarınızı, kayışlarınızı ve mahfazalarınızı tek bir yerde tutmak için bir §6Alet Kutusu§r oluşturun. Çok sayıda 8 farklı türde eşya tutabilir.",
     "",
-    "Place it down, then hold §6O§r (the toolbox key) while you're nearby to pull its items into your hotbar. If you break it or pick it up, it keeps everything inside."
+    "Yere koy ve yakınındayken §6O§r tuşuna (alet çantası tuşu) basılı tutarak içindeki eşyaları hızlı çubuğuna çek. Kırar veya yerden alırsan içindeki her şeyi korur."
   ],
   "icon": "create:white_toolbox",
   "x": 10.5,

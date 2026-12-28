@@ -3,7 +3,7 @@
   "description": [
     "Çubuğunuzun biraz farklı görünmesini ister misiniz? Çubuk dış görünüm şablonları bazı yerlerde nadir görülen yakalamalardır.",
     "",
-    "The Humble skin template can turn up while you fish in rivers. Put it in a smithing table with any Starcatcher rod and a stick to make the Humble Rod."
+    "Mütevazı görünüm şablonu nehirlerde balık tutarken çıkabilir. Demirci masasında herhangi bir Starcatcher oltası ve bir çubukla birleştirerek Mütevazı Olta yapabilirsin."
   ],
   "icon": "starcatcher:humble_rod{Damage:0}",
   "x": 11,
