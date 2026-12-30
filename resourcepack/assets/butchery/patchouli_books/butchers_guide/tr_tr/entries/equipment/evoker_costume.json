@@ -1,0 +1,16 @@
+{
+  "name": "Çağırıcı Kıyafeti",
+  "icon": "butchery:evoker_robes_chestplate",
+  "category": "butchery:equipment",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:evoker_robes_chestplate",
+      "link_recipe": true,
+      "title": "Çağırıcı Kıyafeti",
+      "text": "Çağırıcı kıyafetleri Çağırıcıları parçalayarak elde edilebilir ve tamamen kozmetik amaçlıdır. Bir çalışma masasında satır veya yüzme bıçağı ile birleştirilerek geri dönüştürülebilirler."
+    }
+  ]
+}

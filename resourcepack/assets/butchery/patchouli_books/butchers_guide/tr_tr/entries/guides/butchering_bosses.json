@@ -1,0 +1,20 @@
+{
+  "name": "Boss'ları Parçalama",
+  "icon": "butchery:ender_dragon_carcass",
+  "category": "butchery:guides",
+  "read_by_default": true,
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:ender_dragon_carcass",
+      "link_recipe": true,
+      "title": "Boss'ları Parçalama",
+      "text": "Boss'ları parçalamak normal yaratıklardan biraz farklıdır ama temelde aynıdır. Bu devlerin muazzam boyutları ve ağırlıkları yüzünden onları yerden alamazsınız; güvenin bana, denedim. Neyse, satırla (veya yapılandırma dosyasında etkinleştirilmişse herhangi bir aletle) son darbeyi vurduğunuzda boss'un karkası yere düşer; Yaşlı Gardiyan ise suda asılı kalır. Sonraki adım çok basit: satırınızı kapın ve parçalamaya başlayın!"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ancak boss karkaslarını elde edebilmek ve parçalayabilmek için bir gereksinim vardır: Netherit Satır kullanmanız gerekir."
+    }
+  ]
+}

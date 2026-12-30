@@ -1,0 +1,20 @@
+{
+  "name": "Kavanoz",
+  "icon": "butchery:jar",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:jar",
+      "link_recipe": true,
+      "title": "Kavanoz",
+      "text": "Kavanozlar farklı organları sergilemek için kullanılabilir. Kavanoza bir organ koymak için elinizde organı tutarken kavanoza sağ tıklayın; organ kavanozun içine yerleşir. Geri almak içinse kavanozu kırmanız yeterlidir."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:jarrecipe"
+    }
+  ]
+}

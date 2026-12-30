@@ -1,0 +1,16 @@
+{
+  "name": "Sculk Kemikleri",
+  "icon": "butchery:sculk_bone",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:sculk_bone",
+      "link_recipe": true,
+      "title": "Sculk Kemikleri",
+      "text": "Muhafız karkaslarını parçalayarak elde edilen sculk kemikleridir. Kemikler $(l:butchery:blocks/pestle_and_mortar)havan ve tokmak$() kullanılarak sculk kemik tozuna öğütülebilir. Bu kemik tozu daha sonra çimen bloklarını sculk bloğuna dönüştürmek için kullanılabilir."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Hayvansal Yağ",
+  "icon": "butchery:animal_fat",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:animal_fat",
+      "link_recipe": true,
+      "title": "Hayvansal Yağ",
+      "text": "Hayvansal yağ parçalama sırasında elde edilir. Mum yapımı gibi birkaç farklı kullanım alanının yanı sıra fırın vb. yerlerde kömür ve odun yerine düşük verimli yakıt olarak da kullanılabilir."
+    }
+  ]
+}

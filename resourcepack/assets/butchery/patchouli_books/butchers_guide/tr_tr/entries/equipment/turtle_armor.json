@@ -1,0 +1,26 @@
+{
+  "name": "Kaplumbağa Kabuğu Zırhı",
+  "icon": "butchery:turtle_shell_armor_chestplate",
+  "category": "butchery:equipment",
+  "read_by_default": true,
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:turtle_shell_armor_chestplate",
+      "link_recipe": true,
+      "title": "Kaplumbağa Kabuğu Zırhı",
+      "text": "Kaplumbağa kabuğu zırhı, kaplumbağaları parçalarken elde edilen kabuk parçalarından üretilebilir."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:turtleshellfragmentrecipe",
+      "recipe2": "butchery:turtlechestplaterecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:turtleleggingsrecipe",
+      "recipe2": "butchery:turtlebootsrecipe"
+    }
+  ]
+}

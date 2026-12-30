@@ -1,0 +1,20 @@
+{
+  "name": "Et Kıyma Makinesi",
+  "icon": "butchery:meat_grinder",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:meat_grinder",
+      "link_recipe": true,
+      "title": "Et Kıyma Makinesi",
+      "text": "Et kıyma makinesi birçok farklı yiyecek üretmek için kullanılabilir. Öncelikle sığır veya kuzu etini çekerek başka tariflerde kullanılabilen ya da doğrudan pişirilip yenebilen kıymaya dönüştürebilir. Bir diğer yiyecek ise sosislerdir; bunlar için sosis doldurma aparatı, bağırsak ve kan sosisi yapıyorsanız kan gibi birkaç ek malzeme gerekir! Et kıyma makinesi ayrıca artan karkasları ve kafaları parçalayıp kırpıntı ete dönüştürmek için de kullanılabilir."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:meatgrinderrecipe"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Deriler",
+  "icon": "butchery:cow_skin",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:cow_skin",
+      "link_recipe": true,
+      "title": "Deri",
+      "text": "Deriler karkasları parçalama sırasında elde edilir. $(l:butchery:blocks/skin_rack)Deri Askısı$() üzerinde kullanılarak işlenmiş deriye dönüştürülebilirler."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:butcherspapersrecipe"
+    }
+  ]
+}

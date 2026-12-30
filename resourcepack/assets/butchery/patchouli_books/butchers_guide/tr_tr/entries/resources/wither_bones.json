@@ -1,0 +1,16 @@
+{
+  "name": "Wither Kemikleri",
+  "icon": "butchery:wither_bone",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:wither_bone",
+      "link_recipe": true,
+      "title": "Wither Kemikleri",
+      "text": "Wither iskeleti leşlerini parçalayarak elde edilen wither kemikleridir. Kemikler $(l:butchery:blocks/pestle_and_mortar)havan ve tokmak$() kullanılarak wither kemik tozuna öğütülebilir. Bu kemik tozu daha sonra normal gülleri wither gülüne dönüştürmek için kullanılabilir; bu dönüşüm şansa bağlıdır, bu nedenle her seferinde işe yaramaz."
+    }
+  ]
+}

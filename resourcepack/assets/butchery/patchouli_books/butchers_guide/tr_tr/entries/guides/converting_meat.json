@@ -1,0 +1,25 @@
+{
+  "name": "Et Dönüştürme",
+  "icon": "minecraft:beef",
+  "category": "butchery:guides",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:beef",
+      "link_recipe": true,
+      "title": "Et Dönüştürme",
+      "text": "Butchery'nin etlerini kullanmak istemiyor musunuz? Sorun değil! Butchery etleri, oyunun kendi etlerine dönüştürülebilir; bunun için vanilya karşılığı olan eti bir çalışma masasına koymanız yeterlidir. Bu işlem için Farmer's Delight kesme tahtasını da kullanabilirsiniz!"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:beefconversion",
+      "recipe2": "butchery:porkconversion"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:muttonconversion"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Kan Izgarası",
+  "icon": "butchery:blood_grate",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:blood_grate",
+      "link_recipe": true,
+      "title": "Kan Izgarası",
+      "text": "Kan ızgarası, kanı akıtılan karkaslardan kan toplayabilen bir bloktur. Bu bloğun, asılı karkasın doğrudan altına yerleştirilmesi gerekir."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:bloodgraterecipe",
+      "text": "Desteklenen diğer modların kanları da kan ızgarasından elde edilebilir. Bunun için elinizde bir kova veya şişe tutarken Shift tuşuna basılı tutup havaya sağ tıklamanız yeterlidir. Bu işlem, elde edilen kan türünü değiştirecektir."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Havza",
+  "icon": "butchery:basin",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:basin",
+      "link_recipe": true,
+      "title": "Havza",
+      "text": "Havza, $(l:butchery:resources/salt)Tuz$() toplama işlemini otomatikleştirmek için kullanılabilir. Bu bloğu kullanmak için içini suyla doldurmanız gerekir; yarım Minecraft günü içinde su buharlaşarak geride sağ tıklanarak veya huniyle alınabilen tuz bırakır. Suyun buharlaşması için havzanın dışarıda ve doğrudan güneş ışığı altında olması ŞARTTIR; geceleyin veya yağmur yağarken çalışmaz."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:basinrecipe"
+    }
+  ]
+}

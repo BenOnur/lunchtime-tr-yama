@@ -1,0 +1,16 @@
+{
+  "name": "İntikamcı Kıyafeti",
+  "icon": "butchery:vindicatorarmor_chestplate",
+  "category": "butchery:equipment",
+  "read_by_default": true,
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:vindicatorarmor_chestplate",
+      "link_recipe": true,
+      "title": "İntikamcı Kıyafeti",
+      "text": "İntikamcı kıyafetleri İntikamcıları parçalayarak elde edilebilir ve tamamen kozmetik amaçlıdır. Bir çalışma masasında satır veya yüzme bıçağı ile birleştirilerek geri dönüştürülebilirler."
+    }
+  ]
+}

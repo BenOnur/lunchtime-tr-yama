@@ -1,0 +1,20 @@
+{
+  "name": "Ejderha Demirci Şablonu",
+  "icon": "butchery:dragon_smithing_template",
+  "category": "butchery:items",
+  "read_by_default": true,
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:dragon_smithing_template",
+      "link_recipe": true,
+      "title": "Ejderha Demirci Şablonu",
+      "text": "Ejderha demirci şablonu, Netherit Zırhı $(l:butchery:equipment/dragon_scale_armor)Ejderha Pulu Zırhına$() yükseltmek için gereklidir."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:dragonsmithingtemplaterecipe"
+    }
+  ]
+}

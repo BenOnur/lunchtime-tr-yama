@@ -1,0 +1,16 @@
+{
+  "name": "Kan",
+  "icon": "butchery:blood_bucket",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:blood_bucket",
+      "link_recipe": true,
+      "title": "Kan",
+      "text": "Kan, elinizde bolca bulunacak bir kaynaktır. Altında kanı toplayacak bir $(l:butchery:blocks/blood_grate)Kan Izgarası$() varken karkasların/leşlerin kanını akıtarak elde edilir. Kan, ızgaradan kova veya şişe ile alınabilir. Şişelenmiş kan, kan sosisi yapmak için $(l:butchery:blocks/meat_grinder)Et Kıyma Makinesi$() tariflerinde kullanılabilir."
+    }
+  ]
+}

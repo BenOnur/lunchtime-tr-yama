@@ -1,0 +1,16 @@
+{
+  "name": "Kükürt",
+  "icon": "butchery:sulfur",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:sulfur",
+      "link_recipe": true,
+      "title": "Kükürt",
+      "text": "Kükürt, bir iksir tezgahında ham kükürt ve su şişeleriyle sülfürik asit yapmak için kullanılır. Sülfürik asidi karkasların üzerinde kullanarak organik maddeleri eritebilir ve geriye yalnızca iskelet kalıntılarını bırakabilirsiniz."
+    }
+  ]
+}

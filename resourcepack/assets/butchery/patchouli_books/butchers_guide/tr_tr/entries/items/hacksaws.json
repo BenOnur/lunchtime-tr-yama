@@ -1,0 +1,30 @@
+{
+  "name": "Demir Testereleri",
+  "icon": "butchery:iron_hacksaw",
+  "category": "butchery:items",
+  "read_by_default": true,
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:iron_hacksaw",
+      "link_recipe": true,
+      "title": "Demir Testereleri",
+      "text": "Demir testereleri, Demir Golem gibi satırların kesemediği daha sert yaratıkları parçalamak için gereklidir. Bu yaratıklar için tıpkı normal yaratıklarda satır kullanıldığı gibi karkaslara demir testeresiyle sağ tıklanarak kullanılırlar."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:bonehacksawrecipe",
+      "recipe2": "butchery:ironhacksawrecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:goldhacksawrecipe",
+      "recipe2": "butchery:diamondhacksawrecipe"
+    },
+    {
+      "type": "patchouli:smithing",
+      "recipe": "butchery:netheritehacksawrecipe"
+    }
+  ]
+}

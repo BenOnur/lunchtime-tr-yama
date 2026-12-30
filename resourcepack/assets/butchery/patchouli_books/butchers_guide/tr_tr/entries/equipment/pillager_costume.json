@@ -1,0 +1,16 @@
+{
+  "name": "Yağmacı Kıyafeti",
+  "icon": "butchery:pillager_armor_chestplate",
+  "category": "butchery:equipment",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:pillager_armor_chestplate",
+      "link_recipe": true,
+      "title": "Yağmacı Kıyafeti",
+      "text": "Yağmacı kıyafetleri Yağmacıları parçalayarak elde edilebilir ve tamamen kozmetik amaçlıdır. Bir çalışma masasında satır veya yüzme bıçağı ile birleştirilerek geri dönüştürülebilirler. Diğer kıyafetlerden farklı olarak Yağmacı kıyafeti, Yağmacıları sizden biri olduğunuzu sandırıp saldırmamalarını sağlayan özel bir yeteneğe sahiptir. Bu özellik İntikamcılar ve Çağırıcılar üzerinde işe yaramaz."
+    }
+  ]
+}

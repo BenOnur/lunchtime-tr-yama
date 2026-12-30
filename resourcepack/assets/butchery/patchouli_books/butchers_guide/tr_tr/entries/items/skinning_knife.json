@@ -1,0 +1,30 @@
+{
+  "name": "Yüzme Bıçakları",
+  "icon": "butchery:iron_skinning_knife",
+  "category": "butchery:items",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:iron_skinning_knife",
+      "link_recipe": true,
+      "title": "Yüzme Bıçakları",
+      "text": "Yüzme bıçakları yaratıkların derisini yüzmek ve kürk/deri elde etmek için kullanılır. Bir karkasın derisini yüzmek için önce kanının tamamen süzülmüş olması gerekir; ardından elinizde yüzme bıçağı varken karkasa sağ tıklayın. Tıpkı satırlar gibi yüzme bıçakları da 5 malzemeden üretilir; boss karkaslarının derisini yüzebilecek kadar güçlü olan Netherit hariç hepsi aynı işi görür."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:boneskinningkniferecipe",
+      "recipe2": "butchery:ironskinningkniferecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:goldskinningkniferecipe",
+      "recipe2": "butchery:diamondskinningkniferecipe"
+    },
+    {
+      "type": "patchouli:smithing",
+      "recipe": "butchery:netheriteskinningkniferecipe"
+    }
+  ]
+}

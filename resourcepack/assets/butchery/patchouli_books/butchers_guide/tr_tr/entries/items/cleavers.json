@@ -1,0 +1,30 @@
+{
+  "name": "Satırlar",
+  "icon": "butchery:iron_cleaver",
+  "category": "butchery:items",
+  "read_by_default": true,
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:iron_cleaver",
+      "link_recipe": true,
+      "title": "Satırlar",
+      "text": "Satırlar; yaratıkların karkaslarını elde etmek, kanlarını akıtmak ve onları parçalamak için kullanılır. Tıpkı vanilya aletleri gibi 5 farklı malzemeden üretilebilirler: Kemik, Demir, Altın, Elmas ve Netherit. Netherit dışındaki tüm satırlar aynı işi yapar; ancak boss yaratık karkaslarını elde edip parçalayabilen tek satır Netherit satırdır."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:bonecleaverrecipe",
+      "recipe2": "butchery:ironcleaverrecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:goldcleaverrecipe",
+      "recipe2": "butchery:diamondcleaverrecipe"
+    },
+    {
+      "type": "patchouli:smithing",
+      "recipe": "butchery:netheritecleaverrecipe"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Zehir Kesesi",
+  "icon": "butchery:poison_sac",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:poison_sac",
+      "link_recipe": true,
+      "title": "Zehir Kesesi",
+      "text": "Zehir kesesi Arıları parçalayarak elde edilir. Bu keseler garip iksirlerle demlenerek Zehir II iksirleri elde edilebilir."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Ejderha Pulu Zırhı",
+  "icon": "butchery:dragon_scale_armor_chestplate",
+  "category": "butchery:equipment",
+  "read_by_default": true,
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:dragon_scale_armor_chestplate",
+      "link_recipe": true,
+      "title": "Ejderha Pulu Zırhı",
+      "text": "Ejderha pulu zırhı, End Ejderhası'nı parçalayarak elde edilen yeni bir zırh setidir. Bu seti elde etmek kolay değildir ve tam bir set yapmak için birden fazla ejderha gerekebilir. Bu seti üretmek için bir demirci masasında netherit zırhı $(l:butchery:items/dragon_smithing_template)Ejderha Demirci Şablonları$() ve $(l:butchery:resources/dragon_scale)Ejderha Pulu Külçeleri$() ile yükseltmeniz gerekir."
+    },
+    {
+      "type": "patchouli:smithing",
+      "recipe": "butchery:dragonhelmetrecipe",
+      "recipe2": "butchery:dragonchestplaterecipe"
+    },
+    {
+      "type": "patchouli:smithing",
+      "recipe": "butchery:dragonleggingsrecipe",
+      "recipe2": "butchery:dragon_boots_recipe"
+    }
+  ]
+}

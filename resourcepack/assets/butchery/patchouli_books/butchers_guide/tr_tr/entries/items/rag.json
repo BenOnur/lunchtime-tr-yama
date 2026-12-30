@@ -1,0 +1,21 @@
+{
+  "name": "Bez",
+  "icon": "butchery:rag",
+  "category": "butchery:items",
+  "read_by_default": true,
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:rag",
+      "link_recipe": true,
+      "title": "Bez",
+      "text": "Sünger elde etmek oldukça zor olabildiğinden daha ucuz bir seçenek mevcuttur. Bu seçenek bezdir; süngerle aynı amaçlar için kullanılabilir ancak dayanıklılığı çok daha düşüktür."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:ragrecipe",
+      "text": "Bir bezi ıslatmak için onunla bir su kaynağı bloğuna veya suyla dolu bir kazana sağ tıklamanız gerekir."
+    }
+  ]
+}

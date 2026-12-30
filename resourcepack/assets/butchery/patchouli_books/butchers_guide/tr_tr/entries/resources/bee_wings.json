@@ -1,0 +1,16 @@
+{
+  "name": "Arı Kanatları",
+  "icon": "butchery:bee_wings",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:bee_wings",
+      "link_recipe": true,
+      "title": "Arı Kanatları",
+      "text": "Arıları parçalayarak elde edilen arı kanatları, garip iksirlerle demlenerek yavaş düşme iksirlerine dönüştürülebilir."
+    }
+  ]
+}

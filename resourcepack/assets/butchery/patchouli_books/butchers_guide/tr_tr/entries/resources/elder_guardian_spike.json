@@ -1,0 +1,20 @@
+{
+  "name": "Yaşlı Gardiyan Dikeni",
+  "icon": "butchery:elder_guardian_spike",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:elder_guardian_spike",
+      "link_recipe": true,
+      "title": "Yaşlı Gardiyan Dikeni",
+      "text": "Yaşlı Gardiyanların parçalanması sırasında elde edilen dikenlerdir. Yaratıklar ve oyuncular temas ettiğinde hasar veren bir diken tuzağı yapmak için kullanılabilirler."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:spiketraprecipe"
+    }
+  ]
+}

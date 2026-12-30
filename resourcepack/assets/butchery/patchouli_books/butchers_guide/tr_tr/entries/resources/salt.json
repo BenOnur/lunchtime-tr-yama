@@ -1,0 +1,21 @@
+{
+  "name": "Tuz",
+  "icon": "butchery:salt",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:salt",
+      "link_recipe": true,
+      "title": "Tuz",
+      "text": "Tuz, derileri işlenmiş deriye dönüştürmek için gerekli temel bir eşyadır. Tuz çeşitli yollarla elde edilebilir; örneğin en kolay yolu bir $(l:butchery:blocks/basin)Havza$() yapmaktır. Bir diğer yol da keşiftir; tuz, su altında tıpkı kil gibi diskler halinde oluşur. Son olarak okyanus biyomlarında genellikle tuz sivri uçlarıyla birlikte bulunan büyük tuz yataklarına rastlanabilir."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:saltblockrecipe",
+      "text": "forge:salt veya c:salt etiketini kullanan diğer modlardaki tuzlar da Butchery tariflerinde çalışacaktır."
+    }
+  ]
+}

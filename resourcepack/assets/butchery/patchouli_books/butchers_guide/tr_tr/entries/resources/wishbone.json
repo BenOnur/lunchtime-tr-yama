@@ -1,0 +1,16 @@
+{
+  "name": "Lades Kemiği",
+  "icon": "butchery:wishbone",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:wishbone",
+      "link_recipe": true,
+      "title": "Lades Kemiği",
+      "text": "Lades kemikleri, kanı süzülmüş tavuk karkaslarına boş elle sağ tıklayarak elde edilebilir; bu şansa bağlıdır, bu yüzden et kıyma makinesinde kemik tozuna öğütülebilen kırık bir lades kemiği de alabilirsiniz. Sağlam bir lades kemiği elde etmeyi başarırsanız, bir iksir tezgahında ona Nether Yıldızı büyüsü işleyebilirsiniz. Bunun için 3 lades kemiği ve 1 Nether Yıldızı gerekir. Büyülü bir lades kemiğini kırmak rastgele olayların gerçekleşmesine neden olur. Bunların bazıları iyi, bazıları gerçekten çok iyi, bazıları ise kötü... çok kötüdür. (BÜYÜLÜ LADES KEMİĞİNİ ÜSSÜNÜZDE KIRMAYIN!)"
+    }
+  ]
+}

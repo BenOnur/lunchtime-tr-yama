@@ -1,0 +1,16 @@
+{
+  "name": "Buzlu Kemikler",
+  "icon": "butchery:icey_bone",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:icey_bone",
+      "link_recipe": true,
+      "title": "Buzlu Kemikler",
+      "text": "Serseri leşlerini parçalayarak elde edilen buzlu kemiklerdir. Kemikler $(l:butchery:blocks/pestle_and_mortar)havan ve tokmak$() kullanılarak buzlu kemik tozuna öğütülebilir. Bu kemik tozu daha sonra normal su kaynağı bloklarını buz bloklarına dönüştürmek için kullanılabilir."
+    }
+  ]
+}

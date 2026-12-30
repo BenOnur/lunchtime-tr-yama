@@ -1,0 +1,16 @@
+{
+  "name": "Ejderha Kemikleri",
+  "icon": "butchery:dragon_bone",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:dragon_bone",
+      "link_recipe": true,
+      "title": "Ejderha Kemikleri",
+      "text": "End Ejderhalarını parçalayarak elde edilen ejderha kemikleri, $(l:butchery:equipment/dragon_scale_armor)Ejderha Pulu Zırhı$() elde etmede hayati bir parçadır. Sivri Ejderha Kemikleri elde etmek için taş kesicide bilenmeleri gerekir."
+    }
+  ]
+}

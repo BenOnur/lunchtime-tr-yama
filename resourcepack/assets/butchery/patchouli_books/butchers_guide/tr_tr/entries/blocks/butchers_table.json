@@ -1,0 +1,40 @@
+{
+  "name": "Ahşap Kasap Masası",
+  "icon": "butchery:oak_butchers_table",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:oak_butchers_table",
+      "link_recipe": true,
+      "title": "Ahşap Kasap Masası",
+      "text": "Ahşap kasap masası, kanı süzüldükten sonra karkasların parçalanmak üzere üzerine yerleştirilebildiği bir bloktur. Karkasları parçalamak için masa kullanmak ZORUNLU DEĞİLDİR."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:oakbutcherstablerecipe",
+      "recipe2": "butchery:acaciabutcherstablerecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:birchbutcherstablerecipe",
+      "recipe2": "butchery:crimnsonbutcherstablerecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:darkoakbutcherstablerecipe",
+      "recipe2": "jungle:acaciabutcherstablerecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:mangrovebutcherstablerecipe",
+      "recipe2": "butchery:sprucebutcherstablerecipe"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:warpedbutcherstablerecipe"
+    }
+  ]
+}

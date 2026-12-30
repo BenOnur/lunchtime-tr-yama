@@ -1,0 +1,16 @@
+{
+  "name": "Cadı Kıyafeti",
+  "icon": "butchery:witches_clothes_chestplate",
+  "category": "butchery:equipment",
+  "read_by_default": true,
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:witches_clothes_chestplate",
+      "link_recipe": true,
+      "title": "Cadı Kıyafeti",
+      "text": "Cadı kıyafetleri Cadıları parçalayarak elde edilebilir ve tamamen kozmetik amaçlıdır. Bir çalışma masasında satır veya yüzme bıçağı ile birleştirilerek geri dönüştürülebilirler."
+    }
+  ]
+}

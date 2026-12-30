@@ -1,0 +1,21 @@
+{
+  "name": "Ejderha Pulu",
+  "icon": "butchery:dragon_scale",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:dragon_scale",
+      "link_recipe": true,
+      "title": "Ejderha Pulu",
+      "text": "End Ejderhalarını parçalayarak elde edilen ejderha pulları, $(l:butchery:equipment/dragon_scale_armor)Ejderha Pulu Zırhı$() elde etmede hayati bir parçadır. Bir çalışma masasında netherit ile birleştirilerek ejderha pulu külçesi yapmak için kullanılırlar."
+    },
+    {
+      "type": "patchouli:smithing",
+      "recipe": "butchery:dragonscaleingotrecipe",
+      "recipe2": "butchery:dragonscaleblockrecipe"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Deri Askısı",
+  "icon": "butchery:skin_rack",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:skin_rack",
+      "link_recipe": true,
+      "title": "Deri Askısı",
+      "text": "Deri askısı, hayvan derilerini işlenmiş deriye dönüştürmek için kullanılır. Kullanmak için elinizde bir yaratık derisi tutarken askıya sağ tıklayarak deriyi yerleştirin. Yerleştirdikten sonra deriyi ıslatmak için ıslak sünger, bez veya su şişesi kullanın. Son olarak elinizde biraz tuz tutarken ıslak deriye sağ tıklayın. Bu adımları izledikten sonra derinin kuruyup işlenmiş deriye dönüşmesini beklemeniz gerekir."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:skinrackrecipe"
+    }
+  ]
+}

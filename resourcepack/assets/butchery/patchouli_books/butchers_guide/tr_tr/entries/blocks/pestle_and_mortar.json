@@ -1,0 +1,20 @@
+{
+  "name": "Havan ve Tokmak",
+  "icon": "butchery:pestle_and_mortar",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:pestle_and_mortar",
+      "link_recipe": true,
+      "title": "Havan ve Tokmak",
+      "text": "Havan ve tokmak, kıyma makinesine benzer şekilde belirli eşyaları ezmek için kullanılır. Örneğin lades kemikleri kemik tozuna, toynaklar balçık topuna ve Butchery tarafından eklenen kemikler kendi kemik tozlarına öğütülebilir."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:pestle_and_mortar_recipe"
+    }
+  ]
+}

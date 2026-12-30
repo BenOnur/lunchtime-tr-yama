@@ -1,0 +1,24 @@
+{
+  "name": "Karkasları Parçalama",
+  "icon": "butchery:hook",
+  "category": "butchery:guides",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:hook",
+      "link_recipe": true,
+      "title": "Karkasları Parçalama",
+      "text": "Çoğu karkas/leş aynı şekilde parçalanır, ancak bazı istisnalar vardır. Burada standart parçalama sürecini ele alacağız. Karkası parçalayabilmek için önce onu asıp kanını akıtmanız gerekir. Bunun için bir kancaya ihtiyacınız olacak; kancalar hakkında daha fazla bilgiyi burada bulabilirsiniz. Kancanızı aldıktan sonra elinizde karkas varken kancaya sağ tıklamanız yeterlidir; karkas kancaya asılacaktır."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Şimdi bir satıra ihtiyacınız olacak; herhangi bir malzemeden yapılmış olması yeterlidir. Elinizde satır varken asılı karkasa sağ tıkladığınızda kan damlamaya başladığını göreceksiniz. Kanı toplamak için altına bir kan ızgarası koyduğunuzdan emin olun, yoksa ortalık fena halde batacaktır! Bu işlem yalnızca birkaç saniye sürer; karkas kanı süzülmüş haline geçtiğinde (bazılarının rengi de açılır) işlemin bittiğini anlayacaksınız."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Artık kanı süzülmüş bir karkasınız var! Buradan itibaren 2 seçeneğiniz bulunur: Karkası parçalama işlemi için kancada bırakabilir ya da kırıp aldıktan sonra kasap masasına yerleştirebilirsiniz (masa zorunlu değildir). Şimdi güvenilir satırınızı tekrar elinize alıp karkasa sağ tıklayarak parçalamaya başlayın. Çoğu karkas için ikinci bir alet olan yüzme bıçağı gerekir. Adından da anlaşılacağı üzere bu bıçak, deriyi elde etmek için karkasın derisini yüzer (aynı işlem Yağmacı gibi diğer yaratıkların zırhlarını çıkarmak için de geçerlidir)."
+    }
+  ]
+}

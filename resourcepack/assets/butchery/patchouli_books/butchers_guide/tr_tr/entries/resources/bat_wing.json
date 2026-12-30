@@ -1,0 +1,16 @@
+{
+  "name": "Yarasa Kanatları",
+  "icon": "butchery:bat_wing",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:bat_wing",
+      "link_recipe": true,
+      "title": "Yarasa Kanatları",
+      "text": "Yarasa kanatları yarasaları parçalarken elde edilir. Bunlar garip iksirlerle demlenerek yavaş düşme iksirleri elde edilebilir."
+    }
+  ]
+}

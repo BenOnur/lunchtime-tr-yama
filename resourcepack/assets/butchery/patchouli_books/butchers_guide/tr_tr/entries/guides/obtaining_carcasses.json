@@ -1,0 +1,16 @@
+{
+  "name": "Karkas Elde Etme",
+  "icon": "butchery:pig_carcass",
+  "category": "butchery:guides",
+  "read_by_default": true,
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:pig_carcass",
+      "link_recipe": true,
+      "title": "Karkas Elde Etme",
+      "text": "Bir yaratığın karkasını elde etmek oldukça basittir. Tek ihtiyacınız olan bir satırdır (yapılandırma dosyasında her silah veya aletin karkas düşürmesi etkinleştirilmediyse). İstediğiniz yaratığı satırla öldürmeniz yeterlidir; bu sayede yaratığın karkası düşer ve onu yerden alabilirsiniz! Kendinizi biraz ağırlaşmış hissediyor olabilirsiniz, neden mi? Karkaslar pek hafif sayılmaz... Envanterinizde karkas taşımak yavaşlık etkisine yol açar. (Yapılandırma dosyasından kapatılabilir)"
+    }
+  ]
+}

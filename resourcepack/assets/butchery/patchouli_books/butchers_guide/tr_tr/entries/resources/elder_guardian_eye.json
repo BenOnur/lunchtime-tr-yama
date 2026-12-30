@@ -1,0 +1,21 @@
+{
+  "name": "Yaşlı Gardiyan Gözü",
+  "icon": "butchery:elder_guardian_eye",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:elder_guardian_eye",
+      "link_recipe": true,
+      "title": "Yaşlı Gardiyan Gözü",
+      "text": "Yaşlı gardiyanları parçalayarak elde edilen yaşlı gardiyan gözleri, su altındayken gece görüşü sağlayan takılabilir bir yaşlı gardiyan gözü üretmek için kullanılabilir."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:saltblockrecipe",
+      "text": "forge:salt veya c:salt etiketini kullanan diğer modlardaki tuzlar da Butchery tariflerinde çalışacaktır."
+    }
+  ]
+}

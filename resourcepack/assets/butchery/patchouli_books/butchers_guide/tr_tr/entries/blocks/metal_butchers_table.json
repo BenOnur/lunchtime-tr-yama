@@ -1,0 +1,20 @@
+{
+  "name": "Metal Kasap Masası",
+  "icon": "butchery:metal_butchers_table",
+  "category": "butchery:blocks",
+  "read_by_default": true,
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:metal_butchers_table",
+      "link_recipe": true,
+      "title": "Metal Kasap Masası",
+      "text": "Metal kasap masası da tıpkı ahşap olanlar gibi, kanı süzüldükten sonra karkasların parçalanmak üzere üzerine yerleştirilebildiği bir bloktur. Karkasları parçalamak için masa kullanmak ZORUNLU DEĞİLDİR."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:metalbutcherstablerecipe"
+    }
+  ]
+}

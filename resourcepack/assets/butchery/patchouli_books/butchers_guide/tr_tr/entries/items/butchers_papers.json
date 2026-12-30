@@ -1,0 +1,20 @@
+{
+  "name": "Kasap Kağıtları",
+  "icon": "butchery:butchers_papers",
+  "category": "butchery:items",
+  "read_by_default": true,
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:butchers_papers",
+      "link_recipe": true,
+      "title": "Kasap Kağıtları",
+      "text": "Kasap kağıtları, $(l:butchery:blocks/blood_grate)Kan Izgarası$() türünü değiştirmek için kullanılan bir araçtır. Farklı türler arasında geçiş yapmak için elinizde kağıtları tutarken ızgaraya sağ tıklayın."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "butchery:butcherspapersrecipe"
+    }
+  ]
+}

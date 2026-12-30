@@ -1,0 +1,16 @@
+{
+  "name": "Kirpi Balığı Dikeni",
+  "icon": "butchery:pufferfish_spike",
+  "category": "butchery:resources",
+  "read_by_default": true,
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "butchery:pufferfish_spike",
+      "link_recipe": true,
+      "title": "Kirpi Balığı Dikeni",
+      "text": "Bir kirpi balığını parçalayarak elde edilen dikenlerdir. Bu dikenler iksir tezgahında garip iksirlerle birlikte kullanılarak zehir iksirleri üretilebilir."
+    }
+  ]
+}
