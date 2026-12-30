@@ -1,0 +1,12 @@
+{
+  "name": "Havan ve Tokmak",
+  "icon": "croptopia:mortar_and_pestle",
+  "category": "croptopia:utensils",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:mortar_and_pestle",
+      "text": "Havan ve Tokmak tarifi."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Tereyağı",
+  "icon": "croptopia:butter",
+  "category": "croptopia:ingredients",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:butter",
+      "text": "Tereyağı tarifi."
+    }
+  ]
+}

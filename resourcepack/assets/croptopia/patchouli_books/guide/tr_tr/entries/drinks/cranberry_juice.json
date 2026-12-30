@@ -1,0 +1,12 @@
+{
+  "name": "Kızılcık Suyu",
+  "icon": "croptopia:cranberry_juice",
+  "category": "croptopia:drinks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cranberry_juice",
+      "text": "Kızılcık Suyu tarifi."
+    }
+  ]
+}

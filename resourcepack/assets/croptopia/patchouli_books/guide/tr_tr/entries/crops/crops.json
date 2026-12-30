@@ -1,0 +1,11 @@
+{
+  "name": "Patlıcan Tohumu",
+  "icon": "croptopia:eggplant_seed",
+  "category": "croptopia:crops",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Ekinler dünyanın dört bir yanında bulunabilir. Her birinin ortaya çıktığı belirli biyomlar vardır. 2.0.0 sürümünden itibaren ekin oluşumu biyom 'kategorisine' göre değil, veri paketleriyle biyom adına göre belirlenir. Modlu biyomlara belirli ekinlerin eklenmesini istersen geliştiricinin GitHub sayfasında issue açabilirsin."
+    }
+  ]
+}

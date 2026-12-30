@@ -1,0 +1,12 @@
+{
+  "name": "Yemek Tenceresi",
+  "icon": "croptopia:cooking_pot",
+  "category": "croptopia:utensils",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:cooking_pot",
+      "text": "Yemek Tenceresi tarifi."
+    }
+  ]
+}

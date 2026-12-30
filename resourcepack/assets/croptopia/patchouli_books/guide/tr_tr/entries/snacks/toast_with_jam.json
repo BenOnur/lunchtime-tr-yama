@@ -1,0 +1,12 @@
+{
+  "name": "Reçelli Tost",
+  "icon": "croptopia:toast_with_jam",
+  "category": "croptopia:snacks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:toast_with_jam",
+      "text": "Reçelli Tost tarifi."
+    }
+  ]
+}

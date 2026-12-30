@@ -1,0 +1,12 @@
+{
+  "name": "Kuru Üzümlü Yulaflı Kurabiye",
+  "icon": "croptopia:raisin_oatmeal_cookie",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:raisin_oatmeal_cookie",
+      "text": "Kuru Üzümlü Yulaflı Kurabiye tarifi."
+    }
+  ]
+}

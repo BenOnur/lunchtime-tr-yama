@@ -1,0 +1,12 @@
+{
+  "name": "Kızartma Tavası",
+  "icon": "croptopia:frying_pan",
+  "category": "croptopia:utensils",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:frying_pan",
+      "text": "Kızartma Tavası tarifi."
+    }
+  ]
+}

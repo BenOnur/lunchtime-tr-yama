@@ -1,0 +1,12 @@
+{
+  "name": "Saguaro Suyu",
+  "icon": "croptopia:saguaro_juice",
+  "category": "croptopia:drinks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:saguaro_juice",
+      "text": "Saguaro Suyu tarifi."
+    }
+  ]
+}

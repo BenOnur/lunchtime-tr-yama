@@ -1,0 +1,12 @@
+{
+  "name": "Izgara Peynirli Tost",
+  "icon": "croptopia:grilled_cheese",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:grilled_cheese",
+      "text": "Izgara Peynirli Tost tarifi."
+    }
+  ]
+}

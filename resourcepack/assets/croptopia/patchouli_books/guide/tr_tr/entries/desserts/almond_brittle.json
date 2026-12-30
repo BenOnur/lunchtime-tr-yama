@@ -1,0 +1,12 @@
+{
+  "name": "Badem Krokan",
+  "icon": "croptopia:almond_brittle",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:almond_brittle",
+      "text": "Badem Krokan tarifi."
+    }
+  ]
+}

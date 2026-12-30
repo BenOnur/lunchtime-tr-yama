@@ -1,0 +1,12 @@
+{
+  "name": "Kızarmış Tavuk",
+  "icon": "croptopia:fried_chicken",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:fried_chicken",
+      "text": "Kızarmış Tavuk tarifi."
+    }
+  ]
+}

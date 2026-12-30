@@ -1,0 +1,12 @@
+{
+  "name": "Salsa Sosu",
+  "icon": "croptopia:salsa",
+  "category": "croptopia:ingredients",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:salsa",
+      "text": "Salsa Sosu tarifi."
+    }
+  ]
+}

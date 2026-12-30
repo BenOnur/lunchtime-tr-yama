@@ -1,0 +1,12 @@
+{
+  "name": "Muzlu Kremalı Turta",
+  "icon": "croptopia:banana_cream_pie",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:banana_cream_pie",
+      "text": "Muzlu Kremalı Turta tarifi."
+    }
+  ]
+}

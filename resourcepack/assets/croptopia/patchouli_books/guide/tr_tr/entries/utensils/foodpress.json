@@ -1,0 +1,12 @@
+{
+  "name": "Çok Amaçlı Gıda Presi",
+  "icon": "croptopia:food_press",
+  "category": "croptopia:utensils",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:food_press",
+      "text": "Çok Amaçlı Gıda Presi tarifi."
+    }
+  ]
+}

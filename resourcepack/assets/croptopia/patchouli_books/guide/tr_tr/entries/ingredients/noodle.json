@@ -1,0 +1,12 @@
+{
+  "name": "Erişte",
+  "icon": "croptopia:noodle",
+  "category": "croptopia:ingredients",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:noodle",
+      "text": "Erişte tarifi."
+    }
+  ]
+}

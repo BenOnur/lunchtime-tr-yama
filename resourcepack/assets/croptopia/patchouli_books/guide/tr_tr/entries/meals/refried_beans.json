@@ -1,0 +1,12 @@
+{
+  "name": "Kavrulmuş Fasulye Ezmesi",
+  "icon": "croptopia:refried_beans",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:refried_beans",
+      "text": "Kavrulmuş Fasulye Ezmesi tarifi."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Ratatuy",
+  "icon": "croptopia:ratatouille",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:shaped_ratatouille",
+      "text": "\"Ratatuy, bugün ne pişiriyoruz?\""
+    }
+  ]
+}

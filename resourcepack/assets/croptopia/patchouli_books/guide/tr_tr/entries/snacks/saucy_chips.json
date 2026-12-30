@@ -1,0 +1,12 @@
+{
+  "name": "Soslu Cips",
+  "icon": "croptopia:saucy_chips",
+  "category": "croptopia:snacks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:saucy_chips",
+      "text": "Soslu Cips tarifi."
+    }
+  ]
+}

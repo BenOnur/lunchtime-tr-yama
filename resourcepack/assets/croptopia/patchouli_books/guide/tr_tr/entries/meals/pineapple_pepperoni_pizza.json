@@ -1,0 +1,12 @@
+{
+  "name": "Ananaslı Pepperoni Pizza",
+  "icon": "croptopia:pineapple_pepperoni_pizza",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:pineapple_pepperoni_pizza",
+      "text": "Ananaslı Pepperoni Pizza tarifi."
+    }
+  ]
+}

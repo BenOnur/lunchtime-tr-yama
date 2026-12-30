@@ -1,0 +1,12 @@
+{
+  "name": "Bal Şarabı",
+  "icon": "croptopia:mead",
+  "category": "croptopia:drinks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:mead",
+      "text": "Bal Şarabı tarifi."
+    }
+  ]
+}

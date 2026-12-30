@@ -1,0 +1,11 @@
+{
+  "name": "Elma Fidanı",
+  "icon": "croptopia:apple_sapling",
+  "category": "croptopia:crops",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Dünyada üzerinde özel ekinler yetişen çeşitli ağaçlar bulabilirsin. Tamamen olgunlaştıklarında sağ tıklayarak hasat edebilirsin."
+    }
+  ]
+}

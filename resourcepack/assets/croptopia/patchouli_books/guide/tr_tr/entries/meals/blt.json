@@ -1,0 +1,12 @@
+{
+  "name": "Pastırmalı Marullu Domatesli Sandviç",
+  "icon": "croptopia:blt",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:blt",
+      "text": "Pastırmalı Marullu Domatesli Sandviç tarifi."
+    }
+  ]
+}

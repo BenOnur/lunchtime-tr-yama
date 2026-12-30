@@ -1,0 +1,12 @@
+{
+  "name": "Muzlu Cevizli Ekmek",
+  "icon": "croptopia:banana_nut_bread",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:banana_nut_bread",
+      "text": "Muzlu Cevizli Ekmek tarifi."
+    }
+  ]
+}

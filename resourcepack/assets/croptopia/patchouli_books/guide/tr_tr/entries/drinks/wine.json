@@ -1,0 +1,12 @@
+{
+  "name": "Şarap",
+  "icon": "croptopia:wine",
+  "category": "croptopia:drinks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:wine",
+      "text": "Şarap tarifi."
+    }
+  ]
+}

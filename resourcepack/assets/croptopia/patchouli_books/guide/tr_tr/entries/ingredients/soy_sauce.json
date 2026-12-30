@@ -1,0 +1,12 @@
+{
+  "name": "Soya Sosu",
+  "icon": "croptopia:soy_sauce",
+  "category": "croptopia:ingredients",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:soy_sauce",
+      "text": "Soya Sosu tarifi."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Patates Cipsi",
+  "icon": "croptopia:potato_chips",
+  "category": "croptopia:snacks",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:kale_chips",
+      "recipe2": "croptopia:potato_chips"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Farklı cips çeşitleri yapmak için tarifler."
+    }
+  ]
+}

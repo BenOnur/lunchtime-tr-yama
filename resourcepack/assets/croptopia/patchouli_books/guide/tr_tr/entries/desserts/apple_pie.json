@@ -1,0 +1,12 @@
+{
+  "name": "Elmalı Turta",
+  "icon": "croptopia:apple_pie",
+  "category": "croptopia:desserts",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:apple_pie",
+      "text": "Elmalı Turta tarifi."
+    }
+  ]
+}

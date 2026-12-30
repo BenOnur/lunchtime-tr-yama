@@ -1,0 +1,12 @@
+{
+  "name": "Tavuk ve Hamur Köftesi",
+  "icon": "croptopia:chicken_and_dumplings",
+  "category": "croptopia:meals",
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "croptopia:chicken_and_dumplings",
+      "text": "Tavuk ve Hamur Köftesi tarifi."
+    }
+  ]
+}
